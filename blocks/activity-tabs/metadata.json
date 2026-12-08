@@ -1,0 +1,15 @@
+{
+  "variantName": "activity-tabs",
+  "baseBlock": "tabs",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "purpose": "Section heading with a tab row of activity labels; each tab shows a pane of article cards"
+  },
+  "contentPattern": {
+    "structure": "optional heading row, then one row per tab: label | card | card … (card = picture, tag, linked title heading, summary)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Section heading with a tab row of activity labels; each tab shows a pane of article cards.",
+  "reuseGuidance": "Reuse activity-tabs for source sections that match: section heading with a tab row of activity labels; each tab shows a pane of article cards."
+}

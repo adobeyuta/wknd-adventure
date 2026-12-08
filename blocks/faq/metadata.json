@@ -1,0 +1,20 @@
+{
+  "variantName": "faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "purpose": "FAQ accordion list with optional section heading"
+  },
+  "contentPattern": {
+    "structure": "optional heading row, then one row per item: question | answer"
+  },
+  "options": [
+    {
+      "class": "narrow",
+      "label": "Narrow"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "FAQ accordion list with optional section heading.",
+  "reuseGuidance": "Reuse faq for source sections that match: faq accordion list with optional section heading."
+}

@@ -1,0 +1,10 @@
+{
+  "sites": {
+    "wknd-adventure": {
+      "previewOrg": "adobeyuta",
+      "previewSite": "wknd-adventure",
+      "contentHostUrl": "https://content.da.live/adobeyuta/wknd-adventure/"
+    }
+  },
+  "type": "da"
+}

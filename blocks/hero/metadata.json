@@ -1,0 +1,20 @@
+{
+  "variantName": "hero",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Full-bleed photo lead of a page with eyebrow, heading, lead copy and CTAs"
+  },
+  "contentPattern": {
+    "structure": "one picture, optional eyebrow paragraph, page heading, lead paragraph(s), optional CTA links"
+  },
+  "options": [
+    {
+      "class": "full",
+      "label": "Full height"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Full-bleed photo lead of a page with eyebrow, heading, lead copy and CTAs.",
+  "reuseGuidance": "Reuse hero for source sections that match: full-bleed photo lead of a page with eyebrow, heading, lead copy and ctas."
+}

@@ -1,0 +1,182 @@
+{
+  "producer": "excat-replica-adapter",
+  "source": {
+    "tool": "stardust",
+    "version": "0.39.4",
+    "flow": "replica",
+    "mode": "rollout"
+  },
+  "originUrl": "https://wknd-adventures.com/",
+  "previewBase": "https://main--c30aaaf6--aemcoder.aem.page/about",
+  "convertedAt": "2026-12-08T09:10:58.376Z",
+  "counts": {
+    "pages": 21,
+    "templates": 7,
+    "blockVariants": 15
+  },
+  "templateNames": {
+    "about-html": {
+      "name": "about",
+      "description": "About page: brand story, values, team tabs and related articles"
+    },
+    "adventures-html": {
+      "name": "adventures-hub",
+      "description": "Adventures hub: featured story, activity tabs, article cards and editorial index"
+    },
+    "listing": {
+      "name": "section-landing",
+      "description": "Section landing pages (basecamp, community, destinations, expeditions, field notes, gear) listing related stories"
+    },
+    "article": {
+      "name": "article",
+      "description": "Blog story: photo hero with byline, long-form body, aside and related articles"
+    },
+    "blog-patagonia-trek-html": {
+      "name": "article-gallery",
+      "description": "Blog story with a photo gallery (Patagonia trek)"
+    },
+    "static": {
+      "name": "info-page",
+      "description": "Informational pages (FAQ, sustainability)"
+    },
+    "index": {
+      "name": "homepage",
+      "description": "Home page: hero, featured article, activity tabs, quick answers FAQ and gallery"
+    }
+  },
+  "screenshots": {
+    "capturedAt": "2026-12-08T09:12:33.267Z",
+    "pages": [
+      {
+        "slug": "wknd-adventures_com--e005fdf9",
+        "captured": 7,
+        "total": 7,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/"
+      },
+      {
+        "slug": "wknd-adventures_com_about_html--f34af82b",
+        "captured": 4,
+        "total": 7,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/about"
+      },
+      {
+        "slug": "wknd-adventures_com_adventures_html--47807080",
+        "captured": 0,
+        "total": 7,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/adventures"
+      },
+      {
+        "slug": "wknd-adventures_com_basecamp_html--604793f7",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/basecamp"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_alpine-cycling_html--14fdff8b",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/alpine-cycling"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_desert-survival-guide_html--841d7f63",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/desert-survival-guide"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_kayaking-norway_html--2a1c3609",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/kayaking-norway"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_mountain-photography_html--8ebad829",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/mountain-photography"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_patagonia-trek_html--38b60219",
+        "captured": 3,
+        "total": 5,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/patagonia-trek"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_surfing-costa-rica_html--e4808ccf",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/surfing-costa-rica"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_ultralight-backpacking_html--fd0a3bb0",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/ultralight-backpacking"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_wild-swimming-guide_html--682d93a2",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/wild-swimming-guide"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_winter-mountaineering_html--9d6907bf",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/winter-mountaineering"
+      },
+      {
+        "slug": "wknd-adventures_com_blog_yosemite-rock-climbing_html--ac87822e",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/blog/yosemite-rock-climbing"
+      },
+      {
+        "slug": "wknd-adventures_com_community_html--43c2a834",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/community"
+      },
+      {
+        "slug": "wknd-adventures_com_destinations_html--3c1e2634",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/destinations"
+      },
+      {
+        "slug": "wknd-adventures_com_expeditions_html--db6e7d86",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/expeditions"
+      },
+      {
+        "slug": "wknd-adventures_com_faq_html--9c071cd0",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/faq"
+      },
+      {
+        "slug": "wknd-adventures_com_field-notes_html--046bd77f",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/field-notes"
+      },
+      {
+        "slug": "wknd-adventures_com_gear_html--0dd5894d",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/gear"
+      },
+      {
+        "slug": "wknd-adventures_com_sustainability_html--0a5e3812",
+        "captured": 0,
+        "total": 0,
+        "url": "https://aem-20261208--wknd-adventure--adobeyuta.aem.page/sustainability"
+      }
+    ],
+    "variants": {
+      "total": 15,
+      "cropped": 14
+    }
+  }
+}

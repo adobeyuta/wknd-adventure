@@ -1,0 +1,20 @@
+{
+  "variantName": "article-aside",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Story side panel: a short list column beside a two-column pull-quote"
+  },
+  "contentPattern": {
+    "structure": "one row, two cells: heading + list | quote paragraph(s) + attribution"
+  },
+  "options": [
+    {
+      "class": "quote-first",
+      "label": "Quote first"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Story side panel: a short list column beside a two-column pull-quote.",
+  "reuseGuidance": "Reuse article-aside for source sections that match: story side panel: a short list column beside a two-column pull-quote."
+}

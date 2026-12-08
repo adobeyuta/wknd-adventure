@@ -1,0 +1,24 @@
+{
+  "variantName": "value-cards",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "purpose": "Optional section heading plus a three-up grid of text cards"
+  },
+  "contentPattern": {
+    "structure": "optional heading row, then one row per card: optional tag, heading, paragraphs, optional CTA"
+  },
+  "options": [
+    {
+      "class": "two",
+      "label": "Two columns"
+    },
+    {
+      "class": "narrow",
+      "label": "Narrow"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Optional section heading plus a three-up grid of text cards.",
+  "reuseGuidance": "Reuse value-cards for source sections that match: optional section heading plus a three-up grid of text cards."
+}

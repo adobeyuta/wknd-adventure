@@ -1,0 +1,20 @@
+{
+  "variantName": "editorial-index",
+  "baseBlock": "custom",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "purpose": "Numbered list of editorial entries with big amber numbers beside a heading and copy"
+  },
+  "contentPattern": {
+    "structure": "optional heading row, then one row per entry: number | heading + copy paragraphs"
+  },
+  "options": [
+    {
+      "class": "wide",
+      "label": "Wide"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Numbered list of editorial entries with big amber numbers beside a heading and copy.",
+  "reuseGuidance": "Reuse editorial-index for source sections that match: numbered list of editorial entries with big amber numbers beside a heading and copy."
+}

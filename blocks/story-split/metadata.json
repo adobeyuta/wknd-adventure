@@ -1,0 +1,20 @@
+{
+  "variantName": "story-split",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Section heading and long-form copy beside or above a wide photo"
+  },
+  "contentPattern": {
+    "structure": "heading, copy paragraphs (lists, CTAs), one picture"
+  },
+  "options": [
+    {
+      "class": "stacked",
+      "label": "Stacked"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Section heading and long-form copy beside or above a wide photo.",
+  "reuseGuidance": "Reuse story-split for source sections that match: section heading and long-form copy beside or above a wide photo."
+}
