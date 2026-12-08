@@ -1,0 +1,56 @@
+{
+  "slug": "adventures-html",
+  "type": "listing",
+  "liveUrl": "https://wknd-adventures.com/adventures.html",
+  "prototype": "stardust/prototypes/adventures-html-proposed.html",
+  "css": ["stardust/prototypes/canon.css", "stardust/prototypes/adventures-html.css (comment only — no page-only rules)"],
+  "regime": "prototype",
+  "iterations": { "1440": 1, "360": 1 },
+  "gates": {
+    "1440": {
+      "pixel": "0.00%", "heightDelta": 0,
+      "contentDiff": "none — content + roles match (0 looks-same red, 0 nothing-lost yellow, 0 advisory)",
+      "visualDiff": "0 flags",
+      "clip": "Clipped: 0",
+      "overflow": "ok (scrollWidth 1440)",
+      "chromeParity": "within tolerance; crop header (y0+75) 0.00%, footer (y6062+459) 0.00%",
+      "units": "11 compared, 0 off → PASS",
+      "verdict": "PASS",
+      "evidence": "stardust/replica/gates/adventures-html-1440/verdict-iter1.json; post-motion confirm round 0.00% / Δ0"
+    },
+    "360": {
+      "pixel": "0.00%", "heightDelta": 0,
+      "contentDiff": "0 looks-same red, 0 nothing-lost yellow; 1 advisory orange FONT FORK [footer] (live side Syncopate→sys: off-screen face not yet loaded at probe time; build renders the declared face; footer crop 0.00%) — same justification as index",
+      "visualDiff": "0 flags",
+      "clip": "Clipped: 0 (advisory horizontal 3: header Subscribe clipped by .navbar = canon R-01; 'Cycling' tab cut by scrollable .tab-menu — mirrors live overflow-x scroll)",
+      "overflow": "ok (scrollWidth 360)",
+      "chromeParity": "within tolerance; crop header (y0+75) 0.00%, footer (y9929+1253) 0.00%",
+      "units": "11 compared, 0 off → PASS",
+      "verdict": "PASS",
+      "evidence": "stardust/replica/gates/adventures-html-360/verdict-iter1.json; post-motion confirm round 0.00% / Δ0"
+    }
+  },
+  "capProbe": "cap-probe: PASS at 2560 — 0 of 9 rows failed (evidence stardust/replica/gates/adventures-html-2560/cap-iter.json)",
+  "motion": {
+    "observed": [
+      "hover .nav-megamenu-trigger (background 150ms) + mega-open class on hover",
+      "hover .button (box-shadow, transform 150ms)", "hover .button--ghost (bg, shadow, color, transform 150ms)",
+      "hover .article-card (background, box-shadow 150ms)", "hover .footer-link (color 150ms)",
+      "tabs click → .is-active on link + pane",
+      "360: #nav-toggle → #nav-menu.is-open; mega trigger click → .nav-megamenu-item.is-open"
+    ],
+    "implemented": ["all via canon.js / canon.css (no page-specific motion code)"],
+    "dead": [
+      "tab widget frame-sampling (class swap only)", "hover .tab-menu-link, .card (no measured diff on live)",
+      "360 widget frame-sampling for #nav-toggle / .nav-megamenu-trigger"
+    ],
+    "compare": "1440: 15 parity, 0 missing, 0 extra; 360: 2 parity, 0 missing, 0 extra",
+    "evidence": "stardust/replica/motion/adventures-html{,-build,-360,-360-build}.json"
+  },
+  "residuals": [
+    { "id": "R-01 (canon)", "kind": "live-defect-not-mirrored", "where": "header ≤768px", "detail": "inherited canon .navbar overflow-x:clip; zero pixel change", "permanent": false }
+  ],
+  "assets": ["added stardust/prototypes/assets/media/adventures/adobestock-196967522.jpg (hero, from /images/adventures/)"],
+  "units": ["article-card (shared, page added)", "editorial-index-item (shared, page added)", "recent-report-card (new)", "hub-card (new)"],
+  "canonNotes": "Canon covered every module on this page unchanged; .tab-container--wide and .button-label have no source rules."
+}

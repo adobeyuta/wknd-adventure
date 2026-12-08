@@ -1,0 +1,97 @@
+/* FAQ — canon .faq-list / .faq-item / .faq-question / .faq-answer / .faq-icon */
+.faq .faq-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.faq .faq-item {
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-sm);
+  overflow: hidden;
+}
+
+.faq .faq-item:hover {
+  border-color: var(--color-amber);
+}
+
+.faq .faq-question {
+  align-items: center;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  font-size: var(--text-lg);
+  font-weight: 600;
+  justify-content: space-between;
+  line-height: normal; /* canon host is a <button> (UA line-height: normal) */
+  padding: var(--space-md) var(--space-lg);
+  text-align: left;
+  transition: background-color 0.15s ease;
+  width: 100%;
+}
+
+.faq .faq-question:hover {
+  background-color: var(--color-gray-100);
+}
+
+.faq .faq-question:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: -2px;
+}
+
+.faq .faq-question-label p {
+  font: inherit;
+  margin: 0;
+}
+
+.faq .faq-icon {
+  align-items: center;
+  color: var(--color-amber);
+  display: flex;
+  flex-shrink: 0;
+  font-size: 1.25rem;
+  height: 1.25rem;
+  justify-content: center;
+  line-height: 1;
+  transition: transform 0.3s ease;
+  width: 1.25rem;
+}
+
+.faq .faq-icon::before {
+  content: "+";
+}
+
+.faq .faq-item.is-open .faq-icon {
+  transform: rotate(45deg);
+}
+
+.faq .faq-answer {
+  color: var(--color-gray-700);
+  line-height: 1.7;
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 var(--space-lg);
+  transition:
+    max-height 0.35s ease,
+    padding 0.35s ease;
+}
+
+.faq .faq-item.is-open .faq-answer {
+  max-height: 30rem;
+  padding: var(--space-md) var(--space-lg);
+}
+
+.faq .faq-answer p {
+  font-size: inherit;
+  line-height: inherit;
+  margin: 0;
+}
+
+.faq .faq-answer p + p {
+  margin-top: var(--space-sm);
+}
+
+/* variant narrow — canon .container--narrow (home page "Quick Answers") */
+main > .section > .faq-wrapper:has(> .faq.narrow) {
+  max-width: var(--container-narrow);
+}

@@ -1,0 +1,5524 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T09:13:19.670Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/blog/surfing-costa-rica.html",
+  "at": "2026-11-18T09:12:56.832Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7907,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 24,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/blog/surfing-costa-rica.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 496,
+    "text": "a surfer catching a wave at a costa rica point break — the p",
+    "file": "adobestock-278302117"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > span.tag",
+    "x": 144,
+    "y": 141,
+    "w": 212,
+    "h": 25,
+    "text": "Water / Surf · Americas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 144,
+    "y": 182,
+    "w": 1152,
+    "h": 185,
+    "level": 1,
+    "text": "pavones and playa negra: finding your feet on costa rica's breaks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div.avatar > img",
+    "x": 144,
+    "y": 403,
+    "w": 80,
+    "h": 80,
+    "text": "morgan l.",
+    "file": "ayo-ogunseinde-237739"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-name",
+    "x": 236,
+    "y": 419,
+    "w": 173,
+    "h": 26,
+    "text": "Morgan L."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-meta",
+    "x": 236,
+    "y": 445,
+    "w": 173,
+    "h": 22,
+    "text": "January 2026 · 5 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 619,
+    "w": 720,
+    "h": 136,
+    "text": "Costa Rica has been on the surf map for forty years and the waves haven't change"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 803,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "choosing the right break"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 903,
+    "w": 720,
+    "h": 136,
+    "text": "Costa Rica's Pacific coast has two distinct seasons and the breaks behave differ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1055,
+    "w": 720,
+    "h": 136,
+    "text": "Pavones, near the Panamanian border, is one of the longest left-hand point break"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 1239,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "wave reading basics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1295,
+    "w": 720,
+    "h": 54,
+    "text": "Before you paddle out anywhere, spend twenty minutes watching. Not photographing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 1366,
+    "w": 696,
+    "h": 26,
+    "text": "Where the waves are breaking consistently — this is the \"peak\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 1399,
+    "w": 696,
+    "h": 51,
+    "text": "Where they're closing out (crashing all at once) versus peeling (breaking progre"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 1458,
+    "w": 696,
+    "h": 51,
+    "text": "The rip currents — water moving sideways or offshore, visible as a darker channe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 1518,
+    "w": 696,
+    "h": 26,
+    "text": "How other surfers are entering and exiting the water"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 1551,
+    "w": 696,
+    "h": 26,
+    "text": "The interval between sets — a long interval (12+ seconds) means more powerful, l"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1593,
+    "w": 720,
+    "h": 54,
+    "text": "If you can't read all five of those things after twenty minutes of watching, you"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 1695,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "reef and conservation ethics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1795,
+    "w": 720,
+    "h": 109,
+    "text": "Playa Negra breaks over black volcanic reef. Pavones breaks over a river-mouth s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > blockquote > p",
+    "x": 388,
+    "y": 1936,
+    "w": 692,
+    "h": 27,
+    "text": "\"Reef rule: if it looks sharp, stay off it. Pavones will wait for you.\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1995,
+    "w": 720,
+    "h": 82,
+    "text": "The reef ecosystem that creates the surf conditions you're there for is the same"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2125,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "logistics: best season, getting there, accommodation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2269,
+    "w": 720,
+    "h": 109,
+    "text": "For beginners targeting Pavones specifically, the best window is June through Au"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2393,
+    "w": 720,
+    "h": 82,
+    "text": "Playa Negra on the Caribbean coast is easier to access — Puerto Viejo de Talaman"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2523,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "crowd dynamics and etiquette"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2623,
+    "w": 720,
+    "h": 136,
+    "text": "The hierarchy in the lineup is unwritten but universally understood. The person "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2775,
+    "w": 720,
+    "h": 109,
+    "text": "At known breaks with local communities, be aware that tourism has complicated re"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2932,
+    "w": 720,
+    "h": 176,
+    "level": 2,
+    "text": "pavones at six feet: when the wave you came for is too much wave"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3120,
+    "w": 720,
+    "h": 136,
+    "text": "I had been at Pavones for three days when the swell jumped. A Southern Hemispher"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3272,
+    "w": 720,
+    "h": 190,
+    "text": "I paddled out. This was a mistake, and I knew it was a mistake approximately fou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3478,
+    "w": 720,
+    "h": 109,
+    "text": "The lesson is not that you shouldn't paddle out on big days. It's that reading t"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > img.gallery-img--wide",
+    "x": 0,
+    "y": 3635,
+    "w": 1440,
+    "h": 520,
+    "text": "palm and tropical trees growing by the sea against a warm su",
+    "file": "adobestock-113490014"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > figcaption",
+    "x": 336,
+    "y": 4155,
+    "w": 768,
+    "h": 57,
+    "text": "The Costa Rican coast at last light. The access road ends here. The swell decide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 4259,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "playa negra on small days: the case for patience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4403,
+    "w": 720,
+    "h": 136,
+    "text": "Playa Negra on the Caribbean side is a different education entirely from Pavones"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4555,
+    "w": 720,
+    "h": 163,
+    "text": "I spent four days at Playa Negra on a 9'2\" log I rented from a shop in Puerto Vi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 4766,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4822,
+    "w": 696,
+    "h": 51,
+    "text": "7'2\" funboard (foam-top for beginners, fiberglass for intermediates) — wide enou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4882,
+    "w": 696,
+    "h": 51,
+    "text": "9'2\" longboard rental for mellow reef days — ask the rental shop for nose rider,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4941,
+    "w": 696,
+    "h": 51,
+    "text": "Full-length leash (9-foot) — matched to board length; a leash that's too short b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5000,
+    "w": 696,
+    "h": 51,
+    "text": "Mineral-based sunscreen (zinc oxide, SPF 50+) — reef-safe, non-negotiable in Cos"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5059,
+    "w": 696,
+    "h": 51,
+    "text": "Long-sleeve rashguard (UPF 50+) — tropical sun on water is severe; a rashguard i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5118,
+    "w": 696,
+    "h": 26,
+    "text": "Fin key plus a full set of spare fins — fins come out; the waves don't stop comi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5152,
+    "w": 696,
+    "h": 51,
+    "text": "Board shorts with internal key pocket (or key safe hidden under car) — your rent"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5211,
+    "w": 696,
+    "h": 51,
+    "text": "Waterproof bag for valuables (drysack, 2L) — do not leave your phone visible on "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5270,
+    "w": 696,
+    "h": 51,
+    "text": "Surf wax appropriate to water temperature (warm water wax for 27°C Caribbean; ba"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5330,
+    "w": 696,
+    "h": 51,
+    "text": "Neoprene booties if venturing to reef sections — Playa Negra's black volcanic re"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div > h3.h3-heading.utility-margin-bottom-md",
+    "x": 144,
+    "y": 5525,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5607,
+    "w": 344,
+    "h": 26,
+    "text": "7'2\" funboard (for beginners)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5641,
+    "w": 344,
+    "h": 26,
+    "text": "Full-length leash"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5674,
+    "w": 344,
+    "h": 26,
+    "text": "Reef-safe sunscreen (mineral-based)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5708,
+    "w": 344,
+    "h": 26,
+    "text": "Rash guard (long-sleeve)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5742,
+    "w": 344,
+    "h": 26,
+    "text": "Fin key (always bring one)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5775,
+    "w": 344,
+    "h": 26,
+    "text": "Tow float for open water swims"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5809,
+    "w": 344,
+    "h": 26,
+    "text": "Waterproof bag for valuables"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > p.pull-quote-body",
+    "x": 564,
+    "y": 5633,
+    "w": 732,
+    "h": 56,
+    "text": "\"I paddled out when I shouldn't have. The wave was honest about it immediately. "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > cite.pull-quote-attribution",
+    "x": 564,
+    "y": 5718,
+    "w": 201,
+    "h": 11,
+    "text": "— Morgan L., Pavones"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 5970,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > a.text-button",
+    "x": 1161,
+    "y": 5988,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 144,
+    "y": 6058,
+    "w": 368,
+    "h": 280,
+    "text": "clean lines at playa negra — the wave that makes the 6-hour ",
+    "file": "adobestock-266406767"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 536,
+    "y": 6058,
+    "w": 368,
+    "h": 280,
+    "text": "pavones in form — a left-hander that runs for 700 metres on ",
+    "file": "surfing-2"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 928,
+    "y": 6058,
+    "w": 368,
+    "h": 280,
+    "text": "the final section at pavones — the wave straightens before t",
+    "file": "selvaraj-surfing"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-margin-top-lg > img.gallery-img.gallery-img--wide",
+    "x": 144,
+    "y": 6362,
+    "w": 1152,
+    "h": 360,
+    "text": "a suspension bridge crossing a river through dense tropical ",
+    "file": "adobestock-272479375"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 6850,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 144,
+    "y": 6926,
+    "w": 368,
+    "h": 458,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 145,
+    "y": 6927,
+    "w": 366,
+    "h": 229,
+    "text": "mountain photography",
+    "file": "adobestock-277768563"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 161,
+    "y": 7237,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 536,
+    "y": 6926,
+    "w": 368,
+    "h": 458,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 537,
+    "y": 6927,
+    "w": 366,
+    "h": 229,
+    "text": "ultralight backpacking",
+    "file": "adobestock-257541512"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 553,
+    "y": 7237,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 928,
+    "y": 6926,
+    "w": 368,
+    "h": 458,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 929,
+    "y": 6927,
+    "w": 366,
+    "h": 229,
+    "text": "desert survival guide",
+    "file": "adobestock-185324648"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 945,
+    "y": 7237,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 184,
+    "y": 7518,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 7564,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 440,
+    "y": 7516,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7548,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7586,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7624,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7663,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7701,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 736,
+    "y": 7516,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7548,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7586,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7624,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7663,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7701,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 1032,
+    "y": 7516,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7548,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7586,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7624,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7663,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7701,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 7821,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 1115,
+    "y": 7821,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 97,
+    "controls": 25,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/blog/surfing-costa-rica",
+  "at": "2026-11-18T09:13:19.556Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7907,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 144,
+    "y": 21,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-right > p.button-wrapper > a.button.primary",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 496,
+    "text": "a surfer catching a wave at a costa rica point break — the p",
+    "file": "media_168d4df680b92c68b36d08772450bd3d2e"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-eyebrow > p",
+    "x": 144,
+    "y": 141,
+    "w": 212,
+    "h": 25,
+    "text": "Water / Surf · Americas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-title > h1#pavones-and-playa-negra-finding-your-feet-on-costa-ricas-breaks",
+    "x": 144,
+    "y": 182,
+    "w": 1152,
+    "h": 185,
+    "level": 1,
+    "text": "pavones and playa negra: finding your feet on costa rica's breaks"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.avatar > picture > img",
+    "x": 144,
+    "y": 403,
+    "w": 80,
+    "h": 80,
+    "text": "morgan l.",
+    "file": "media_114abab4f6827b36ffbfe2262463afaa38"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-name > p",
+    "x": 236,
+    "y": 418,
+    "w": 173,
+    "h": 26,
+    "text": "Morgan L."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-meta > p",
+    "x": 236,
+    "y": 446,
+    "w": 173,
+    "h": 22,
+    "text": "January 2026 · 5 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 619,
+    "w": 720,
+    "h": 136,
+    "text": "Costa Rica has been on the surf map for forty years and the waves haven't change"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#choosing-the-right-break",
+    "x": 360,
+    "y": 803,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "choosing the right break"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 903,
+    "w": 720,
+    "h": 136,
+    "text": "Costa Rica's Pacific coast has two distinct seasons and the breaks behave differ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1055,
+    "w": 720,
+    "h": 136,
+    "text": "Pavones, near the Panamanian border, is one of the longest left-hand point break"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#wave-reading-basics",
+    "x": 360,
+    "y": 1239,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "wave reading basics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1295,
+    "w": 720,
+    "h": 54,
+    "text": "Before you paddle out anywhere, spend twenty minutes watching. Not photographing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 1366,
+    "w": 696,
+    "h": 26,
+    "text": "Where the waves are breaking consistently — this is the \"peak\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 1399,
+    "w": 696,
+    "h": 51,
+    "text": "Where they're closing out (crashing all at once) versus peeling (breaking progre"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 1458,
+    "w": 696,
+    "h": 51,
+    "text": "The rip currents — water moving sideways or offshore, visible as a darker channe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 1518,
+    "w": 696,
+    "h": 26,
+    "text": "How other surfers are entering and exiting the water"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 1551,
+    "w": 696,
+    "h": 26,
+    "text": "The interval between sets — a long interval (12+ seconds) means more powerful, l"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1593,
+    "w": 720,
+    "h": 54,
+    "text": "If you can't read all five of those things after twenty minutes of watching, you"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#reef-and-conservation-ethics",
+    "x": 360,
+    "y": 1695,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "reef and conservation ethics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1795,
+    "w": 720,
+    "h": 109,
+    "text": "Playa Negra breaks over black volcanic reef. Pavones breaks over a river-mouth s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > blockquote > p",
+    "x": 388,
+    "y": 1936,
+    "w": 692,
+    "h": 27,
+    "text": "\"Reef rule: if it looks sharp, stay off it. Pavones will wait for you.\""
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1995,
+    "w": 720,
+    "h": 82,
+    "text": "The reef ecosystem that creates the surf conditions you're there for is the same"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#logistics-best-season-getting-there-accommodation",
+    "x": 360,
+    "y": 2125,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "logistics: best season, getting there, accommodation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2269,
+    "w": 720,
+    "h": 109,
+    "text": "For beginners targeting Pavones specifically, the best window is June through Au"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2393,
+    "w": 720,
+    "h": 82,
+    "text": "Playa Negra on the Caribbean coast is easier to access — Puerto Viejo de Talaman"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#crowd-dynamics-and-etiquette",
+    "x": 360,
+    "y": 2523,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "crowd dynamics and etiquette"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2623,
+    "w": 720,
+    "h": 136,
+    "text": "The hierarchy in the lineup is unwritten but universally understood. The person "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2775,
+    "w": 720,
+    "h": 109,
+    "text": "At known breaks with local communities, be aware that tourism has complicated re"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#pavones-at-six-feet-when-the-wave-you-came-for-is-too-much-wave",
+    "x": 360,
+    "y": 2932,
+    "w": 720,
+    "h": 176,
+    "level": 2,
+    "text": "pavones at six feet: when the wave you came for is too much wave"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3120,
+    "w": 720,
+    "h": 136,
+    "text": "I had been at Pavones for three days when the swell jumped. A Southern Hemispher"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3272,
+    "w": 720,
+    "h": 190,
+    "text": "I paddled out. This was a mistake, and I knew it was a mistake approximately fou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3478,
+    "w": 720,
+    "h": 109,
+    "text": "The lesson is not that you shouldn't paddle out on big days. It's that reading t"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 3635,
+    "w": 1440,
+    "h": 520,
+    "text": "palm and tropical trees growing by the sea against a warm su",
+    "file": "media_136f734eb73b4a3e8abbd77972f0ac4fd5"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.blog-figure > figcaption.blog-figure-caption > p",
+    "x": 336,
+    "y": 4155,
+    "w": 768,
+    "h": 57,
+    "text": "The Costa Rican coast at last light. The access road ends here. The swell decide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#playa-negra-on-small-days-the-case-for-patience",
+    "x": 360,
+    "y": 4259,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "playa negra on small days: the case for patience"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4403,
+    "w": 720,
+    "h": 136,
+    "text": "Playa Negra on the Caribbean side is a different education entirely from Pavones"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4555,
+    "w": 720,
+    "h": 163,
+    "text": "I spent four days at Playa Negra on a 9'2\" log I rented from a shop in Puerto Vi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-we-carried",
+    "x": 360,
+    "y": 4766,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4822,
+    "w": 696,
+    "h": 51,
+    "text": "7'2\" funboard (foam-top for beginners, fiberglass for intermediates) — wide enou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4882,
+    "w": 696,
+    "h": 51,
+    "text": "9'2\" longboard rental for mellow reef days — ask the rental shop for nose rider,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4941,
+    "w": 696,
+    "h": 51,
+    "text": "Full-length leash (9-foot) — matched to board length; a leash that's too short b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5000,
+    "w": 696,
+    "h": 51,
+    "text": "Mineral-based sunscreen (zinc oxide, SPF 50+) — reef-safe, non-negotiable in Cos"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5059,
+    "w": 696,
+    "h": 51,
+    "text": "Long-sleeve rashguard (UPF 50+) — tropical sun on water is severe; a rashguard i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5118,
+    "w": 696,
+    "h": 26,
+    "text": "Fin key plus a full set of spare fins — fins come out; the waves don't stop comi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5152,
+    "w": 696,
+    "h": 51,
+    "text": "Board shorts with internal key pocket (or key safe hidden under car) — your rent"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5211,
+    "w": 696,
+    "h": 51,
+    "text": "Waterproof bag for valuables (drysack, 2L) — do not leave your phone visible on "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5270,
+    "w": 696,
+    "h": 51,
+    "text": "Surf wax appropriate to water temperature (warm water wax for 27°C Caribbean; ba"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5330,
+    "w": 696,
+    "h": 51,
+    "text": "Neoprene booties if venturing to reef sections — Playa Negra's black volcanic re"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.aside-list > h3#what-we-carried-1",
+    "x": 144,
+    "y": 5525,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5607,
+    "w": 344,
+    "h": 26,
+    "text": "7'2\" funboard (for beginners)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5641,
+    "w": 344,
+    "h": 26,
+    "text": "Full-length leash"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5674,
+    "w": 344,
+    "h": 26,
+    "text": "Reef-safe sunscreen (mineral-based)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5708,
+    "w": 344,
+    "h": 26,
+    "text": "Rash guard (long-sleeve)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5742,
+    "w": 344,
+    "h": 26,
+    "text": "Fin key (always bring one)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5775,
+    "w": 344,
+    "h": 26,
+    "text": "Tow float for open water swims"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5809,
+    "w": 344,
+    "h": 26,
+    "text": "Waterproof bag for valuables"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-body > p",
+    "x": 564,
+    "y": 5633,
+    "w": 732,
+    "h": 56,
+    "text": "\"I paddled out when I shouldn't have. The wave was honest about it immediately. "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-attribution > p",
+    "x": 564,
+    "y": 5718,
+    "w": 201,
+    "h": 11,
+    "text": "— Morgan L., Pavones"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading > div.section-heading-title > h2#in-the-field",
+    "x": 144,
+    "y": 5970,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading-link > p > a",
+    "x": 1161,
+    "y": 5988,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 144,
+    "y": 6058,
+    "w": 368,
+    "h": 280,
+    "text": "clean lines at playa negra — the wave that makes the 6-hour ",
+    "file": "media_1ff744e052d0125c8ea2d283e4b781f042"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 536,
+    "y": 6058,
+    "w": 368,
+    "h": 280,
+    "text": "pavones in form — a left-hander that runs for 700 metres on ",
+    "file": "media_1911839bfeae1694102438de30a3e5ea71"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 928,
+    "y": 6058,
+    "w": 368,
+    "h": 280,
+    "text": "the final section at pavones — the wave straightens before t",
+    "file": "media_13bb8346abdc81599d40686728df30c5d9"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img.gallery-img-wide > picture > img",
+    "x": 144,
+    "y": 6362,
+    "w": 1152,
+    "h": 360,
+    "text": "a suspension bridge crossing a river through dense tropical ",
+    "file": "media_160a3a436eb47ed237f44e805a3310a7d2"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#more-stories",
+    "x": 144,
+    "y": 6850,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 144,
+    "y": 6926,
+    "w": 368,
+    "h": 458,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 145,
+    "y": 6927,
+    "w": 366,
+    "h": 229,
+    "text": "mountain photography",
+    "file": "media_1133e47f59378ddc186f3a3f410745aa74"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#mountain-photography",
+    "x": 161,
+    "y": 7237,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 536,
+    "y": 6926,
+    "w": 368,
+    "h": 458,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 537,
+    "y": 6927,
+    "w": 366,
+    "h": 229,
+    "text": "ultralight backpacking",
+    "file": "media_11542d7349fe7aaf3224ac0eaa71c09bc9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#ultralight-backpacking",
+    "x": 553,
+    "y": 7237,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 928,
+    "y": 6926,
+    "w": 368,
+    "h": 458,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 929,
+    "y": 6927,
+    "w": 366,
+    "h": 229,
+    "text": "desert survival guide",
+    "file": "media_13f721df562523f0924be582404e750aaf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#desert-survival-guide",
+    "x": 945,
+    "y": 7237,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 144,
+    "y": 7516,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 184,
+    "y": 7518,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 144,
+    "y": 7564,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 440,
+    "y": 7516,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7548,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7586,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7624,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7663,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7701,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 736,
+    "y": 7516,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7548,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7586,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7624,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7663,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7701,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 1032,
+    "y": 7516,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7548,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7586,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7624,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7663,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7701,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 144,
+    "y": 7821,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 1115,
+    "y": 7821,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 96,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "pavones and playa negra: finding your feet on costa rica's breaks",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "choosing the right break",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "wave reading basics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 7,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 7,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "reef and conservation ethics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "logistics: best season, getting there, accommodation",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "crowd dynamics and etiquette",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "pavones at six feet: when the wave you came for is too much wave",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "playa negra on small days: the case for patience",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 10,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "in the field",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "more stories",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "mountain photography",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "ultralight backpacking",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "desert survival guide",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 40,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 149,
+    "w": 196,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 185,
+    "w": 1113,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 246,
+    "w": 1137,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 308,
+    "w": 547,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 421,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 447,
+    "w": 173,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 622,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 650,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 677,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 704,
+    "w": 676,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 731,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 806,
+    "w": 596,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 850,
+    "w": 183,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 906,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 934,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 961,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 988,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1015,
+    "w": 383,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1058,
+    "w": 713,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1085,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1113,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1140,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1167,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1242,
+    "w": 639,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1298,
+    "w": 707,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1325,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1368,
+    "w": 454,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1401,
+    "w": 672,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1427,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1460,
+    "w": 652,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1486,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1520,
+    "w": 379,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1553,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1596,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1623,
+    "w": 598,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1698,
+    "w": 283,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1742,
+    "w": 632,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1798,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1825,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1853,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1880,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 1939,
+    "w": 451,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1998,
+    "w": 655,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2025,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2052,
+    "w": 462,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2128,
+    "w": 700,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2172,
+    "w": 440,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2216,
+    "w": 510,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2272,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2299,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2326,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2353,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2396,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2424,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2451,
+    "w": 591,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2526,
+    "w": 648,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2570,
+    "w": 304,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2626,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2653,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2680,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2708,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2735,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2778,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2805,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2832,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2859,
+    "w": 529,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2935,
+    "w": 616,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2979,
+    "w": 611,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3023,
+    "w": 663,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3067,
+    "w": 165,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3123,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3150,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3177,
+    "w": 707,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3204,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3231,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3275,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3302,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3329,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3356,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3383,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3411,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3438,
+    "w": 494,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3481,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3508,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3535,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3562,
+    "w": 482,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4169,
+    "w": 664,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 4191,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 4262,
+    "w": 694,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4306,
+    "w": 573,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4350,
+    "w": 276,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4406,
+    "w": 666,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4434,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4461,
+    "w": 664,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4488,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4515,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4558,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4586,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4613,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4640,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4667,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4694,
+    "w": 614,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4769,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 4824,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4850,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4884,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4909,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4943,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4968,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5002,
+    "w": 655,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5028,
+    "w": 170,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5061,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5087,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5120,
+    "w": 575,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5154,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5180,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5213,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5239,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5272,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5298,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5332,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5357,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 5527,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 5562,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 5609,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5643,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5676,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5710,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5744,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5777,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5811,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 5635,
+    "w": 724,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5663,
+    "w": 398,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5718,
+    "w": 201,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 5973,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 5992,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 6853,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 7196,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 7238,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7260,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7305,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7323,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7341,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 7196,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 7238,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7260,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7305,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7323,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7341,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 7196,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 7238,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7260,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7305,
+    "w": 331,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7323,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 7519,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 7533,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7566,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7589,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7611,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7516,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 7558,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7596,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7634,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7673,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7711,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7516,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 7558,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7596,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7634,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7673,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7711,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7516,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 7558,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7596,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7634,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7673,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7711,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7823,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 7823,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 149,
+    "w": 196,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 185,
+    "w": 1113,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 246,
+    "w": 1137,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 308,
+    "w": 547,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 420,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 448,
+    "w": 173,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 622,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 650,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 677,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 704,
+    "w": 676,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 731,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 806,
+    "w": 596,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 850,
+    "w": 183,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 906,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 934,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 961,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 988,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1015,
+    "w": 383,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1058,
+    "w": 713,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1085,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1113,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1140,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1167,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1242,
+    "w": 639,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1298,
+    "w": 707,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1325,
+    "w": 64,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1368,
+    "w": 454,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1401,
+    "w": 672,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1427,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1460,
+    "w": 652,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1486,
+    "w": 41,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1520,
+    "w": 379,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 1553,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1596,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1623,
+    "w": 598,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1698,
+    "w": 283,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1742,
+    "w": 632,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1798,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1825,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1853,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1880,
+    "w": 245,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 1939,
+    "w": 451,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1998,
+    "w": 655,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2025,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2052,
+    "w": 462,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2128,
+    "w": 700,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2172,
+    "w": 440,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2216,
+    "w": 510,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2272,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2299,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2326,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2353,
+    "w": 553,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2396,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2424,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2451,
+    "w": 591,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2526,
+    "w": 648,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2570,
+    "w": 304,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2626,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2653,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2680,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2708,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2735,
+    "w": 190,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2778,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2805,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2832,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2859,
+    "w": 529,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2935,
+    "w": 616,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2979,
+    "w": 611,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3023,
+    "w": 663,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3067,
+    "w": 165,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3123,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3150,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3177,
+    "w": 707,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3204,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3231,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3275,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3302,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3329,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3356,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3383,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3411,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3438,
+    "w": 494,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3481,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3508,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3535,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3562,
+    "w": 482,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4169,
+    "w": 664,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 4191,
+    "w": 66,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 4262,
+    "w": 694,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4306,
+    "w": 573,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4350,
+    "w": 276,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4406,
+    "w": 666,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4434,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4461,
+    "w": 664,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4488,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4515,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4558,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4586,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4613,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4640,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4667,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4694,
+    "w": 614,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4769,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 4824,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4850,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4884,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4909,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4943,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4968,
+    "w": 125,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5002,
+    "w": 655,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5028,
+    "w": 170,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5061,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5087,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5120,
+    "w": 575,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5154,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5180,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5213,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5239,
+    "w": 161,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5272,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5298,
+    "w": 63,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5332,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5357,
+    "w": 84,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 5527,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 5562,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 5609,
+    "w": 209,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5643,
+    "w": 123,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5676,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5710,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5744,
+    "w": 186,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5777,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5811,
+    "w": 212,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 5635,
+    "w": 724,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5663,
+    "w": 398,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5718,
+    "w": 201,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 5973,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 5992,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 6853,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 7196,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 7238,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7260,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7305,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7323,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7341,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 7196,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 7238,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7260,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7305,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7323,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7341,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 7196,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 7238,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7260,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7305,
+    "w": 331,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7323,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 7519,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 7533,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7566,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7589,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7611,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7516,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 7558,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7596,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7634,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7673,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7711,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7516,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 7558,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7596,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7634,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7673,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7711,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7516,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 7558,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7596,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7634,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7673,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7711,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7823,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 7823,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

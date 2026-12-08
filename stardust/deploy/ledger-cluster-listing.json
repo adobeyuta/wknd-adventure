@@ -1,0 +1,56 @@
+{
+  "/basecamp": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-18T07:35:34.329Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/community": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-18T07:35:40.554Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/destinations": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-18T07:45:29.775Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/expeditions": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-18T07:45:36.470Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/field-notes": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-18T07:35:57.258Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  },
+  "/gear": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-18T07:45:42.752Z",
+    "put": 200,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-3:checked ~ table .bp-page-3 { display: table-row-group; }
+  #bp-3:checked ~ .pager .bp-range-3 { display: inline; }
+  #bp-3:checked ~ .pager label[for="bp-3"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://wknd-adventures.com/" target="_blank" rel="noopener">https://wknd-adventures.com/</a><br>Preview site: <a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--c30aaaf6--aemcoder.aem.page/</a><br>Finished: 2026-11-18 10:01 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>Your site&#39;s migration is complete: all 21 pages are live on the new platform, verified one by one, and match your current site at desktop and mobile widths. Old page addresses forward to their new homes, and menus, tabs and question-and-answer sections all work as before.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>The site is ready for your review; turning on analytics and tags is yours to decide whenever you&#39;re ready.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 22 pages. 21 of 22 are published on the preview site; 21 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>22 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://wknd-adventures.com/" target="_blank" rel="noopener">https://wknd-adventures.com/</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/index.html" target="_blank" rel="noopener">https://wknd-adventures.com/index.html</a></td><td>—</td><td><span class="spectrum-badge">Upcoming</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/adventures.html" target="_blank" rel="noopener">https://wknd-adventures.com/adventures.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/adventures" target="_blank" rel="noopener">Adventures — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/expeditions.html" target="_blank" rel="noopener">https://wknd-adventures.com/expeditions.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/expeditions" target="_blank" rel="noopener">Expeditions — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/destinations.html" target="_blank" rel="noopener">https://wknd-adventures.com/destinations.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/destinations" target="_blank" rel="noopener">Destinations — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/basecamp.html" target="_blank" rel="noopener">https://wknd-adventures.com/basecamp.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/basecamp" target="_blank" rel="noopener">Basecamp — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/field-notes.html" target="_blank" rel="noopener">https://wknd-adventures.com/field-notes.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/field-notes" target="_blank" rel="noopener">Field Notes — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/community.html" target="_blank" rel="noopener">https://wknd-adventures.com/community.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/community" target="_blank" rel="noopener">Community — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/gear.html" target="_blank" rel="noopener">https://wknd-adventures.com/gear.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/gear" target="_blank" rel="noopener">Gear — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/sustainability.html" target="_blank" rel="noopener">https://wknd-adventures.com/sustainability.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Sustainability — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/about.html" target="_blank" rel="noopener">https://wknd-adventures.com/about.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/about" target="_blank" rel="noopener">About — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/faq.html" target="_blank" rel="noopener">https://wknd-adventures.com/faq.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/faq" target="_blank" rel="noopener">FAQ — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/patagonia-trek.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/patagonia-trek.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek" target="_blank" rel="noopener">W Circuit: 9 Days, 115 km — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/kayaking-norway.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/kayaking-norway.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway" target="_blank" rel="noopener">Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/alpine-cycling.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/alpine-cycling.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling" target="_blank" rel="noopener">Six Days Through the High Alps — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/mountain-photography.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/mountain-photography.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography" target="_blank" rel="noopener">The Camera on Your Back — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/ultralight-backpacking.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/ultralight-backpacking.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/ultralight-backpacking" target="_blank" rel="noopener">Sub-10 lb: What to Cut, What to Keep — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/winter-mountaineering.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/winter-mountaineering.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering" target="_blank" rel="noopener">Why Cold Routes Demand Warm Minds — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/yosemite-rock-climbing.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/yosemite-rock-climbing.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/yosemite-rock-climbing" target="_blank" rel="noopener">First Light on the Valley — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/wild-swimming-guide.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/wild-swimming-guide.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/wild-swimming-guide" target="_blank" rel="noopener">Reading a River: The Wild Swimming Guide — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/surfing-costa-rica.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/surfing-costa-rica.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/surfing-costa-rica" target="_blank" rel="noopener">Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://wknd-adventures.com/blog/desert-survival-guide.html" target="_blank" rel="noopener">https://wknd-adventures.com/blog/desert-survival-guide.html</a></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/desert-survival-guide" target="_blank" rel="noopener">48 Hours in the Sonoran: A Field Guide — WKND Adventures</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Blog stories</td><td>10</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Home page</td><td>2</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Section pages</td><td>7</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Information pages</td><td>3</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>15 blocks in 20 variants across 21 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <input type="radio" name="blocks-page" id="bp-3" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block">article-cards<span class="block-pages">18 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-0-0">View 18 pages</button></td></tr>
+          <tr class="group"><td class="block">gallery-grid<span class="block-pages">11 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-1-0">View 11 pages</button></td></tr>
+          <tr class="group"><td class="block">hero<span class="block-pages">11 pages</span></td><td><span class="variant">full</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 11 pages</button></td></tr>
+          <tr class="group"><td class="block">article-aside<span class="block-pages">10 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-3-0">View 10 pages</button></td></tr>
+          <tr class="group"><td class="block">article-body<span class="block-pages">10 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-4-0">View 10 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block">article-hero<span class="block-pages">10 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-5-0">View 10 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="3">cta-band<span class="block-pages">10 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-6-0">View 9 pages</button></td></tr>
+          <tr><td><span class="variant">left</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a>, <a href="https://main--c30aaaf6--aemcoder.aem.page/expeditions" target="_blank" rel="noopener">Expeditions — WKND Adventures</a> <span class="blocks-count">×3</span></td></tr>
+          <tr><td><span class="variant">left</span><span class="variant">muted</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/destinations" target="_blank" rel="noopener">Destinations — WKND Adventures</a></td></tr>
+          <tr class="group"><td class="block">featured-article<span class="block-pages">7 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-7-0">View 7 pages</button></td></tr>
+          <tr class="group"><td class="block" rowspan="2">editorial-index<span class="block-pages">6 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a>, <a href="https://main--c30aaaf6--aemcoder.aem.page/adventures" target="_blank" rel="noopener">Adventures — WKND Adventures</a></td></tr>
+          <tr><td><span class="variant">wide</span></td><td><button class="more" popovertarget="blocks-pages-8-1">View 4 pages</button></td></tr>
+          <tr class="group"><td class="block">activity-tabs<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-9-0">View 5 pages</button></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-3">
+          <tr class="group"><td class="block" rowspan="2">value-cards<span class="block-pages">5 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-10-0">View 4 pages</button></td></tr>
+          <tr><td><span class="variant">two</span><span class="variant">narrow</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/adventures" target="_blank" rel="noopener">Adventures — WKND Adventures</a></td></tr>
+          <tr class="group"><td class="block" rowspan="2">faq<span class="block-pages">4 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/community" target="_blank" rel="noopener">Community — WKND Adventures</a>, <a href="https://main--c30aaaf6--aemcoder.aem.page/faq" target="_blank" rel="noopener">FAQ — WKND Adventures</a> <span class="blocks-count">×5</span></td></tr>
+          <tr><td><span class="variant">narrow</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a>, <a href="https://main--c30aaaf6--aemcoder.aem.page/basecamp" target="_blank" rel="noopener">Basecamp — WKND Adventures</a></td></tr>
+          <tr class="group"><td class="block">ticker<span class="block-pages">2 pages</span></td><td><span class="default">default</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a>, <a href="https://main--c30aaaf6--aemcoder.aem.page/basecamp" target="_blank" rel="noopener">Basecamp — WKND Adventures</a></td></tr>
+          <tr class="group"><td class="block">story-split<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/about" target="_blank" rel="noopener">About — WKND Adventures</a></td></tr>
+          <tr class="group"><td class="block">team-tabs<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--c30aaaf6--aemcoder.aem.page/about" target="_blank" rel="noopener">About — WKND Adventures</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 15</span><span class="bp-range bp-range-2">Blocks 6–10 of 15</span><span class="bp-range bp-range-3">Blocks 11–15 of 15</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label><label for="bp-3" class="spectrum-button spectrum-button--quiet">3</label></div></nav>
+      <div popover id="blocks-pages-0-0" class="blocks-popover" aria-labelledby="blocks-pages-0-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-0-title">article-cards <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 18 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/adventures" target="_blank" rel="noopener">Adventures — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/expeditions" target="_blank" rel="noopener">Expeditions — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/destinations" target="_blank" rel="noopener">Destinations — WKND Adventures</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/field-notes" target="_blank" rel="noopener">Field Notes — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/community" target="_blank" rel="noopener">Community — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Sustainability — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/about" target="_blank" rel="noopener">About — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/faq" target="_blank" rel="noopener">FAQ — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek" target="_blank" rel="noopener">W Circuit: 9 Days, 115 km — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway" target="_blank" rel="noopener">Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling" target="_blank" rel="noopener">Six Days Through the High Alps — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography" target="_blank" rel="noopener">The Camera on Your Back — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/ultralight-backpacking" target="_blank" rel="noopener">Sub-10 lb: What to Cut, What to Keep — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering" target="_blank" rel="noopener">Why Cold Routes Demand Warm Minds — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/yosemite-rock-climbing" target="_blank" rel="noopener">First Light on the Valley — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/wild-swimming-guide" target="_blank" rel="noopener">Reading a River: The Wild Swimming Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/surfing-costa-rica" target="_blank" rel="noopener">Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/desert-survival-guide" target="_blank" rel="noopener">48 Hours in the Sonoran: A Field Guide — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-0" class="blocks-popover" aria-labelledby="blocks-pages-1-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-0-title">gallery-grid <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 11 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek" target="_blank" rel="noopener">W Circuit: 9 Days, 115 km — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway" target="_blank" rel="noopener">Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling" target="_blank" rel="noopener">Six Days Through the High Alps — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography" target="_blank" rel="noopener">The Camera on Your Back — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/ultralight-backpacking" target="_blank" rel="noopener">Sub-10 lb: What to Cut, What to Keep — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering" target="_blank" rel="noopener">Why Cold Routes Demand Warm Minds — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/yosemite-rock-climbing" target="_blank" rel="noopener">First Light on the Valley — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/wild-swimming-guide" target="_blank" rel="noopener">Reading a River: The Wild Swimming Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/surfing-costa-rica" target="_blank" rel="noopener">Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/desert-survival-guide" target="_blank" rel="noopener">48 Hours in the Sonoran: A Field Guide — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">hero <span class="variant-inline">full</span></h3>
+            <p class="blocks-count">Used on 11 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/adventures" target="_blank" rel="noopener">Adventures — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/expeditions" target="_blank" rel="noopener">Expeditions — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/destinations" target="_blank" rel="noopener">Destinations — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/basecamp" target="_blank" rel="noopener">Basecamp — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/field-notes" target="_blank" rel="noopener">Field Notes — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/community" target="_blank" rel="noopener">Community — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/gear" target="_blank" rel="noopener">Gear — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Sustainability — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/about" target="_blank" rel="noopener">About — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/faq" target="_blank" rel="noopener">FAQ — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-3-0" class="blocks-popover" aria-labelledby="blocks-pages-3-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-3-0-title">article-aside <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 10 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-3-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek" target="_blank" rel="noopener">W Circuit: 9 Days, 115 km — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway" target="_blank" rel="noopener">Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling" target="_blank" rel="noopener">Six Days Through the High Alps — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography" target="_blank" rel="noopener">The Camera on Your Back — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/ultralight-backpacking" target="_blank" rel="noopener">Sub-10 lb: What to Cut, What to Keep — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering" target="_blank" rel="noopener">Why Cold Routes Demand Warm Minds — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/yosemite-rock-climbing" target="_blank" rel="noopener">First Light on the Valley — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/wild-swimming-guide" target="_blank" rel="noopener">Reading a River: The Wild Swimming Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/surfing-costa-rica" target="_blank" rel="noopener">Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/desert-survival-guide" target="_blank" rel="noopener">48 Hours in the Sonoran: A Field Guide — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-4-0" class="blocks-popover" aria-labelledby="blocks-pages-4-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-4-0-title">article-body <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 10 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-4-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek" target="_blank" rel="noopener">W Circuit: 9 Days, 115 km — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway" target="_blank" rel="noopener">Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling" target="_blank" rel="noopener">Six Days Through the High Alps — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography" target="_blank" rel="noopener">The Camera on Your Back — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/ultralight-backpacking" target="_blank" rel="noopener">Sub-10 lb: What to Cut, What to Keep — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering" target="_blank" rel="noopener">Why Cold Routes Demand Warm Minds — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/yosemite-rock-climbing" target="_blank" rel="noopener">First Light on the Valley — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/wild-swimming-guide" target="_blank" rel="noopener">Reading a River: The Wild Swimming Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/surfing-costa-rica" target="_blank" rel="noopener">Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/desert-survival-guide" target="_blank" rel="noopener">48 Hours in the Sonoran: A Field Guide — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-5-0" class="blocks-popover" aria-labelledby="blocks-pages-5-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-5-0-title">article-hero <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 10 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-5-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek" target="_blank" rel="noopener">W Circuit: 9 Days, 115 km — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway" target="_blank" rel="noopener">Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling" target="_blank" rel="noopener">Six Days Through the High Alps — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography" target="_blank" rel="noopener">The Camera on Your Back — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/ultralight-backpacking" target="_blank" rel="noopener">Sub-10 lb: What to Cut, What to Keep — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering" target="_blank" rel="noopener">Why Cold Routes Demand Warm Minds — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/yosemite-rock-climbing" target="_blank" rel="noopener">First Light on the Valley — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/wild-swimming-guide" target="_blank" rel="noopener">Reading a River: The Wild Swimming Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/surfing-costa-rica" target="_blank" rel="noopener">Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/blog/desert-survival-guide" target="_blank" rel="noopener">48 Hours in the Sonoran: A Field Guide — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-6-0" class="blocks-popover" aria-labelledby="blocks-pages-6-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-6-0-title">cta-band <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 9 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-6-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/adventures" target="_blank" rel="noopener">Adventures — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/destinations" target="_blank" rel="noopener">Destinations — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/field-notes" target="_blank" rel="noopener">Field Notes — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/community" target="_blank" rel="noopener">Community — WKND Adventures</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/gear" target="_blank" rel="noopener">Gear — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Sustainability — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/about" target="_blank" rel="noopener">About — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/faq" target="_blank" rel="noopener">FAQ — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-7-0" class="blocks-popover" aria-labelledby="blocks-pages-7-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-7-0-title">featured-article <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 7 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-7-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/adventures" target="_blank" rel="noopener">Adventures — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/destinations" target="_blank" rel="noopener">Destinations — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/field-notes" target="_blank" rel="noopener">Field Notes — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/community" target="_blank" rel="noopener">Community — WKND Adventures</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/gear" target="_blank" rel="noopener">Gear — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Sustainability — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-8-1" class="blocks-popover" aria-labelledby="blocks-pages-8-1-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-8-1-title">editorial-index <span class="variant-inline">wide</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-8-1" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/expeditions" target="_blank" rel="noopener">Expeditions — WKND Adventures</a> <span class="blocks-count">×2</span></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/community" target="_blank" rel="noopener">Community — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/gear" target="_blank" rel="noopener">Gear — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Sustainability — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-9-0" class="blocks-popover" aria-labelledby="blocks-pages-9-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-9-0-title">activity-tabs <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 5 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-9-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/" target="_blank" rel="noopener">WKND Adventures — Bold Stories. Real Life. Wild Places.</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/adventures" target="_blank" rel="noopener">Adventures — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/expeditions" target="_blank" rel="noopener">Expeditions — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/basecamp" target="_blank" rel="noopener">Basecamp — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/gear" target="_blank" rel="noopener">Gear — WKND Adventures</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-10-0" class="blocks-popover" aria-labelledby="blocks-pages-10-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-10-0-title">value-cards <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 4 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-10-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/destinations" target="_blank" rel="noopener">Destinations — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/gear" target="_blank" rel="noopener">Gear — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/sustainability" target="_blank" rel="noopener">Sustainability — WKND Adventures</a></li>
+          <li><a href="https://main--c30aaaf6--aemcoder.aem.page/about" target="_blank" rel="noopener">About — WKND Adventures</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

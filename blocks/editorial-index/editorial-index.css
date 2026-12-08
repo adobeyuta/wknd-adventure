@@ -1,0 +1,82 @@
+/* Editorial index — canon .editorial-index (values lifted from canon.css) */
+
+/* the block sits in a canon .container--narrow */
+main > .section > .editorial-index-wrapper {
+  max-width: var(--container-narrow);
+}
+
+/* variant wide — the index sits in a full canon .container (listing siblings) */
+main > .section > .editorial-index-wrapper:has(> .editorial-index.wide) {
+  max-width: var(--container-max);
+}
+
+.editorial-index .editorial-index-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.editorial-index .editorial-index-item {
+  align-items: start;
+  border-top: 1px solid var(--color-amber);
+  display: grid;
+  gap: var(--space-lg);
+  grid-template-columns: 3rem 1fr;
+  padding-block: var(--space-xl);
+}
+
+.editorial-index .editorial-index-item:last-child {
+  border-bottom: 1px solid var(--color-amber);
+}
+
+.editorial-index .editorial-index-number p {
+  color: var(--color-amber);
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  margin: 0;
+}
+
+/* heading = canon h3.h4-heading.utility-margin-bottom-md (.section h3 keeps sm) */
+.editorial-index .editorial-index-body :is(h2, h3, h4, h5, h6) {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--space-sm);
+}
+
+/* copy = canon p.paragraph-lg.utility-text-secondary */
+.editorial-index .editorial-index-body p {
+  color: var(--color-gray-500);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+}
+
+.inverse-section .editorial-index .editorial-index-body p {
+  color: hsl(0deg 0% 100% / 55%);
+}
+
+/* inline link in the copy = canon .text-button */
+.editorial-index .editorial-index-body p a {
+  align-items: center;
+  color: inherit;
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  gap: var(--space-xs);
+  letter-spacing: 0.06em;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+@media (width >= 769px) {
+  .editorial-index .editorial-index-item {
+    gap: var(--space-2xl);
+    grid-template-columns: 5rem 1fr;
+  }
+
+  .editorial-index .editorial-index-number p {
+    font-size: 3.5rem;
+  }
+}

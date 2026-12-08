@@ -1,0 +1,1288 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-18T05:12:29.399Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/",
+  "at": "2026-11-18T05:12:13.776Z",
+  "docH": 5579
+ },
+ "eds": {
+  "url": "http://localhost:8791/index-proposed.html",
+  "at": "2026-11-18T05:12:29.133Z",
+  "docH": 5579
+ },
+ "results": [
+  {
+   "sel": ".tab-pane.is-active .article-card=.tab-pane.is-active .article-card",
+   "family": "article-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:winter mountaineering on steep snow slop",
+       "role": "image",
+       "text": "winter mountaineering on steep snow slope",
+       "edsText": "winter mountaineering on steep snow slope",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 371,
+        "h": 232
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 371,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:winter",
+       "role": "text",
+       "text": "winter",
+       "edsText": "winter",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 265,
+        "w": 73,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 265,
+        "w": 73,
+        "h": 25,
+        "sel": "div.tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:why cold routes demand warm minds",
+       "role": "heading",
+       "text": "why cold routes demand warm minds",
+       "edsText": "why cold routes demand warm minds",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 302,
+        "w": 339,
+        "h": 31
+       },
+       "eds": {
+        "x": 17,
+        "y": 302,
+        "w": 339,
+        "h": 31,
+        "sel": "h3.h6-heading.utility-margin-bottom-sm",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/15/700",
+        "eds": "14/15/700"
+       }
+      },
+      {
+       "key": "text:winter mountaineering primer",
+       "role": "text",
+       "text": "winter mountaineering primer",
+       "edsText": "winter mountaineering primer",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 357,
+        "w": 339,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 357,
+        "w": 339,
+        "h": 18,
+        "sel": "p.paragraph-sm.utility-text-secondary",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1359,
+       "w": 373,
+       "h": 400
+      },
+      "eds": {
+       "x": 144,
+       "y": 1359,
+       "w": 373,
+       "h": 400
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:w circuit patagonia",
+       "role": "image",
+       "text": "w circuit patagonia",
+       "edsText": "w circuit patagonia",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 371,
+        "h": 232
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 371,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:expedition",
+       "role": "text",
+       "text": "expedition",
+       "edsText": "expedition",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 265,
+        "w": 107,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 265,
+        "w": 107,
+        "h": 25,
+        "sel": "div.tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:w circuit, patagonia",
+       "role": "heading",
+       "text": "w circuit, patagonia",
+       "edsText": "w circuit, patagonia",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 302,
+        "w": 339,
+        "h": 15
+       },
+       "eds": {
+        "x": 17,
+        "y": 302,
+        "w": 339,
+        "h": 15,
+        "sel": "h3.h6-heading.utility-margin-bottom-sm",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/15/700",
+        "eds": "14/15/700"
+       }
+      },
+      {
+       "key": "text:9 days, 115 km in torres del paine",
+       "role": "text",
+       "text": "9 days, 115 km in torres del paine",
+       "edsText": "9 days, 115 km in torres del paine",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 341,
+        "w": 339,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 341,
+        "w": 339,
+        "h": 18,
+        "sel": "p.paragraph-sm.utility-text-secondary",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 533,
+       "y": 1359,
+       "w": 373,
+       "h": 400
+      },
+      "eds": {
+       "x": 533,
+       "y": 1359,
+       "w": 373,
+       "h": 400
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:yosemite rock climbing",
+       "role": "image",
+       "text": "yosemite rock climbing",
+       "edsText": "yosemite rock climbing",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 371,
+        "h": 232
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 371,
+        "h": 232,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:climbing",
+       "role": "text",
+       "text": "climbing",
+       "edsText": "climbing",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 265,
+        "w": 91,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 265,
+        "w": 91,
+        "h": 25,
+        "sel": "div.tag",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:first light on the valley",
+       "role": "heading",
+       "text": "first light on the valley",
+       "edsText": "first light on the valley",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 302,
+        "w": 339,
+        "h": 15
+       },
+       "eds": {
+        "x": 17,
+        "y": 302,
+        "w": 339,
+        "h": 15,
+        "sel": "h3.h6-heading.utility-margin-bottom-sm",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/15/700",
+        "eds": "14/15/700"
+       }
+      },
+      {
+       "key": "text:yosemite beginner guide",
+       "role": "text",
+       "text": "yosemite beginner guide",
+       "edsText": "yosemite beginner guide",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 341,
+        "w": 339,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 341,
+        "w": 339,
+        "h": 18,
+        "sel": "p.paragraph-sm.utility-text-secondary",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 923,
+       "y": 1359,
+       "w": 373,
+       "h": 400
+      },
+      "eds": {
+       "x": 923,
+       "y": 1359,
+       "w": 373,
+       "h": 400
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".faq-item=.faq-item",
+   "family": "faq-item",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.container--narrow > div.faq-list > div.faq-item"
+     },
+     "eds": {
+      "path": "div.container.container--narrow > div.faq-list > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "button:who is wknd adventures for?",
+       "role": "button",
+       "text": "who is wknd adventures for?",
+       "edsText": "who is wknd adventures for?",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 718,
+        "h": 54
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 718,
+        "h": 54,
+        "sel": "button.faq-question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/0/600",
+        "eds": "18/0/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 360,
+       "y": 2583,
+       "w": 720,
+       "h": 56
+      },
+      "eds": {
+       "x": 360,
+       "y": 2583,
+       "w": 720,
+       "h": 56
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.container--narrow > div.faq-list > div.faq-item"
+     },
+     "eds": {
+      "path": "div.container.container--narrow > div.faq-list > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "button:are route conditions kept up to date?",
+       "role": "button",
+       "text": "are route conditions kept up to date?",
+       "edsText": "are route conditions kept up to date?",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 718,
+        "h": 54
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 718,
+        "h": 54,
+        "sel": "button.faq-question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/0/600",
+        "eds": "18/0/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 360,
+       "y": 2651,
+       "w": 720,
+       "h": 56
+      },
+      "eds": {
+       "x": 360,
+       "y": 2651,
+       "w": 720,
+       "h": 56
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.container--narrow > div.faq-list > div.faq-item"
+     },
+     "eds": {
+      "path": "div.container.container--narrow > div.faq-list > div.faq-item"
+     },
+     "rows": [
+      {
+       "key": "button:can i contribute a story?",
+       "role": "button",
+       "text": "can i contribute a story?",
+       "edsText": "can i contribute a story?",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 718,
+        "h": 54
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 718,
+        "h": 54,
+        "sel": "button.faq-question",
+        "role": "button"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/0/600",
+        "eds": "18/0/600"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 360,
+       "y": 2719,
+       "w": 720,
+       "h": 56
+      },
+      "eds": {
+       "x": 360,
+       "y": 2719,
+       "w": 720,
+       "h": 56
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 1,
+      "within": 1,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".editorial-index-item=.editorial-index-item",
+   "family": "editorial-index-item",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.container--narrow > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.container.container--narrow > ol.editorial-index > li.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:01",
+       "role": "text",
+       "text": "01",
+       "edsText": "01",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 80,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 80,
+        "h": 56,
+        "sel": "span.editorial-index-number",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "56/56/700",
+        "eds": "56/56/700"
+       }
+      },
+      {
+       "key": "heading:we go first",
+       "role": "heading",
+       "text": "we go first",
+       "edsText": "we go first",
+       "byPosition": false,
+       "origin": {
+        "x": 128,
+        "y": 33,
+        "w": 592,
+        "h": 26
+       },
+       "eds": {
+        "x": 128,
+        "y": 33,
+        "w": 592,
+        "h": 26,
+        "sel": "h3.h4-heading.utility-margin-bottom-md",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:every route published on wknd adventures",
+       "role": "text",
+       "text": "every route published on wknd adventures has been completed ",
+       "edsText": "every route published on wknd adventures has been completed ",
+       "byPosition": false,
+       "origin": {
+        "x": 128,
+        "y": 71,
+        "w": 592,
+        "h": 173
+       },
+       "eds": {
+        "x": 128,
+        "y": 71,
+        "w": 592,
+        "h": 173,
+        "sel": "p.paragraph-lg.utility-text-secondary",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 360,
+       "y": 2991,
+       "w": 720,
+       "h": 292
+      },
+      "eds": {
+       "x": 360,
+       "y": 2991,
+       "w": 720,
+       "h": 292
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.container--narrow > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.container.container--narrow > ol.editorial-index > li.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:02",
+       "role": "text",
+       "text": "02",
+       "edsText": "02",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 80,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 80,
+        "h": 56,
+        "sel": "span.editorial-index-number",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "56/56/700",
+        "eds": "56/56/700"
+       }
+      },
+      {
+       "key": "heading:we document everything",
+       "role": "heading",
+       "text": "we document everything",
+       "edsText": "we document everything",
+       "byPosition": false,
+       "origin": {
+        "x": 128,
+        "y": 33,
+        "w": 592,
+        "h": 26
+       },
+       "eds": {
+        "x": 128,
+        "y": 33,
+        "w": 592,
+        "h": 26,
+        "sel": "h3.h4-heading.utility-margin-bottom-md",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:a wknd trip report is not a summary. it'",
+       "role": "text",
+       "text": "a wknd trip report is not a summary. it's a working document",
+       "edsText": "a wknd trip report is not a summary. it's a working document",
+       "byPosition": false,
+       "origin": {
+        "x": 128,
+        "y": 71,
+        "w": 592,
+        "h": 202
+       },
+       "eds": {
+        "x": 128,
+        "y": 71,
+        "w": 592,
+        "h": 202,
+        "sel": "p.paragraph-lg.utility-text-secondary",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 360,
+       "y": 3283,
+       "w": 720,
+       "h": 321
+      },
+      "eds": {
+       "x": 360,
+       "y": 3283,
+       "w": 720,
+       "h": 321
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.container--narrow > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.container.container--narrow > ol.editorial-index > li.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:03",
+       "role": "text",
+       "text": "03",
+       "edsText": "03",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 80,
+        "h": 56
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 80,
+        "h": 56,
+        "sel": "span.editorial-index-number",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "56/56/700",
+        "eds": "56/56/700"
+       }
+      },
+      {
+       "key": "heading:we update our work",
+       "role": "heading",
+       "text": "we update our work",
+       "edsText": "we update our work",
+       "byPosition": false,
+       "origin": {
+        "x": 128,
+        "y": 33,
+        "w": 592,
+        "h": 26
+       },
+       "eds": {
+        "x": 128,
+        "y": 33,
+        "w": 592,
+        "h": 26,
+        "sel": "h3.h4-heading.utility-margin-bottom-md",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:routes change. bridges wash out. access ",
+       "role": "text",
+       "text": "routes change. bridges wash out. access agreements expire. f",
+       "edsText": "routes change. bridges wash out. access agreements expire. f",
+       "byPosition": false,
+       "origin": {
+        "x": 128,
+        "y": 71,
+        "w": 592,
+        "h": 173
+       },
+       "eds": {
+        "x": 128,
+        "y": 71,
+        "w": 592,
+        "h": 173,
+        "sel": "p.paragraph-lg.utility-text-secondary",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 360,
+       "y": 3604,
+       "w": 720,
+       "h": 293
+      },
+      "eds": {
+       "x": 360,
+       "y": 3604,
+       "w": 720,
+       "h": 293
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grid-images .gallery-img=.grid-images .gallery-img",
+   "family": "gallery-img",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 4113,
+       "w": 368,
+       "h": 280
+      },
+      "eds": {
+       "x": 144,
+       "y": 4113,
+       "w": 368,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 4113,
+       "w": 368,
+       "h": 280
+      },
+      "eds": {
+       "x": 536,
+       "y": 4113,
+       "w": 368,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 928,
+       "y": 4113,
+       "w": 368,
+       "h": 280
+      },
+      "eds": {
+       "x": 928,
+       "y": 4113,
+       "w": 368,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 12,
+  "within": 24,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

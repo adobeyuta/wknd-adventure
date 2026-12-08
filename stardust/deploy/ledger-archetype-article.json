@@ -1,0 +1,11 @@
+{
+  "/blog/patagonia-trek": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-11-18T06:55:51.304Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

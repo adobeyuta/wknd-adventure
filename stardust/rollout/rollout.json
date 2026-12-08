@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-18T05:56:10.568Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://wknd-adventures.com/",
+    "da": {
+      "org": "aemcoder",
+      "site": "c30aaaf6",
+      "ref": "main"
+    },
+    "liveHost": "main--c30aaaf6--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 21,
+    "discovered": 22,
+    "capped": true,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-11-18T09:59:17.107Z",
+    "pages": {
+      "total": 21,
+      "verified": 21,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 17,
+      "converted": 15,
+      "pending": 2
+    },
+    "verifyFailures": 0
+  }
+}

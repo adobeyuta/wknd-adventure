@@ -1,0 +1,493 @@
+[live-session] waiting to pace live navigations to wknd-adventures.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 928 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/blog-patagonia-trek-html-1440/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 8096,
+  "textLen": 9739,
+  "images": [
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "1440x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "alex-iby-343837.jpg",
+    "natural": "1000x1344",
+    "rendered": "80x80",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "camp-summer-night.jpg",
+    "natural": "1620x1080",
+    "rendered": "1440x520",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "alaskan-landscape-01.jpg",
+    "natural": "1280x853",
+    "rendered": "1440x520",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hiking-campaign.jpg",
+    "natural": "1620x1080",
+    "rendered": "368x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dorado-fish-03.jpg",
+    "natural": "1280x853",
+    "rendered": "368x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "milkyway-amazon.jpg",
+    "natural": "1280x853",
+    "rendered": "368x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-238491803.jpeg",
+    "natural": "1447x964",
+    "rendered": "1152x360",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277768563.jpeg",
+    "natural": "1447x964",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-185324648.jpg",
+    "natural": "1000x667",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "W Circuit: 9 Days, 115 km, One L",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Days 1–2: Into the Park",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Days 3–4: The French Valley and ",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Days 5–6: Gear Failures and Grey",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Days 7–9: The Long Return and Wi",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Weather Reality Check",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The Permit System: What Actually",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The Logistics That Broke Us (and",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What We Carried",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What We Carried",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "32px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "In the Field",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "More Stories",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mountain Photography",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ultralight Backpacking",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Desert Survival Guide",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "article-byline",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "container",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 8096,
+  "textLen": 9739,
+  "images": [
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "1440x550",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "alex-iby-343837.jpg",
+    "natural": "1000x1344",
+    "rendered": "80x80",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "camp-summer-night.jpg",
+    "natural": "1620x1080",
+    "rendered": "1440x520",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "alaskan-landscape-01.jpg",
+    "natural": "1280x853",
+    "rendered": "1440x520",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "hiking-campaign.jpg",
+    "natural": "1620x1080",
+    "rendered": "368x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "dorado-fish-03.jpg",
+    "natural": "1280x853",
+    "rendered": "368x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "milkyway-amazon.jpg",
+    "natural": "1280x853",
+    "rendered": "368x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-238491803.jpeg",
+    "natural": "1447x964",
+    "rendered": "1152x360",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277768563.jpeg",
+    "natural": "1447x964",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-185324648.jpg",
+    "natural": "1000x667",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "W Circuit: 9 Days, 115 km, One L",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Days 1–2: Into the Park",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Days 3–4: The French Valley and ",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Days 5–6: Gear Failures and Grey",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Days 7–9: The Long Return and Wi",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Weather Reality Check",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The Permit System: What Actually",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The Logistics That Broke Us (and",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What We Carried",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "What We Carried",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "32px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "In the Field",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "More Stories",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mountain Photography",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ultralight Backpacking",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Desert Survival Guide",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "article-byline",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "container",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   }
+  ]
+ }
+}

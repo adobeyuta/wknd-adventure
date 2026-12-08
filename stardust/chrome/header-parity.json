@@ -1,0 +1,18 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-11-18T06:13:41.789Z",
+ "source": "https://wknd-adventures.com/",
+ "build": "https://main--c30aaaf6--aemcoder.aem.page/",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "counts": {
+  "error": 0,
+  "warn": 0,
+  "decided": 0
+ },
+ "findings": []
+}

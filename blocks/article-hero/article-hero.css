@@ -1,0 +1,140 @@
+/* Article hero — canon .hero-section + .article-byline (values lifted from canon.css) */
+main > .section.article-hero-container {
+  padding: 0;
+}
+
+main > .section > .article-hero-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.article-hero .hero-section {
+  align-items: center;
+  display: flex;
+  min-height: 55vh;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+}
+
+.article-hero.full .hero-section {
+  min-height: 65vh;
+}
+
+.article-hero .hero-bg {
+  inset: 0;
+  position: absolute;
+}
+
+.article-hero .hero-bg picture {
+  display: block;
+  height: 100%;
+}
+
+.article-hero .hero-bg img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.article-hero .hero-content {
+  color: var(--color-white);
+  padding-block: var(--space-xl);
+  position: relative;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 35%);
+  width: 100%;
+  z-index: 2;
+}
+
+.article-hero .container {
+  margin-inline: auto;
+  max-width: var(--container-max);
+  padding-inline: var(--container-padding);
+}
+
+.article-hero .hero-content p {
+  margin: 0;
+}
+
+/* eyebrow = canon .tag */
+.article-hero .hero-eyebrow p {
+  align-items: center;
+  background-color: var(--color-amber);
+  border-radius: var(--radius-full);
+  color: var(--color-white);
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: var(--space-xxs) var(--space-xs);
+  padding-bottom: calc(var(--space-xxs) - 1px);
+  padding-top: calc(var(--space-xxs) + 1px);
+  text-shadow: none;
+}
+
+.article-hero .hero-eyebrow + .hero-title {
+  margin-top: var(--space-md);
+}
+
+/* title = canon h1.h1-heading.utility-margin-bottom-lg */
+.article-hero .hero-title :is(h1, h2, h3) {
+  color: var(--color-white);
+  font-size: var(--text-5xl);
+  letter-spacing: -0.02em;
+  margin: 0 0 var(--space-lg);
+}
+
+/* byline = canon .article-byline inside .hero-section */
+.article-hero .article-byline {
+  align-items: center;
+  border-top: 1px solid var(--color-gray-200);
+  display: flex;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-lg);
+  padding-top: var(--space-sm);
+}
+
+.article-hero .avatar {
+  border-radius: var(--radius-full);
+  flex-shrink: 0;
+  height: 5rem;
+  overflow: hidden;
+  width: 5rem;
+}
+
+.article-hero .avatar picture {
+  display: block;
+  height: 100%;
+}
+
+.article-hero .avatar img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.article-hero .article-byline-name p {
+  color: var(--color-white);
+  font-size: var(--text-base);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 2px;
+}
+
+.article-hero .article-byline-meta p {
+  color: hsl(0deg 0% 100% / 70%);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+
+.article-hero .hero-lead p {
+  color: hsl(0deg 0% 100% / 85%);
+}
+
+@media (width >= 769px) {
+  .article-hero .hero-content {
+    padding-block: var(--space-3xl);
+  }
+}

@@ -1,0 +1,841 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:migrate",
+    "writtenAt": "2026-11-18T08:35:53Z",
+    "stardustVersion": "0.39.4"
+  },
+  "site": {
+    "originUrl": "https://wknd-adventures.com/",
+    "deployUrl": null,
+    "extractedAt": "2026-11-18T04:47:55.812Z",
+    "pageCap": null,
+    "totalDiscovered": 22,
+    "crawled": 22
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-11-18T04:47:55.812Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "index",
+      "url": "https://wknd-adventures.com/",
+      "title": "WKND Adventures — Bold Stories. Real Life. Wild Places.",
+      "type": "landing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:34.117Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-18T05:20:26Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-18T05:20:26Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index.json",
+      "prototypePath": "stardust/prototypes/index-proposed.html",
+      "migratedPath": "stardust/migrated/index.html"
+    },
+    {
+      "slug": "index-html",
+      "url": "https://wknd-adventures.com/index.html",
+      "title": "WKND Adventures — Bold Stories. Real Life. Wild Places.",
+      "type": "landing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:35.515Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/index-html.json",
+      "prototypePath": null,
+      "migratedPath": null
+    },
+    {
+      "slug": "adventures-html",
+      "url": "https://wknd-adventures.com/adventures.html",
+      "title": "Adventures — WKND Adventures",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:37.315Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-18T05:42:29Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-18T05:42:29Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/adventures-html.json",
+      "prototypePath": "stardust/prototypes/adventures-html-proposed.html",
+      "migratedPath": "stardust/migrated/adventures.html"
+    },
+    {
+      "slug": "expeditions-html",
+      "url": "https://wknd-adventures.com/expeditions.html",
+      "title": "Expeditions — WKND Adventures",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:41.179Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/expeditions-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/expeditions.html"
+    },
+    {
+      "slug": "destinations-html",
+      "url": "https://wknd-adventures.com/destinations.html",
+      "title": "Destinations — WKND Adventures",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:42.267Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/destinations-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/destinations.html"
+    },
+    {
+      "slug": "basecamp-html",
+      "url": "https://wknd-adventures.com/basecamp.html",
+      "title": "Basecamp — WKND Adventures",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:44.392Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/basecamp-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/basecamp.html"
+    },
+    {
+      "slug": "field-notes-html",
+      "url": "https://wknd-adventures.com/field-notes.html",
+      "title": "Field Notes — WKND Adventures",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:48.116Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/field-notes-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/field-notes.html"
+    },
+    {
+      "slug": "community-html",
+      "url": "https://wknd-adventures.com/community.html",
+      "title": "Community — WKND Adventures",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:49.239Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/community-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/community.html"
+    },
+    {
+      "slug": "gear-html",
+      "url": "https://wknd-adventures.com/gear.html",
+      "title": "Gear — WKND Adventures",
+      "type": "listing",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:51.345Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/gear-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/gear.html"
+    },
+    {
+      "slug": "sustainability-html",
+      "url": "https://wknd-adventures.com/sustainability.html",
+      "title": "Sustainability — WKND Adventures",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:54.864Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/sustainability-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/sustainability.html"
+    },
+    {
+      "slug": "about-html",
+      "url": "https://wknd-adventures.com/about.html",
+      "title": "About — WKND Adventures",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:56.003Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-18T05:42:44Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-18T05:42:44Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/about-html.json",
+      "prototypePath": "stardust/prototypes/about-html-proposed.html",
+      "migratedPath": "stardust/migrated/about.html"
+    },
+    {
+      "slug": "faq-html",
+      "url": "https://wknd-adventures.com/faq.html",
+      "title": "FAQ — WKND Adventures",
+      "type": "static",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:40:58.431Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/faq-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/faq.html"
+    },
+    {
+      "slug": "blog-patagonia-trek-html",
+      "url": "https://wknd-adventures.com/blog/patagonia-trek.html",
+      "title": "W Circuit: 9 Days, 115 km — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:02.255Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-11-18T05:41:16Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-11-18T05:41:16Z",
+          "approvedBy": "hands-off"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:52Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-patagonia-trek-html.json",
+      "prototypePath": "stardust/prototypes/blog-patagonia-trek-html-proposed.html",
+      "migratedPath": "stardust/migrated/blog/patagonia-trek.html"
+    },
+    {
+      "slug": "blog-kayaking-norway-html",
+      "url": "https://wknd-adventures.com/blog/kayaking-norway.html",
+      "title": "Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:04.087Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-kayaking-norway-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/kayaking-norway.html"
+    },
+    {
+      "slug": "blog-alpine-cycling-html",
+      "url": "https://wknd-adventures.com/blog/alpine-cycling.html",
+      "title": "Six Days Through the High Alps — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:06.867Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-alpine-cycling-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/alpine-cycling.html"
+    },
+    {
+      "slug": "blog-mountain-photography-html",
+      "url": "https://wknd-adventures.com/blog/mountain-photography.html",
+      "title": "The Camera on Your Back — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:10.212Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-mountain-photography-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/mountain-photography.html"
+    },
+    {
+      "slug": "blog-ultralight-backpacking-html",
+      "url": "https://wknd-adventures.com/blog/ultralight-backpacking.html",
+      "title": "Sub-10 lb: What to Cut, What to Keep — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:11.831Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-ultralight-backpacking-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/ultralight-backpacking.html"
+    },
+    {
+      "slug": "blog-winter-mountaineering-html",
+      "url": "https://wknd-adventures.com/blog/winter-mountaineering.html",
+      "title": "Why Cold Routes Demand Warm Minds — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:14.817Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-winter-mountaineering-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/winter-mountaineering.html"
+    },
+    {
+      "slug": "blog-yosemite-rock-climbing-html",
+      "url": "https://wknd-adventures.com/blog/yosemite-rock-climbing.html",
+      "title": "First Light on the Valley — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:18.321Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-yosemite-rock-climbing-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/yosemite-rock-climbing.html"
+    },
+    {
+      "slug": "blog-wild-swimming-guide-html",
+      "url": "https://wknd-adventures.com/blog/wild-swimming-guide.html",
+      "title": "Reading a River: The Wild Swimming Guide — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:19.725Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-wild-swimming-guide-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/wild-swimming-guide.html"
+    },
+    {
+      "slug": "blog-surfing-costa-rica-html",
+      "url": "https://wknd-adventures.com/blog/surfing-costa-rica.html",
+      "title": "Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:22.591Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-surfing-costa-rica-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/surfing-costa-rica.html"
+    },
+    {
+      "slug": "blog-desert-survival-guide-html",
+      "url": "https://wknd-adventures.com/blog/desert-survival-guide.html",
+      "title": "48 Hours in the Sonoran: A Field Guide — WKND Adventures",
+      "type": "article",
+      "status": "migrated",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-11-18T04:41:26.436Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-11-18T05:03:52Z"
+        },
+        {
+          "status": "migrated",
+          "at": "2026-11-18T08:35:53Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/blog-desert-survival-guide-html.json",
+      "prototypePath": null,
+      "migratedPath": "stardust/migrated/blog/desert-survival-guide.html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-11-18T07:18:35Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/",
+        "outputPath": "index.html",
+        "slug": "index",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/index.html",
+        "outputPath": "index.html",
+        "slug": "index-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/adventures.html",
+        "outputPath": "adventures.html",
+        "slug": "adventures-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/expeditions.html",
+        "outputPath": "expeditions.html",
+        "slug": "expeditions-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/destinations.html",
+        "outputPath": "destinations.html",
+        "slug": "destinations-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/basecamp.html",
+        "outputPath": "basecamp.html",
+        "slug": "basecamp-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/field-notes.html",
+        "outputPath": "field-notes.html",
+        "slug": "field-notes-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/community.html",
+        "outputPath": "community.html",
+        "slug": "community-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/gear.html",
+        "outputPath": "gear.html",
+        "slug": "gear-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/sustainability.html",
+        "outputPath": "sustainability.html",
+        "slug": "sustainability-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/about.html",
+        "outputPath": "about.html",
+        "slug": "about-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/faq.html",
+        "outputPath": "faq.html",
+        "slug": "faq-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/patagonia-trek.html",
+        "outputPath": "blog/patagonia-trek.html",
+        "slug": "blog-patagonia-trek-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/kayaking-norway.html",
+        "outputPath": "blog/kayaking-norway.html",
+        "slug": "blog-kayaking-norway-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/alpine-cycling.html",
+        "outputPath": "blog/alpine-cycling.html",
+        "slug": "blog-alpine-cycling-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/mountain-photography.html",
+        "outputPath": "blog/mountain-photography.html",
+        "slug": "blog-mountain-photography-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/ultralight-backpacking.html",
+        "outputPath": "blog/ultralight-backpacking.html",
+        "slug": "blog-ultralight-backpacking-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/winter-mountaineering.html",
+        "outputPath": "blog/winter-mountaineering.html",
+        "slug": "blog-winter-mountaineering-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/yosemite-rock-climbing.html",
+        "outputPath": "blog/yosemite-rock-climbing.html",
+        "slug": "blog-yosemite-rock-climbing-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/wild-swimming-guide.html",
+        "outputPath": "blog/wild-swimming-guide.html",
+        "slug": "blog-wild-swimming-guide-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/surfing-costa-rica.html",
+        "outputPath": "blog/surfing-costa-rica.html",
+        "slug": "blog-surfing-costa-rica-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/blog/desert-survival-guide.html",
+        "outputPath": "blog/desert-survival-guide.html",
+        "slug": "blog-desert-survival-guide-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 34,
+    "bundledAssets": [
+      "about-html.css",
+      "adventures-html.css",
+      "blog-patagonia-trek-html.css",
+      "canon.css",
+      "canon.js",
+      "favicon.svg",
+      "fonts/instrument-sans-latin.woff2",
+      "fonts/syncopate-400-latin.woff2",
+      "fonts/syncopate-700-latin.woff2",
+      "media/activities/alpinists-rochefort-ridge.jpg",
+      "media/activities/camp-summer-night.jpg",
+      "media/activities/hiking-campaign.jpg",
+      "media/activities/ice-climbing.jpg",
+      "media/activities/sport-climbing.jpg",
+      "media/adventures/adobestock-185324648.jpg",
+      "media/adventures/adobestock-196967522.jpg",
+      "media/adventures/adobestock-231698835.jpg",
+      "media/adventures/adobestock-238491803.jpeg",
+      "media/adventures/adobestock-257501643.jpeg",
+      "media/adventures/adobestock-257541512.jpeg",
+      "media/adventures/adobestock-261097343.jpeg",
+      "media/adventures/adobestock-277768563.jpeg",
+      "media/adventures/adobestock-278302117.jpeg",
+      "media/contributors/alex-iby-343837.jpg",
+      "media/contributors/ayo-ogunseinde-237739.jpg",
+      "media/contributors/ian-provo.jpg",
+      "media/contributors/jacob-wester.jpg",
+      "media/contributors/justin-barr.jpg",
+      "media/magazine/adobe-waadobe-wa-mg-3094.jpg",
+      "media/magazine/alaskan-landscape-01.jpg",
+      "media/magazine/beach-walking.jpg",
+      "media/magazine/dorado-fish-03.jpg",
+      "media/magazine/milkyway-amazon.jpg",
+      "media/magazine/surfer-wave-02.jpg"
+    ],
+    "pages": [
+      {
+        "slug": "adventures-html",
+        "file": "stardust/migrated/adventures.html",
+        "assetsBundled": 18
+      },
+      {
+        "slug": "about-html",
+        "file": "stardust/migrated/about.html",
+        "assetsBundled": 14
+      },
+      {
+        "slug": "blog-patagonia-trek-html",
+        "file": "stardust/migrated/blog/patagonia-trek.html",
+        "assetsBundled": 15
+      },
+      {
+        "slug": "sustainability-html",
+        "file": "stardust/migrated/sustainability.html",
+        "assetsBundled": 12
+      },
+      {
+        "slug": "faq-html",
+        "file": "stardust/migrated/faq.html",
+        "assetsBundled": 8
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-11-18T07:18:35Z",
+      "rendered": [
+        "sustainability-html",
+        "faq-html"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

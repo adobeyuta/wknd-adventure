@@ -1,0 +1,66 @@
+/* Ticker — canon .ticker-strip / .ticker-track (values lifted from canon.css) */
+main > .section.ticker-container {
+  padding: 0;
+}
+
+main > .section > .ticker-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.ticker .ticker-strip {
+  border-bottom: 1px solid var(--color-amber);
+  border-top: 1px solid var(--color-amber);
+  overflow: hidden;
+  padding-block: var(--space-md);
+}
+
+.ticker .ticker-track {
+  align-items: center;
+  animation: ticker-scroll 40s linear infinite;
+  display: flex;
+  font-family: var(--font-heading);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  gap: var(--space-xl);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  white-space: nowrap;
+  width: max-content;
+}
+
+.ticker .ticker-set {
+  display: contents;
+}
+
+.ticker .ticker-word {
+  margin: 0;
+}
+
+.ticker .ticker-ghost::before {
+  content: attr(data-word);
+}
+
+.ticker .ticker-sep {
+  color: var(--color-amber);
+  flex-shrink: 0;
+  font-size: var(--text-2xl);
+  line-height: 1;
+}
+
+@keyframes ticker-scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker .ticker-track {
+    animation: none;
+    overflow-x: auto;
+  }
+}

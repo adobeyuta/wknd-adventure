@@ -1,0 +1,402 @@
+{
+  "source": "http://localhost:3002/stardust/prototypes/blog-patagonia-trek-html-proposed.html",
+  "width": 1280,
+  "profile": "eds",
+  "sections": [
+    {
+      "section": "article-hero",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "Expedition · Americas · Hiking"
+        },
+        {
+          "role": "heading",
+          "order": 1,
+          "text": "W Circuit: 9 Days, 115 km, One Life-Changing Walk"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "Jordan M. & Morgan L."
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "February 2026 · 12 min read"
+        }
+      ],
+      "imgCount": 2,
+      "editableTexts": 3,
+      "repeats": []
+    },
+    {
+      "section": "article-body",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "We planned this trip for eleven months. We packed our bags the week before departure, repacked them the day before, and still got things wrong. The W Circuit through Torres del Paine National Park is one of the most famous multi-day treks in the world, and the reputation is deserved — but the version in the glossy travel supplements is missing about forty percent of the story. This is the rest of it."
+        },
+        {
+          "role": "heading",
+          "order": 1,
+          "text": "Days 1–2: Into the Park"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "The bus from Puerto Natales takes roughly three hours to reach the park boundary. On a clear day you can see the towers from the road, three granite spires that seem to belong to a different planet. We arrived to drizzle and low cloud, which the ranger at the gate found amusing. \"November,\" she said. \"Perfect timing.\" She did not mean it sarcastically, which was somehow worse."
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "We started from Laguna Amarga and walked west toward Campamento Torres. The trail is well-marked. Too well-marked. The sheer volume of trekkers on the first two sections caught us off guard — the W Circuit draws close to eighty thousand visitors a year, and you feel it on the main arteries. This is not wilderness solitude. It is something else: a shared experience of difficult terrain and unreliable weather and spectacular landscape, conducted with strangers from thirty-two countries."
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Day two was the mirador climb. Four hours up to see the towers at sunrise, if the cloud lifts. We left camp at 4:30 a.m. The cloud did not fully lift. What we saw was the towers appearing and disappearing through moving mist, which — honestly — was better than the postcard version."
+        },
+        {
+          "role": "heading",
+          "order": 5,
+          "text": "Days 3–4: The French Valley and the Wind"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "Patagonian wind is not weather. It is a physical condition of the place. On day three, crossing the exposed ridge section above Valle del Francés, the gusts hit around 80 km/h by our estimation — though \"estimation\" is generous since neither of us has ever stood in 80 km/h wind before and it seemed faster. Morgan's trekking pole went sideways. We leaned into it and kept moving, one step at a time, not because it was dramatic but because stopping was not an option and turning back would have added six kilometers."
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "\"By day four we had stopped asking when it would stop raining. The question had become whether we still cared.\""
+        },
+        {
+          "role": "body",
+          "order": 8,
+          "text": "The French Valley itself is one of the most extraordinary places either of us has ever stood. Glaciers calving off the north face of the massif, ice chunks detonating into the lake below. The sound arrives two seconds after the visual. You watch it happen and then the sound finds you, and it registers somewhere below language."
+        },
+        {
+          "role": "heading",
+          "order": 9,
+          "text": "Days 5–6: Gear Failures and Grey Glacier"
+        },
+        {
+          "role": "body",
+          "order": 10,
+          "text": "The sleeping bag failed on night five. Not dramatically — no catastrophic failure — but the zip pull came off and we spent twenty minutes in a dark tent with a headlamp trying to lace a piece of cord through the zipper housing. We got it working. The lesson: test every zip, clasp, and buckle before you leave home. The backcountry is not where you want to discover that something doesn't work."
+        },
+        {
+          "role": "body",
+          "order": 11,
+          "text": "Grey Glacier is the western terminus of the W, and reaching it felt like arriving at a different world. The ice is ancient blue, fractured, indifferent. We sat by the lake for an hour and watched chunks the size of small buildings float quietly toward us. There's a moral in there somewhere about patience and perspective. We ate crackers and didn't try to name it."
+        },
+        {
+          "role": "heading",
+          "order": 12,
+          "text": "Days 7–9: The Long Return and Wildlife"
+        },
+        {
+          "role": "body",
+          "order": 13,
+          "text": "The return along the southern shore of Lago Grey is a deceptively long day — flat-looking on the map, interminable on foot. But the wildlife compensates. We watched a condor work thermals directly overhead for close to twenty minutes, wings fixed, barely moving. Guanacos grazed within twenty meters of the trail without acknowledging us. A pair of Andean foxes crossed the path at dusk on day eight and paused long enough that it felt deliberate."
+        },
+        {
+          "role": "body",
+          "order": 14,
+          "text": "Day nine was the walk out. We were tired in the specific way that multi-day hiking tires you — not exhausted, but emptied in a way that feels useful. The bus back to Puerto Natales smelled of wet gear and other people's boots, and it was one of the best bus rides of my life."
+        },
+        {
+          "role": "heading",
+          "order": 15,
+          "text": "Weather Reality Check"
+        },
+        {
+          "role": "body",
+          "order": 16,
+          "text": "It rained on six of nine days. We had one full clear day (day two, ironically, when we were below treeline). The wind was constant. Temperatures ranged from 4°C at night to 17°C at midday. This is typical for November, which is considered shoulder season. The weather is the point. You don't go to Patagonia despite the conditions. You go because of them. Bring every waterproof layer you own."
+        },
+        {
+          "role": "heading",
+          "order": 17,
+          "text": "The Permit System: What Actually Gets You In"
+        },
+        {
+          "role": "body",
+          "order": 18,
+          "text": "CONAF has been managing the W Circuit through a reservation and permit system since the early 2020s, and it is more structured than most online resources indicate. Refugios along the route must be booked in advance, and the most popular nights — Refugio Chileno before the Torres mirador climb, and Refugio Grey for the glacier day — sell out months ahead in high season. We booked in April for a November trip. When we arrived, three people at the park gate had no reservation and were turned around."
+        },
+        {
+          "role": "body",
+          "order": 19,
+          "text": "The booking system (through the Torres del Paine official portal) is not difficult but it requires a consistent internet connection during the checkout process, which failed twice before we completed it. Book on a desktop computer, not a phone. Have your passport numbers for all trekkers ready before you start. The system times out. The credit card processing is slow. Budget a full evening for it and don't start at 11 p.m."
+        },
+        {
+          "role": "body",
+          "order": 20,
+          "text": "Independent camping is available at designated sites for trekkers who prefer tents to refugios. The sites are marked on the official park map and include the legendary Campamento Torres. Be aware that the weather can compromise a tent in ways that a refugio cannot — on night six, in 60 km/h gusts near Grey Glacier, our dome tent inverted twice despite proper staking. Bring a bomber shelter, not your ultralight summer setup."
+        },
+        {
+          "role": "body",
+          "order": 21,
+          "text": "One clear night in nine days. The Patagonian sky has its own schedule."
+        },
+        {
+          "role": "body",
+          "order": 22,
+          "text": "The independent campsites demand more of you than the refugios, but they give something back: silence, earlier starts, and the particular satisfaction of not having booked anything. On night seven, camped at the base of the Grey Glacier moraines with no one else for three kilometres, it felt like a genuinely wild trip rather than a well-managed one."
+        },
+        {
+          "role": "heading",
+          "order": 23,
+          "text": "The Logistics That Broke Us (and What We'd Fix)"
+        },
+        {
+          "role": "body",
+          "order": 24,
+          "text": "Puerto Natales is the staging town and it is good at what it does. There are gear rental shops, multiple dehydrated food suppliers, laundry services, and a dozen hostels that cater specifically to W Circuit trekkers. We arrived two days before our start date and spent most of both days repacking, buying what we'd forgotten, and eating large meals. Those two days were among the best investments of the trip."
+        },
+        {
+          "role": "body",
+          "order": 25,
+          "text": "What we'd do differently: bring better camp coffee infrastructure. The refugios serve coffee but the quality varies, and on the morning of the mirador climb — dark, cold, 4:30 a.m. — we wanted something better than the instant powder we'd packed. A small Aeropress and a small hand grinder add perhaps 200g and they return that weight in morale across nine days. Some weights are worth carrying."
+        },
+        {
+          "role": "body",
+          "order": 26,
+          "text": "The second fix: better foot care strategy from day one, not as a response to blisters. Moleskin, toe socks, and daily blister checks from the first hour of the first day. Morgan developed a heel blister on day three that was manageable but became the defining physical challenge of days four through nine. The hot spots that develop in hour two of day one become the structural problem of the entire trip if you ignore them."
+        },
+        {
+          "role": "body",
+          "order": 27,
+          "text": "The park is vast enough to swallow eighty thousand visitors a year without ever looking crowded from a ridgeline."
+        },
+        {
+          "role": "heading",
+          "order": 28,
+          "text": "What We Carried"
+        },
+        {
+          "role": "body",
+          "order": 29,
+          "text": "Three-season ultralight tent (freestanding, two-person) — dome geometry, not geodesic; the wind will test it"
+        },
+        {
+          "role": "body",
+          "order": 30,
+          "text": "Sleeping bag rated to -10°C — Patagonian nights at Grey Glacier are genuinely cold, not just guidebook cold"
+        },
+        {
+          "role": "body",
+          "order": 31,
+          "text": "Trekking poles (two each) — non-negotiable for river crossings, descent stability, and tent pitching"
+        },
+        {
+          "role": "body",
+          "order": 32,
+          "text": "Waterproof hard-shell jacket and trousers — not a softshell; full waterproof membrane, taped seams"
+        },
+        {
+          "role": "body",
+          "order": 33,
+          "text": "Gaiters (knee-height) — the trail is muddy in ways that destroy ankle socks without them"
+        },
+        {
+          "role": "body",
+          "order": 34,
+          "text": "Water filter — all surface water in the park is technically drinkable, but treat it anyway"
+        },
+        {
+          "role": "body",
+          "order": 35,
+          "text": "10L dry bag for all electronics and documents — essential on water-crossing sections near Grey"
+        },
+        {
+          "role": "body",
+          "order": 36,
+          "text": "Moleskin and toe socks — from day one, not as crisis management from day three"
+        },
+        {
+          "role": "body",
+          "order": 37,
+          "text": "Emergency bivy (reflective) — weighs 150g, buys you hours in a park where weather turns fast"
+        },
+        {
+          "role": "body",
+          "order": 38,
+          "text": "Downloadable offline map of the W route — the park's cellular coverage is zero once you're in"
+        }
+      ],
+      "imgCount": 2,
+      "editableTexts": 28,
+      "repeats": [
+        {
+          "unitSelector": "FIGURE.",
+          "count": 2,
+          "unit": {
+            "headings": 0,
+            "ctas": 0,
+            "imgs": 1,
+            "textRuns": 1
+          },
+          "uniform": true
+        }
+      ]
+    },
+    {
+      "section": "article-aside",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "What We Carried"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "3-season ultralight tent"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "Sleeping bag rated to -10°C"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "Trekking poles (both of them)"
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Waterproof jacket + trousers"
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "Gaiters"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "Water filter"
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "10L dry bag for electronics"
+        },
+        {
+          "role": "body",
+          "order": 8,
+          "text": "Bear canister (park required)"
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "\"The condor worked the thermals for twenty minutes above us and didn't once acknowledge we were there. That felt like the right relationship.\""
+        },
+        {
+          "role": "body",
+          "order": 10,
+          "text": "— Jordan M. & Morgan L."
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 3,
+      "repeats": []
+    },
+    {
+      "section": "gallery-grid",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "In the Field"
+        },
+        {
+          "role": "cta",
+          "order": 1,
+          "text": "Field Notes",
+          "href": "../field-notes.html"
+        }
+      ],
+      "imgCount": 4,
+      "editableTexts": 1,
+      "repeats": []
+    },
+    {
+      "section": "article-cards",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "More Stories"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Essay"
+        },
+        {
+          "role": "heading",
+          "order": 2,
+          "text": "Mountain Photography"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "The camera as creative tool and physical burden. Alex R.'s landmark essay on shooting in the high mountains."
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Gear Guide"
+        },
+        {
+          "role": "heading",
+          "order": 5,
+          "text": "Ultralight Backpacking"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "What to cut, what to keep, and what the ultralight obsession reveals about how we think about wilderness."
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "Desert"
+        },
+        {
+          "role": "heading",
+          "order": 8,
+          "text": "Desert Survival Guide"
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "From Taylor B., after three weeks in the Sonoran: the real lessons from moving through extreme heat."
+        }
+      ],
+      "imgCount": 3,
+      "editableTexts": 7,
+      "repeats": [
+        {
+          "unitSelector": "A.article-card",
+          "count": 3,
+          "unit": {
+            "headings": 1,
+            "ctas": 0,
+            "imgs": 1,
+            "textRuns": 3
+          },
+          "uniform": true
+        }
+      ]
+    }
+  ]
+}

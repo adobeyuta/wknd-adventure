@@ -1,0 +1,72 @@
+{
+  "slug": "index",
+  "type": "landing",
+  "liveUrl": "https://wknd-adventures.com/",
+  "prototype": "stardust/prototypes/index-proposed.html",
+  "regime": "prototype",
+  "iterations": { "1440": 2, "360": 3 },
+  "gates": {
+    "1440": {
+      "pixel": "0.15%", "heightDelta": 0,
+      "contentDiff": "0 looks-same red, 0 nothing-lost yellow; 1 advisory orange FONT FORK [footer] (live side: Syncopate not yet loaded off-screen at probe time, 'Syncopate→sys'; build renders the declared face; pixel crop of footer 0.00%)",
+      "visualDiff": "0 flags",
+      "clip": "Clipped: 0",
+      "overflow": "ok (scrollWidth 1440)",
+      "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+      "units": "12 compared, 0 off → PASS",
+      "verdict": "PASS",
+      "evidence": "stardust/replica/gates/index-1440/verdict-iter2.json"
+    },
+    "360": {
+      "pixel": "0.05%", "heightDelta": 0,
+      "contentDiff": "none — content + roles match",
+      "visualDiff": "0 flags",
+      "clip": "Clipped: 0",
+      "overflow": "ok (scrollWidth 360) after iter2 guard; live itself overflows +75px",
+      "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+      "units": "12 compared, 0 off → PASS",
+      "verdict": "PASS",
+      "evidence": "stardust/replica/gates/index-360/verdict-iter3.json"
+    }
+  },
+  "capProbe": "cap-probe: PASS at 2560 — 0 of 10 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)",
+  "motion": {
+    "observed": [
+      "hover .button / .accent-button / .button--ghost (box-shadow, transform, bg/colour; 150ms)",
+      "hover .text-button (opacity 150ms)", "hover .tab-menu-link (color 150ms)", "hover .footer-link (color 150ms)",
+      "tabs click → .is-active on link + pane", "faq click → .faq-item.is-open (max-height/padding 350ms, icon rotate 300ms)",
+      "mega menu hover > 1024 → .mega-open (200ms close delay)",
+      "360: #nav-toggle → #nav-menu.is-open; mega trigger click → .nav-megamenu-item.is-open"
+    ],
+    "implemented": [
+      "canon.js: mobile toggle, mega-menu hover/close-delay + mobile click, [data-tabs] tabs, .faq-question accordion (behaviour as source site.js)",
+      "canon.css: lifted hover/transition rules; ticker-scroll 40s keyframes (source CSS; instrument recorded 0 animations on both sides — parity by construction)"
+    ],
+    "dead": [
+      "tab/faq widget frame-sampling (class change only, no sampled box motion)",
+      "hover .nav-megamenu-item, .article-card, .faq-item, .nav-megamenu-link (no measured diff on live)",
+      "360 widget frame-sampling for #nav-toggle / .nav-megamenu-trigger"
+    ],
+    "compare": "1440: 21 parity, 0 missing, 0 extra; 360: 2 parity, 0 missing, 0 extra"
+  },
+  "residuals": [
+    {
+      "id": "proposed R-01",
+      "kind": "live-defect-not-mirrored",
+      "where": "header at <=768px",
+      "detail": "Live document overflows +75px at 360 (source `.button{width:100%}` at <=768 stretches the header Subscribe button past the viewport). Canon adds `@media (max-width:768px){.navbar{overflow-x:clip}}` — zero visible-pixel change (crop 0.00%), sticky unaffected. Needs a register entry by the coordinator (register is currently empty).",
+      "permanent": false
+    },
+    {
+      "kind": "advisory",
+      "detail": "1440 content-diff 🟠 FONT FORK [footer] is a live-side font-load timing artifact (live reported Syncopate→sys); not reproduced at 360; pixel footer crop 0.00%."
+    }
+  ],
+  "units": ["article-card", "faq-item", "editorial-index-item", "gallery-img"],
+  "files": [
+    "stardust/prototypes/canon.css", "stardust/prototypes/canon.js", "stardust/prototypes/index.css",
+    "stardust/prototypes/index-proposed.html", "stardust/prototypes/assets/", "stardust/replica/units.json",
+    "stardust/replica/motion/index.json", "stardust/replica/motion/index-build.json",
+    "stardust/replica/motion/index-360.json", "stardust/replica/motion/index-360-build.json"
+  ]
+}

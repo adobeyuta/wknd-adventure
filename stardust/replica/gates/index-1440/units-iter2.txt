@@ -1,0 +1,64 @@
+origin: cached index-1440-units (2026-11-18T05:12:13.776Z)
+unit-geometry @ 1440px, tol 4px — https://wknd-adventures.com/ vs http://localhost:8791/index-proposed.html
+unit 1 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 144,1359 373×400 vs served 144,1359 373×400 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "winter mountaineering on steep snow " | 1,1 371×232 | 1,1 371×232 | 0 | 0 | 0 | 0 | ✓ |
+| text "winter" | 17,265 73×25 | 17,265 73×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "why cold routes demand warm minds" | 17,302 339×31 | 17,302 339×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "winter mountaineering primer" | 17,357 339×18 | 17,357 339×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 533,1359 373×400 vs served 533,1359 373×400 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "w circuit patagonia" | 1,1 371×232 | 1,1 371×232 | 0 | 0 | 0 | 0 | ✓ |
+| text "expedition" | 17,265 107×25 | 17,265 107×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "w circuit, patagonia" | 17,302 339×15 | 17,302 339×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "9 days, 115 km in torres del paine" | 17,341 339×18 | 17,341 339×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 923,1359 373×400 vs served 923,1359 373×400 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "yosemite rock climbing" | 1,1 371×232 | 1,1 371×232 | 0 | 0 | 0 | 0 | ✓ |
+| text "climbing" | 17,265 91×25 | 17,265 91×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "first light on the valley" | 17,302 339×15 | 17,302 339×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "yosemite beginner guide" | 17,341 339×18 | 17,341 339×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of faq-item (required) .faq-item=.faq-item: origin 360,2583 720×56 vs served 360,2583 720×56 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "who is wknd adventures for?" | 1,1 718×54 | 1,1 718×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of faq-item (required) .faq-item=.faq-item: origin 360,2651 720×56 vs served 360,2651 720×56 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "are route conditions kept up to date" | 1,1 718×54 | 1,1 718×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of faq-item (required) .faq-item=.faq-item: origin 360,2719 720×56 vs served 360,2719 720×56 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "can i contribute a story?" | 1,1 718×54 | 1,1 718×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 360,2991 720×292 vs served 360,2991 720×292 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "01" | 0,33 80×56 | 0,33 80×56 | 0 | 0 | 0 | 0 | ✓ |
+| heading "we go first" | 128,33 592×26 | 128,33 592×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "every route published on wknd advent" | 128,71 592×173 | 128,71 592×173 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 360,3283 720×321 vs served 360,3283 720×321 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "02" | 0,33 80×56 | 0,33 80×56 | 0 | 0 | 0 | 0 | ✓ |
+| heading "we document everything" | 128,33 592×26 | 128,33 592×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "a wknd trip report is not a summary." | 128,71 592×202 | 128,71 592×202 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 360,3604 720×293 vs served 360,3604 720×293 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "03" | 0,33 80×56 | 0,33 80×56 | 0 | 0 | 0 | 0 | ✓ |
+| heading "we update our work" | 128,33 592×26 | 128,33 592×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "routes change. bridges wash out. acc" | 128,71 592×173 | 128,71 592×173 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of gallery-img (required) .grid-images .gallery-img=.grid-images .gallery-img: origin 144,4113 368×280 vs served 144,4113 368×280 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 2 of gallery-img (required) .grid-images .gallery-img=.grid-images .gallery-img: origin 536,4113 368×280 vs served 536,4113 368×280 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+unit 3 of gallery-img (required) .grid-images .gallery-img=.grid-images .gallery-img: origin 928,4113 368×280 vs served 928,4113 368×280 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+Units: 12 compared; elements within 24, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/index-1440/units-iter2.json

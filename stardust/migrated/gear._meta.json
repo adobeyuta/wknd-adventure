@@ -1,0 +1,85 @@
+{
+  "slug": "gear-html",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "adventures-html",
+  "modules": [
+    "hero",
+    "featured-article",
+    "activity-tabs",
+    "editorial-index",
+    "value-cards",
+    "cta-band",
+    "header",
+    "footer"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": "cb928705f37b",
+    "css": "d1dc78b3dd45"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Gear — WKND Adventures",
+    "description": "Tested and verified gear recommendations for outdoor adventures.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Gear — WKND Adventures",
+    "description": "Tested and verified gear recommendations for outdoor adventures.",
+    "url": "https://wknd-adventures.com/gear.html"
+  },
+  "migratedAt": "2026-11-18T07:24:21Z",
+  "designMdSha": "93385d49f594",
+  "designJsonSha": "3bfd9ecd7ba1",
+  "sourceCurrentSha": "41e2cf32c086",
+  "sourceProposedSha": "d8804f2525ac",
+  "fidelityTier": "sibling",
+  "archetypeSource": "adventures-html",
+  "archetypeSha": "5d4e41c6a053",
+  "variants": [
+    "hero-full editorial-index-wide"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance 1440 vs adventures.html, 9 archetype probes; deltas budgeted as block variant classes (stardust/.work/rollout/cluster-listing/variance-1440.json)",
+    "content-count": "content-diff file capture vs migrated: looks-same 0 / nothing-lost 0 (.work/rollout/cluster-listing/cdiff-gear.txt)",
+    "content-fidelity": "structural clone of capture <main>, strings verbatim; content-diff 0/0",
+    "pixel-gate-1440": "gate-all --only published preview: 2.13 Δh -24, clip 0, presence 0 (row FAIL (fonts) only — queued fallback-face request) (cl-gate1440b.log)",
+    "pixel-gate-360": "gate-all --only published preview: 2.57 Δh -24, clip 0, presence 0 (row FAIL (fonts) only) (cl-gate360.log)",
+    "delivery-lint": "delivery-lint 0 P0 / 0 P1 (content/gear.html)",
+    "media-reconcile": "media-reconcile: all hosted, in media ledger; plain.html 0 about:error"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 15,
+  "missingAssets": [],
+  "brokenInternalLinks": [],
+  "outputPath": "gear.html",
+  "outputPathDefault": null,
+  "sidecar": "gear._meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,55 @@
+/* about-html (static / information page) archetype — page-only modules.
+   Imports canon.css unchanged; every other module on this page (full hero,
+   accent statement band, grid + gallery-img--wide, inverse-section cards,
+   tabs, narrow prose, article cards, CTA band) is canon.
+   New here: team profiles (tab panes). Values lifted from source styles.css
+   (rules @5709–@6739, kept in source order). Box model: border-box (source
+   universal reset, inherited from canon). */
+
+/* ---------- Team profile ---------- */
+.team-profile-grid {
+  --team-profile-col-width: 11rem;
+  width: 100%;
+}
+.team-profile-row {
+  align-items: flex-start;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: var(--space-md);
+  width: 100%;
+}
+.team-profile-spacer {
+  flex: 0 0 auto;
+  min-height: 1px;
+  pointer-events: none;
+  width: max(0px, calc((100% - min(100%, var(--container-narrow))) / 2 - var(--team-profile-col-width) - var(--space-md)));
+}
+.team-profile-col {
+  align-items: flex-start;
+  display: flex;
+  flex: 0 0 var(--team-profile-col-width);
+  flex-direction: column;
+  gap: var(--space-md);
+  text-align: left;
+  width: var(--team-profile-col-width);
+}
+.team-profile-bio {
+  flex: 1 1 min(var(--container-narrow), 100%);
+  max-width: min(var(--container-narrow), 100%);
+  min-width: 0;
+}
+@media (max-width: 768px) {
+  .team-profile-row { flex-direction: column; flex-wrap: wrap; }
+  .team-profile-spacer { display: none; }
+  .team-profile-col { flex: none; max-width: var(--team-profile-col-width); width: auto; }
+  .team-profile-bio { flex: none; max-width: none; width: 100%; }
+}
+.profile-circle {
+  border: 3px solid var(--color-amber);
+  border-radius: 50%;
+  height: 8rem;
+  overflow: hidden;
+  width: 8rem;
+}
+.profile-name { margin-bottom: var(--space-xs); }

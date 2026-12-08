@@ -1,0 +1,554 @@
+{
+  "source": "file:///workspace/c30aaaf6/stardust/prototypes/adventures-html-proposed.html",
+  "width": 1280,
+  "profile": "eds",
+  "sections": [
+    {
+      "section": "hero",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "WKND Adventures"
+        },
+        {
+          "role": "heading",
+          "order": 1,
+          "text": "Adventures"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "Routes, guides, and trip reports for every kind of wild."
+        }
+      ],
+      "imgCount": 1,
+      "editableTexts": 3,
+      "repeats": [],
+      "protoSection": "hero-section"
+    },
+    {
+      "section": "default-content",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "Every route here has been walked."
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "No desk research. No secondhand accounts. Pick a terrain, read the full account, then go."
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 2,
+      "repeats": [],
+      "protoSection": "section"
+    },
+    {
+      "section": "featured-article",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "Surfing"
+        },
+        {
+          "role": "heading",
+          "order": 1,
+          "text": "Lofoten Islands: Arctic Surfing at the Top of the World"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "Few surf destinations on Earth compress so much drama into a single wave. The Lofoten Islands rise straight from the Norwegian Sea \u2014 jagged, snow-capped, impossibly photogenic \u2014 and the swells that arrive from the open Atlantic break against a mountain backdrop that makes every other lineup feel small. Cold water, serious neoprene, and waves that have crossed thousands of kilometres of open ocean to reach you."
+        },
+        {
+          "role": "cta",
+          "order": 3,
+          "text": "Read Adventure",
+          "href": "blog/kayaking-norway.html"
+        }
+      ],
+      "imgCount": 1,
+      "editableTexts": 3,
+      "repeats": [],
+      "protoSection": "section"
+    },
+    {
+      "section": "activity-tabs",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "Browse by Activity"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Climbing"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "Water"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "Cycling"
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Hiking"
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "Winter"
+        },
+        {
+          "role": "heading",
+          "order": 6,
+          "text": "Why Cold Routes Demand Warm Minds"
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "Winter mountaineering primer"
+        },
+        {
+          "role": "body",
+          "order": 8,
+          "text": "Expedition"
+        },
+        {
+          "role": "heading",
+          "order": 9,
+          "text": "W Circuit, Patagonia"
+        },
+        {
+          "role": "body",
+          "order": 10,
+          "text": "9 days, 115 km in Torres del Paine"
+        },
+        {
+          "role": "body",
+          "order": 11,
+          "text": "Climbing"
+        },
+        {
+          "role": "heading",
+          "order": 12,
+          "text": "First Light on the Valley"
+        },
+        {
+          "role": "body",
+          "order": 13,
+          "text": "Yosemite beginner guide"
+        },
+        {
+          "role": "body",
+          "order": 14,
+          "text": "Water"
+        },
+        {
+          "role": "heading",
+          "order": 15,
+          "text": "Reading a River"
+        },
+        {
+          "role": "body",
+          "order": 16,
+          "text": "Wild swimming guide"
+        },
+        {
+          "role": "body",
+          "order": 17,
+          "text": "Surf"
+        },
+        {
+          "role": "heading",
+          "order": 18,
+          "text": "Lofoten Islands"
+        },
+        {
+          "role": "body",
+          "order": 19,
+          "text": "Arctic surf expedition, Norway"
+        },
+        {
+          "role": "body",
+          "order": 20,
+          "text": "Surf"
+        },
+        {
+          "role": "heading",
+          "order": 21,
+          "text": "Pavones & Playa Negra"
+        },
+        {
+          "role": "body",
+          "order": 22,
+          "text": "Costa Rica break guide"
+        },
+        {
+          "role": "body",
+          "order": 23,
+          "text": "Cycling"
+        },
+        {
+          "role": "heading",
+          "order": 24,
+          "text": "Galibier, Izoard, Telegraphe"
+        },
+        {
+          "role": "body",
+          "order": 25,
+          "text": "Six days through the High Alps by bike"
+        },
+        {
+          "role": "body",
+          "order": 26,
+          "text": "Essay"
+        },
+        {
+          "role": "heading",
+          "order": 27,
+          "text": "The Camera on Your Back"
+        },
+        {
+          "role": "body",
+          "order": 28,
+          "text": "Mountain photography guide"
+        },
+        {
+          "role": "body",
+          "order": 29,
+          "text": "Gear"
+        },
+        {
+          "role": "heading",
+          "order": 30,
+          "text": "Sub-10 lb: What to Cut"
+        },
+        {
+          "role": "body",
+          "order": 31,
+          "text": "Ultralight backpacking guide"
+        },
+        {
+          "role": "body",
+          "order": 32,
+          "text": "Expedition"
+        },
+        {
+          "role": "heading",
+          "order": 33,
+          "text": "W Circuit, Patagonia"
+        },
+        {
+          "role": "body",
+          "order": 34,
+          "text": "9 days, 115 km"
+        },
+        {
+          "role": "body",
+          "order": 35,
+          "text": "Gear"
+        },
+        {
+          "role": "heading",
+          "order": 36,
+          "text": "Sub-10 lb: What to Cut"
+        },
+        {
+          "role": "body",
+          "order": 37,
+          "text": "Ultralight backpacking guide"
+        },
+        {
+          "role": "body",
+          "order": 38,
+          "text": "Desert"
+        },
+        {
+          "role": "heading",
+          "order": 39,
+          "text": "48 Hours in the Sonoran"
+        },
+        {
+          "role": "body",
+          "order": 40,
+          "text": "A field guide to desert survival"
+        }
+      ],
+      "imgCount": 12,
+      "editableTexts": 25,
+      "repeats": [
+        {
+          "unitSelector": "DIV.tab-pane",
+          "count": 4,
+          "unit": {
+            "headings": 3,
+            "ctas": 0,
+            "imgs": 3,
+            "textRuns": 9
+          },
+          "uniform": true
+        }
+      ],
+      "protoSection": "section"
+    },
+    {
+      "section": "default-content",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "Choosing Your Adventure"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "The word \"adventure\" gets applied to a lot of things that don't deserve it \u2014 and it also gets withheld from things that do. At WKND, we think about adventure in three distinct registers: the day out, the weekend trip, and the expedition. Each demands a different level of preparation, commitment, and expectation-management, and conflating them is how people end up either bored or in trouble."
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "A day adventure is a defined outing with a clear return. You're out for 4\u201312 hours, you know roughly where you're going, and your margin for error is narrower than people admit \u2014 a twisted ankle at hour six is a real problem if you're six kilometres from the trailhead. Day adventures require proper footwear, water, navigation, and the judgment to turn around. They don't require a satellite communicator, but they do require honesty about your fitness level and the conditions forecast."
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "A weekend trip compounds those demands. You're now managing sleep, food resupply, changing weather, and fatigue in terrain you might not have scouted. The logistics get real. An expedition \u2014 three days minimum in genuinely remote terrain, camp-to-camp movement under load \u2014 is a different animal entirely, and we've written a separate guide to what that demands."
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Our difficulty ratings are graded on three axes: physical demand, technical skill requirement, and remoteness. A route rated 3 on physical demand but 1 on technical skill is a long slog on a well-marked path \u2014 hard on the legs, forgiving on the nerves. A route rated 1 on physical demand but 3 on technical skill is a short but exposed scramble requiring genuine competence on rock or mixed ground. Remoteness is rated separately because it changes the calculation for everything else: a Grade 2 scramble ten minutes from a road is a fundamentally different proposition than the same scramble two days from the nearest habitation. Read all three axis scores before you judge a route's suitability for your party."
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "The \"Verified\" badge on a WKND route report means one of our contributors walked, paddled, or climbed that route within the past 18 months and filed a structured condition report covering: trailhead access, water sources, current hazards, navigation notes, and any changes from the published guidebook description. Unverified routes in our archive are clearly marked \u2014 they may be accurate, but we haven't checked them recently and conditions may have changed. When planning anything technical or remote, verified is the only kind of report worth trusting."
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 6,
+      "repeats": [],
+      "protoSection": "section"
+    },
+    {
+      "section": "article-cards",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "Recent Reports"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Americas"
+        },
+        {
+          "role": "heading",
+          "order": 2,
+          "text": "W Circuit: 9 Days, 115 km"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "A full account of the W Circuit in Torres del Paine \u2014 permit strategy, daily stage breakdowns, refugio conditions, and the one weather window that made it worth every hour of planning."
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Europe"
+        },
+        {
+          "role": "heading",
+          "order": 5,
+          "text": "Lofoten Islands: Arctic Surfing and Swell"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "Seven days surfing between the Lofoten peaks \u2014 swell windows, cold-water preparation, and why Unstad produces some of the best Arctic waves in Europe."
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "Europe"
+        },
+        {
+          "role": "heading",
+          "order": 8,
+          "text": "Six Days Through the High Alps by Bike"
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "Stelvio, Gavia, Mortirolo, Gavia again \u2014 a self-supported traverse of the highest road passes in the Alps with notes on resupply, surface conditions, and which climbs to ride at dawn."
+        }
+      ],
+      "imgCount": 3,
+      "editableTexts": 7,
+      "repeats": [
+        {
+          "unitSelector": "A.article-card",
+          "count": 3,
+          "unit": {
+            "headings": 1,
+            "ctas": 0,
+            "imgs": 1,
+            "textRuns": 3
+          },
+          "uniform": true
+        }
+      ],
+      "protoSection": "section"
+    },
+    {
+      "section": "editorial-index",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "Adventure by Skill Level"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "01"
+        },
+        {
+          "role": "heading",
+          "order": 2,
+          "text": "First Ventures"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "Day hikes on waymarked trails, beginner cragging at bolted sport climbing areas, and guided surf lessons on mellow beach breaks. These adventures build the physical vocabulary and decision-making habits that everything else depends on. Don't rush past this stage \u2014 the people who do are the ones who get into trouble later."
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "02"
+        },
+        {
+          "role": "heading",
+          "order": 5,
+          "text": "Building Confidence"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "Multi-day routes with hut or wild camping, sport climbing at grades 5c\u20136b, intermediate ski touring on moderate glacier terrain. You're now navigating independently, managing weather decisions, and carrying consequence with your kit. The moves are technically within reach \u2014 the gap to close is judgment and composure under variable conditions."
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "03"
+        },
+        {
+          "role": "heading",
+          "order": 8,
+          "text": "Technical Terrain"
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "Alpine ridge routes with mixed scrambling and glacier travel, trad climbing requiring lead competence and self-rescue awareness, big wave surfing above double-overhead, and ski mountaineering in avalanche terrain. This is where WKND's most detailed route reports live \u2014 because the cost of underestimating the objective goes up steeply in this tier."
+        },
+        {
+          "role": "body",
+          "order": 10,
+          "text": "Going further?"
+        },
+        {
+          "role": "heading",
+          "order": 11,
+          "text": "Expeditions"
+        },
+        {
+          "role": "body",
+          "order": 12,
+          "text": "Our signature multi-day journeys. Patagonia, the Lofoten Islands, the High Alps \u2014 documented honestly, start to finish."
+        },
+        {
+          "role": "cta",
+          "order": 13,
+          "text": "Explore Expeditions",
+          "href": "expeditions.html"
+        },
+        {
+          "role": "body",
+          "order": 14,
+          "text": "Essays from the field"
+        },
+        {
+          "role": "heading",
+          "order": 15,
+          "text": "Field Notes"
+        },
+        {
+          "role": "body",
+          "order": 16,
+          "text": "Slower stories. Photography, essays, and dispatches from people who went further and took notes on the way back."
+        },
+        {
+          "role": "cta",
+          "order": 17,
+          "text": "Read Field Notes",
+          "href": "field-notes.html"
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 13,
+      "repeats": [
+        {
+          "unitSelector": "DIV.container",
+          "count": 2,
+          "unit": {
+            "headings": 4,
+            "ctas": 0,
+            "imgs": 0,
+            "textRuns": 10
+          },
+          "uniform": false
+        }
+      ],
+      "protoSection": "section"
+    },
+    {
+      "section": "cta-band",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "Know your kit before you go."
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "The right gear doesn't guarantee a good adventure \u2014 but the wrong gear ends them early. Our gear guides are honest, tested, and written by people who actually used the stuff."
+        },
+        {
+          "role": "cta",
+          "order": 2,
+          "text": "Browse Gear Guides",
+          "href": "gear.html"
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 2,
+      "repeats": [],
+      "protoSection": "section"
+    }
+  ]
+}

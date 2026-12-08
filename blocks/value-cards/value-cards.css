@@ -1,0 +1,95 @@
+/* Value cards — canon .card.card-body (h4-heading title, paragraph-lg secondary copy) */
+.value-cards :where(.card) {
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.value-cards .card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+}
+
+.value-cards .card-body :is(h2, h3, h4, h5, h6) {
+  font-size: var(--text-2xl);
+  margin-bottom: var(--space-sm);
+}
+
+.value-cards .card-body p {
+  color: var(--color-gray-500);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+}
+
+/* variant two — canon 2-up hub cards (.grid-layout--2col of .card.card-body:
+   p.tag, h3.h3-heading, paragraph-lg, .button--ghost) */
+.value-cards .card-tag {
+  align-self: flex-start;
+}
+
+.value-cards .card-tag p {
+  align-items: center;
+  background-color: var(--color-amber);
+  border-radius: var(--radius-full);
+  color: var(--color-white);
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: var(--space-xxs) var(--space-xs);
+  padding-bottom: calc(var(--space-xxs) - 1px);
+  padding-top: calc(var(--space-xxs) + 1px);
+  text-shadow: none;
+}
+
+.value-cards .card-tag + :is(h2, h3, h4, h5, h6) {
+  margin-top: 0;
+}
+
+.value-cards.two .card-body :is(h2, h3, h4, h5, h6) {
+  font-size: var(--text-3xl);
+}
+
+.value-cards.two .card-body > p {
+  color: inherit;
+}
+
+/* canon ghost button is a stretched flex item of the card body */
+.value-cards .card-body p.button-wrapper {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+/* variant narrow — canon .container--narrow; after a sibling block = canon
+   `.section > .container + .container` divider gap */
+main > .section > .value-cards-wrapper:has(> .value-cards.narrow) {
+  max-width: var(--container-narrow);
+}
+
+main > .section > div + .value-cards-wrapper:has(> .value-cards.narrow) {
+  margin-top: var(--space-3xl);
+  padding-top: var(--space-3xl);
+}
+
+.inverse-section .value-cards .card-body p {
+  color: hsl(0deg 0% 100% / 55%);
+}
+
+.inverse-section .value-cards .card-body .card-tag p {
+  color: var(--color-white);
+}
+
+/* a CTA row authored after the cards (default content) = canon .button-group
+   margin-top lg below the grid */
+main > .section > .value-cards-wrapper + .default-content-wrapper:has(> p.button-wrapper:first-child) {
+  margin-top: var(--space-lg);
+}

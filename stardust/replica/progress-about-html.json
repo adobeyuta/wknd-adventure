@@ -1,0 +1,62 @@
+{
+  "slug": "about-html",
+  "type": "static",
+  "liveUrl": "https://wknd-adventures.com/about.html",
+  "prototype": "stardust/prototypes/about-html-proposed.html",
+  "css": ["stardust/prototypes/canon.css (unchanged)", "stardust/prototypes/about-html.css (team-profile module)"],
+  "regime": "prototype",
+  "iterations": { "1440": 2, "360": 2 },
+  "gates": {
+    "1440": {
+      "pixel": "0.00%", "heightDelta": 0,
+      "contentDiff": "none — content + roles match (0 red, 0 nothing-lost yellow, 0 advisory)",
+      "visualDiff": "0 flags",
+      "clip": "Clipped: 0",
+      "overflow": "ok (scrollWidth 1440)",
+      "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+      "units": "10 compared, 0 off → PASS",
+      "verdict": "PASS",
+      "evidence": "stardust/replica/gates/about-html-1440/verdict-iter2.json"
+    },
+    "360": {
+      "pixel": "0.00%", "heightDelta": 0,
+      "contentDiff": "none — content + roles match (0 red, 0 nothing-lost yellow, 0 advisory)",
+      "visualDiff": "0 flags",
+      "clip": "Clipped: 0 (advisory horizontal 4: header Subscribe = R-01 canon guard; .tab-menu Morgan/Taylor scroll-hidden in the source's own horizontally scrolling tab row — identical on live, pixel 0.00%)",
+      "overflow": "ok (scrollWidth 360)",
+      "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+      "units": "10 compared, 0 off → PASS",
+      "verdict": "PASS",
+      "evidence": "stardust/replica/gates/about-html-360/verdict-iter2.json"
+    }
+  },
+  "capProbe": "cap-probe: PASS at 2560 — 0 of 10 rows failed (evidence stardust/replica/gates/about-html-2560/cap-iter.json)",
+  "motion": {
+    "observed": [
+      "hover .button / .button--ghost (box-shadow, transform, bg/colour; 150ms)",
+      "hover .tab-menu-link (color 150ms)", "hover .article-card (background, box-shadow 150ms)", "hover .footer-link (color 150ms)",
+      "team tabs click → .is-active on link + pane",
+      "mega menu hover > 1024 → .mega-open",
+      "360: #nav-toggle → .is-open; team tabs click → .is-active"
+    ],
+    "implemented": [
+      "all via canon (canon.js [data-tabs] tabs, menus/toggle; canon.css lifted hover transitions) — no page-specific JS"
+    ],
+    "dead": [
+      "hover .inverse-section .card (value cards), hover .nav-megamenu-item (no measured diff on live)",
+      "tab / #nav-toggle widget frame-sampling (class change only, no sampled box motion)"
+    ],
+    "compare": "1440: 15 parity, 0 missing, 0 extra; 360: 4 parity, 0 missing, 0 extra (stardust/replica/motion/about-html*.json); no code changed after motion, iter2 numbers stand"
+  },
+  "residuals": [
+    {
+      "id": "capture-note-1",
+      "kind": "instrument/markup-neutral",
+      "where": "Editorial Standard figure img (assets/media/adventures/adobestock-196967522.jpg)",
+      "detail": "Added width=\"1000\" height=\"667\" (intrinsic size) to the lazy figure image. Source markup has none; without them the un-settled build capture measured the document before the lazy image loaded (iter1 height Δ −480 @1440 / −219 @360, = the image height). No rendered change (CSS img{height:auto;max-width:100%} keeps 768×512 / 328×219); delivery should keep intrinsic dims on this picture.",
+      "permanent": false
+    }
+  ],
+  "units": ["value-card", "team-tab-link", "editors-article-card"],
+  "media": ["assets/media/magazine/adobe-waadobe-wa-mg-3094.jpg", "assets/media/contributors/{jacob-wester,alex-iby-343837,ian-provo,ayo-ogunseinde-237739,justin-barr}.jpg (new dir mirroring source /images/contributors/)"]
+}

@@ -1,0 +1,377 @@
+{
+ "source": "http://localhost:3004/stardust/migrated/blog/wild-swimming-guide.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "1",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Water · Guide + Field Note"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Reading a River: Access, Ethics, and the Joy of Wild Water"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Morgan L."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "July 2025 · 7 min read"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "2",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Why Wild Water"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "The first time I swam in a river rather than a pool I was twenty-three and it was more frightening than I expected. Not because of any particular danger — it was a gentle stretch of the Wye in Herefordshire, shallow and clear — but because of the absence of control. No lane ropes. No tiles to count. No walls to reach. Just water moving somewhere it had decided to go long before I arrived, with no particular opinion about whether I was in it."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "That's the difference, and it's bigger than it sounds. Swimming in a pool is exercise. Swimming in a river is an encounter. The pool is predictable by design; the river is predictable only if you've learned how to read it, and even then it keeps reserves. What wild swimming asks of you — attention, humility, some willingness to be uncertain — is the same thing that every worthwhile outdoor activity asks. The water just makes it undeniable."
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Reading a River"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Before you get in anywhere, you observe. A river tells you most of what you need to know if you look at it correctly. Here is what to look for:"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Access and Ethics"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "The legal position on wild swimming varies significantly by country and is frequently misunderstood. In Scotland, the Land Reform Act grants robust public access to most land and inland water for non-motorised activities. In England and Wales, the legal right to swim in rivers is narrower — you have a right of passage on some rivers but not all, and access to river banks often depends on separate landowner permission."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "\"The river existed before you got there. Swim like a guest.\""
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Legal access and ethical access are related but not identical. Even where you have legal access, the obligations are clear: no littering, no fire, no damage to riverbanks, no washing with soap or chemicals that enter the water. These are minimum standards. Good wild swimming ethics go further: no blocking access for others, respect for fishing rights (many rivers are managed for angling and there are real conflicts), and awareness of the wildlife that uses the same water. Herons, otters, and kingfishers are all more easily disturbed than most people realise."
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "The Cold"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Cold water is the subject of the largest gap between what people expect and what they experience. The expectation, shaped by years of reluctantly entering cold swimming pools, is that it will be unpleasant for a while and then fine. The reality — in water below 15°C — is more interesting than that."
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "The first thirty seconds of entry into cold wild water trigger a stress response that is genuinely involuntary: sharp inhalation, rapid breathing, elevated heart rate. This is cold shock, and it is normal. It passes. What comes after — roughly ninety seconds of active adjustment — is a feeling that is difficult to describe without sounding evangelical about it. The body, having registered the shock and found no threat, settles. The cold becomes sensation rather than pain. The breathing slows. You become aware of the current against your skin, the temperature of the water at different depths, the light moving through it."
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Acclimatisation is real and relatively quick — regular cold water swimming through the year, not just in summer, reduces the shock response and extends the comfortable swimming window. Start in warmer water (above 15°C) and extend into colder conditions as your confidence and technique develop. A 3mm neoprene swim cap has a disproportionate effect on thermal comfort — more heat is lost through the head than any equivalent surface area elsewhere."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Get out before you feel you need to. Mild hypothermia can develop after you leave the water — \"afterdrop\" as cold blood from extremities recirculates to the core — and it's harder to manage when you're already shivering. Dry and dress quickly. A changing robe is not a luxury item. It is the thing that means you go again next week."
+    },
+    {
+     "role": "heading",
+     "order": 14,
+     "text": "Five Rivers I've Swum, and What Each One Taught"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "The Wye in July, near Hay-on-Wye, after a dry fortnight: clear to three metres, flowing at a comfortable walking pace, banks of cut grass running down to gravel. This is wild swimming in its most accessible form. I learned here that the reading of a river is not difficult once you start doing it actively rather than passively — the difference between looking at water and looking at water. The gravel bars shift the current toward the far bank. The tree fallen into the left channel creates an eddy you can rest in. The depth changes are visible in the colour of the water if you look for it. You don't need expertise. You need intention."
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "The Findhorn in April, upstream of Forres: 9°C, moving fast after snowmelt, banks steep and mostly bare birch. I lasted four minutes, which was approximately two minutes longer than felt comfortable. What I learned: speed matters more than temperature in cold rivers. Still water at 9°C is manageable for considerably longer than fast-moving water at the same temperature because the convective heat loss from moving water against skin is orders of magnitude higher. The current doesn't just carry you; it actively takes your heat."
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "The Dordogne near Beynac in August: 22°C, turquoise, paddleboards and canoes everywhere. Not the most adventurous location but instructive for different reasons. The boat traffic creates hazards that I had not thought about. A canoe has almost no draft and moves quickly and quietly. If you're swimming in a river with tourist boat traffic, swim visibly — tow float, stay close to the bank, make noise if you see something coming. The boat driver cannot see you."
+    },
+    {
+     "role": "body",
+     "order": 18,
+     "text": "The best wild swims require a walk to find them. That's the point."
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "Finding New Spots Without Publishing Them"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "The wild swimming community has a complicated relationship with publicity. The pools, falls, and rivers that have been written about extensively — the ones in guidebooks and on popular outdoor websites — are often degraded by the volume of visitors that publicity brings. Litter accumulates. Informal paths erode sensitive banks. Wildlife is disturbed. The quality of the experience that prompted the write-up disappears under the weight of everyone who came after it."
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "I have stopped publishing specific locations, and I'd encourage any writer or blogger who swims to think carefully before doing so. The joy of a wild swimming spot is partially in finding it yourself — following a river upstream until the valley narrows, reading the contour lines on a map to find where a stream drops steeply enough to form a pool. This process is, itself, the activity. A published coordinate robs the next person of it while also risking the place."
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "The practical method: use 1:25,000 OS maps or equivalent for your region. Look for place names that suggest water — \"pool,\" \"llyn,\" \"dubh lochan,\" \"force,\" \"foss.\" Follow streams uphill on the map to their origin. Check satellite imagery for the pool shapes that suggest depth. Talk to people locally — farmers, fishers, village shop owners — rather than posting in Facebook groups. The information exists in communities, not algorithms. Go find it there."
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "The gorge pool reward. You found it by following a stream uphill on a map. That's the whole method."
+    },
+    {
+     "role": "heading",
+     "order": 24,
+     "text": "What We Carried"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Tow float (orange or red, 28L inflatable) — high visibility, doubles as dry bag for phone and keys"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "3mm neoprene swim cap — more thermal protection per gram than any other single piece of cold-water gear"
+    },
+    {
+     "role": "body",
+     "order": 27,
+     "text": "Neoprene swim socks (3mm) — for entry over sharp rock and extended sessions in water below 12°C"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Goggles (open-water, wide lens) — for river swimming with current; seeing where you're going matters more than in a pool"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Dry bag (5L, roll-top) — separate from tow float; for clothes you want warm when you get out"
+    },
+    {
+     "role": "body",
+     "order": 30,
+     "text": "Changing robe (microfibre fleece lining) — the single most important piece of kit for swimming in the UK and Northern Europe"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Waterproof thermometer — clip-on or floating; know the temperature before committing"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Waterproof ID pouch — keep with you in the water; if something goes wrong, you want identification on your person"
+    },
+    {
+     "role": "body",
+     "order": 33,
+     "text": "Emergency space blanket (folded flat) — 85g, takes no meaningful space, essential for cold-water emergencies on remote swims"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "Hot drink in insulated flask — the most important piece of post-swim gear; initiates the warm-up from the inside"
+    }
+   ],
+   "imgCount": 2,
+   "editableTexts": 24,
+   "repeats": [
+    {
+     "unitSelector": "FIGURE.",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "3",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "What We Carried"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Tow float (bright colour, non-negotiable)"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "3mm neoprene swim cap"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Neoprene socks (for cold entry)"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Dry bag for phone + keys"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Microfibre changing robe"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Thermometer"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Waterproof ID pouch"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "\"Fast-moving cold water doesn't just carry you. It actively takes your heat. The river is always working harder than you are.\""
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "— Morgan L."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "4",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "In the Field"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Field Notes",
+     "href": "https://wknd-adventures.com/field-notes.html"
+    }
+   ],
+   "imgCount": 4,
+   "editableTexts": 1,
+   "repeats": []
+  },
+  {
+   "section": "5",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "More Stories"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Americas"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "W Circuit: 9 Days, 115 km"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "A full account of the W Circuit in Torres del Paine — permit strategy, daily stage breakdowns, refugio conditions, and the one weather window that made it worth every hour of planning."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Europe"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Lofoten Islands: Arctic Surfing and Swell"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Seven days surfing between the Lofoten peaks — swell windows, cold-water preparation, and why Unstad produces some of the best Arctic waves in Europe."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Europe"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Six Days Through the High Alps by Bike"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Stelvio, Gavia, Mortirolo, Gavia again — a self-supported traverse of the highest road passes in the Alps with notes on resupply, surface conditions, and which climbs to ride at dawn."
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "A.article-card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,506 @@
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/about-html-1440/vdiff-iter2/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5997,
+  "textLen": 7405,
+  "images": [
+   {
+    "src": "adobe-waadobe-wa-mg-3094.jpg",
+    "natural": "1280x853",
+    "rendered": "1440x650",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jacob-wester.jpg",
+    "natural": "680x1021",
+    "rendered": "560x360",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "alex-iby-343837.jpg",
+    "natural": "1000x1344",
+    "rendered": "122x122",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ian-provo.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ayo-ogunseinde-237739.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "justin-barr.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-196967522.jpg",
+    "natural": "1000x667",
+    "rendered": "720x480",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277768563.jpeg",
+    "natural": "1447x964",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-185324648.jpg",
+    "natural": "1000x667",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "About WKND",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "No brand deals. No desk research",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How it started",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What we believe",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Authenticity",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Access",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Accountability",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The team",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The Editorial Standard",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How We Fund Our Work",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "From Our Editors",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mountain Photography",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ultralight Backpacking",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Desert Survival Guide",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your adventure belongs here too.",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "container",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "team-profile-row",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "container",
+    "width": 1200,
+    "left": 120
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 5997,
+  "textLen": 7405,
+  "images": [
+   {
+    "src": "adobe-waadobe-wa-mg-3094.jpg",
+    "natural": "1280x853",
+    "rendered": "1440x650",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "jacob-wester.jpg",
+    "natural": "680x1021",
+    "rendered": "560x360",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "alex-iby-343837.jpg",
+    "natural": "1000x1344",
+    "rendered": "122x122",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ian-provo.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ayo-ogunseinde-237739.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "justin-barr.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-196967522.jpg",
+    "natural": "1000x667",
+    "rendered": "720x480",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277768563.jpeg",
+    "natural": "1447x964",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-185324648.jpg",
+    "natural": "1000x667",
+    "rendered": "366x229",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "About WKND",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "56px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "No brand deals. No desk research",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How it started",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What we believe",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Authenticity",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Access",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Accountability",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The team",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "The Editorial Standard",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How We Fund Our Work",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "From Our Editors",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Mountain Photography",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Ultralight Backpacking",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Desert Survival Guide",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Your adventure belongs here too.",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "40px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "container",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "container",
+    "width": 1200,
+    "left": 120
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "team-profile-row",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "grid-layout",
+    "width": 1152,
+    "left": 144
+   },
+   {
+    "sel": "container",
+    "width": 1200,
+    "left": 120
+   }
+  ]
+ }
+}

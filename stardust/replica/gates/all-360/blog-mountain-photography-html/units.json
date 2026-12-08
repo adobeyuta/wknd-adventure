@@ -1,0 +1,1102 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-18T08:58:31.144Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/blog/mountain-photography.html",
+  "at": "2026-11-18T08:58:02.271Z",
+  "docH": 12627
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/blog/mountain-photography",
+  "at": "2026-11-18T08:58:31.034Z",
+  "docH": 12630
+ },
+ "results": [
+  {
+   "sel": ".grid-images .gallery-img=.grid-images .gallery-img",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.gallery-rows > div.grid-layout.grid-images > div.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 8483,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "mont blanc and its glaciers from chamonix — the mountain tha",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 8483,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:mont blanc and its glaciers from chamoni"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 8480,
+       "w": 328,
+       "h": 280
+      },
+      "eds": {
+       "x": 16,
+       "y": 8483,
+       "w": 328,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.gallery-rows > div.grid-layout.grid-images > div.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 8787,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "concepcion volcano, nicaragua, from the air — aerial geology",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 8787,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:concepcion volcano, nicaragua, from the "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 8784,
+       "w": 328,
+       "h": 280
+      },
+      "eds": {
+       "x": 16,
+       "y": 8787,
+       "w": 328,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.gallery-rows > div.grid-layout.grid-images > div.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 9091,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "an athletic couple climbs rocky terrain to the base of a wat",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 9091,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:an athletic couple climbs rocky terrain "
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 9088,
+       "w": 328,
+       "h": 280
+      },
+      "eds": {
+       "x": 16,
+       "y": 9091,
+       "w": 328,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grid-layout.grid-gap-lg > .article-card=.grid-layout.grid-gap-lg > .article-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:torres del paine massif under dramatic p",
+       "role": "image",
+       "text": "torres del paine massif under dramatic patagonian sky",
+       "edsText": "torres del paine massif under dramatic patagonian sky",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:americas",
+       "role": "text",
+       "text": "americas",
+       "edsText": "americas",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 94,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 94,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:w circuit: 9 days, 115 km",
+       "role": "heading",
+       "text": "w circuit: 9 days, 115 km",
+       "edsText": "w circuit: 9 days, 115 km",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44,
+        "sel": "h3#w-circuit-9-days-115-km",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:a full account of the w circuit in torre",
+       "role": "text",
+       "text": "a full account of the w circuit in torres del paine — permit",
+       "edsText": "a full account of the w circuit in torres del paine — permit",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 91
+       },
+       "eds": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 91,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 9883,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 9879,
+       "w": 328,
+       "h": 469
+      },
+      "eds": {
+       "x": 16,
+       "y": 9882,
+       "w": 328,
+       "h": 469
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:cold atlantic swell, lofoten islands, no",
+       "role": "image",
+       "text": "cold atlantic swell, lofoten islands, norway",
+       "edsText": "cold atlantic swell, lofoten islands, norway",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:europe",
+       "role": "text",
+       "text": "europe",
+       "edsText": "europe",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:lofoten islands: arctic surfing and swel",
+       "role": "heading",
+       "text": "lofoten islands: arctic surfing and swell",
+       "edsText": "lofoten islands: arctic surfing and swell",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66,
+        "sel": "h3#lofoten-islands-arctic-surfing-and-swell",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:seven days surfing between the lofoten p",
+       "role": "text",
+       "text": "seven days surfing between the lofoten peaks — swell windows",
+       "edsText": "seven days surfing between the lofoten peaks — swell windows",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73
+       },
+       "eds": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 10376,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 10372,
+       "w": 328,
+       "h": 473
+      },
+      "eds": {
+       "x": 16,
+       "y": 10375,
+       "w": 328,
+       "h": 473
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:alpine cycling through the high passes",
+       "role": "image",
+       "text": "alpine cycling through the high passes",
+       "edsText": "alpine cycling through the high passes",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:europe",
+       "role": "text",
+       "text": "europe",
+       "edsText": "europe",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:six days through the high alps by bike",
+       "role": "heading",
+       "text": "six days through the high alps by bike",
+       "edsText": "six days through the high alps by bike",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66,
+        "sel": "h3#six-days-through-the-high-alps-by-bike",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:stelvio, gavia, mortirolo, gavia again —",
+       "role": "text",
+       "text": "stelvio, gavia, mortirolo, gavia again — a self-supported tr",
+       "edsText": "stelvio, gavia, mortirolo, gavia again — a self-supported tr",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73
+       },
+       "eds": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 10873,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 10869,
+       "w": 328,
+       "h": 473
+      },
+      "eds": {
+       "x": 16,
+       "y": 10872,
+       "w": 328,
+       "h": 473
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".blog-content .blog-gear-list > li=.blog-content ul > li",
+   "family": null,
+   "required": true,
+   "originMatches": 10,
+   "edsMatches": 10,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li"
+     },
+     "eds": {
+      "path": "div.blog-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 6953,
+       "w": 304,
+       "h": 102
+      },
+      "eds": {
+       "x": 40,
+       "y": 6953,
+       "w": 304,
+       "h": 102
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li"
+     },
+     "eds": {
+      "path": "div.blog-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7063,
+       "w": 304,
+       "h": 77
+      },
+      "eds": {
+       "x": 40,
+       "y": 7063,
+       "w": 304,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li"
+     },
+     "eds": {
+      "path": "div.blog-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7148,
+       "w": 304,
+       "h": 77
+      },
+      "eds": {
+       "x": 40,
+       "y": 7148,
+       "w": 304,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".blog-content figure=.blog-content figure",
+   "family": null,
+   "required": true,
+   "originMatches": 1,
+   "edsMatches": 1,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.blog-article-container > div.blog-content.blog-content-body > figure"
+     },
+     "eds": {
+      "path": "div.article-body.block > div.blog-content > figure.blog-figure"
+     },
+     "rows": [
+      {
+       "key": "image:alpine mountain landscape at sunset in t",
+       "role": "image",
+       "text": "alpine mountain landscape at sunset in the coast mountains, ",
+       "edsText": "alpine mountain landscape at sunset in the coast mountains, ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 260
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 260,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:the eleven-minute window. you wait three",
+       "role": "text",
+       "text": "the eleven-minute window. you wait three evenings for it and",
+       "edsText": "the eleven-minute window. you wait three evenings for it and",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 260,
+        "w": 360,
+        "h": 79
+       },
+       "eds": {
+        "x": 0,
+        "y": 260,
+        "w": 360,
+        "h": 79,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/400",
+        "eds": "14/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 260,
+       "absY": 5352,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 5352,
+       "w": 360,
+       "h": 339
+      },
+      "eds": {
+       "x": 0,
+       "y": 5352,
+       "w": 360,
+       "h": 339
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 10,
+  "within": 14,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

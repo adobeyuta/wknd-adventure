@@ -1,0 +1,24 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [
+      "stardust/prototypes/**"
+    ],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "instrument sans",
+        "createdAt": "2026-11-18T05:21:08.329Z"
+      },
+      {
+        "rule": "border-accent-on-rounded",
+        "value": "*",
+        "files": [
+          "blocks/team-tabs/team-tabs.css"
+        ],
+        "createdAt": "2026-11-18T06:47:09.880Z",
+        "reason": "agent triage: replica of source tab underline (4px bottom border, border-radius 0, lifted from the source site's CSS); not a rounded card"
+      }
+    ]
+  }
+}

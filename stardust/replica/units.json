@@ -1,0 +1,142 @@
+{
+  "article-card": {
+    "origin": ".tab-pane.is-active .article-card",
+    "build": ".tab-pane.is-active .article-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index",
+      "adventures-html"
+    ],
+    "templates": [
+      "landing",
+      "listing"
+    ]
+  },
+  "faq-item": {
+    "origin": ".faq-item",
+    "build": ".faq-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index"
+    ],
+    "templates": [
+      "landing"
+    ]
+  },
+  "editorial-index-item": {
+    "origin": ".editorial-index-item",
+    "build": ".editorial-index-item",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index",
+      "adventures-html"
+    ],
+    "templates": [
+      "landing",
+      "listing"
+    ]
+  },
+  "gallery-img": {
+    "origin": ".grid-images .gallery-img",
+    "build": ".grid-images .gallery-img",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "index",
+      "blog-patagonia-trek-html"
+    ],
+    "templates": [
+      "landing",
+      "article"
+    ]
+  },
+  "recent-report-card": {
+    "origin": ".grid-layout.grid-gap-lg > .article-card",
+    "build": ".grid-layout.grid-gap-lg > .article-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "adventures-html",
+      "blog-patagonia-trek-html"
+    ],
+    "templates": [
+      "listing",
+      "article"
+    ]
+  },
+  "hub-card": {
+    "origin": ".grid-layout--2col > .card",
+    "build": ".grid-layout--2col > .card",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "adventures-html"
+    ],
+    "templates": [
+      "listing"
+    ]
+  },
+  "value-card": {
+    "origin": ".inverse-section .desktop-3-column > .card",
+    "build": ".inverse-section .desktop-3-column > .card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "about-html"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "team-tab-link": {
+    "origin": "[data-tabs] .tab-menu > .tab-menu-link",
+    "build": "[data-tabs] .tab-menu > .tab-menu-link",
+    "n": 4,
+    "required": true,
+    "pages": [
+      "about-html"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "editors-article-card": {
+    "origin": ".desktop-3-column > .article-card",
+    "build": ".desktop-3-column > .article-card",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "about-html"
+    ],
+    "templates": [
+      "static"
+    ]
+  },
+  "blog-gear-item": {
+    "origin": ".blog-content .blog-gear-list > li",
+    "build": ".blog-content ul > li",
+    "n": 3,
+    "required": true,
+    "pages": [
+      "blog-patagonia-trek-html"
+    ],
+    "templates": [
+      "article"
+    ]
+  },
+  "blog-figure": {
+    "origin": ".blog-content figure",
+    "build": ".blog-content figure",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "blog-patagonia-trek-html"
+    ],
+    "templates": [
+      "article"
+    ]
+  }
+}

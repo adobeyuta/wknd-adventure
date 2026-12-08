@@ -1,0 +1,1159 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-18T09:09:17.446Z",
+  "tol": 4,
+  "n": 4,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/about.html",
+  "at": "2026-11-18T05:48:10.645Z",
+  "docH": 6465
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/about",
+  "at": "2026-11-18T09:09:17.335Z",
+  "docH": 6465
+ },
+ "results": [
+  {
+   "sel": ".inverse-section .desktop-3-column > .card=.inverse-section .desktop-3-column > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > div.card.card-body"
+     },
+     "eds": {
+      "path": "div.value-cards.block > div.grid-layout.desktop-3-column > div.card.card-body"
+     },
+     "rows": [
+      {
+       "key": "heading:authenticity",
+       "role": "heading",
+       "text": "authenticity",
+       "edsText": "authenticity",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 318,
+        "h": 26
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 318,
+        "h": 26,
+        "sel": "h3#authenticity",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:we publish the hard days, not just the s",
+       "role": "text",
+       "text": "we publish the hard days, not just the summits. the bad weat",
+       "edsText": "we publish the hard days, not just the summits. the bad weat",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 75,
+        "w": 318,
+        "h": 144
+       },
+       "eds": {
+        "x": 25,
+        "y": 75,
+        "w": 318,
+        "h": 144,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1594,
+       "w": 368,
+       "h": 260
+      },
+      "eds": {
+       "x": 144,
+       "y": 1594,
+       "w": 368,
+       "h": 260
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > div.card.card-body"
+     },
+     "eds": {
+      "path": "div.value-cards.block > div.grid-layout.desktop-3-column > div.card.card-body"
+     },
+     "rows": [
+      {
+       "key": "heading:access",
+       "role": "heading",
+       "text": "access",
+       "edsText": "access",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 318,
+        "h": 26
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 318,
+        "h": 26,
+        "sel": "h3#access",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:adventure should be for everyone, not ju",
+       "role": "text",
+       "text": "adventure should be for everyone, not just the equipped. we ",
+       "edsText": "adventure should be for everyone, not just the equipped. we ",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 75,
+        "w": 318,
+        "h": 144
+       },
+       "eds": {
+        "x": 25,
+        "y": 75,
+        "w": 318,
+        "h": 144,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 1594,
+       "w": 368,
+       "h": 260
+      },
+      "eds": {
+       "x": 536,
+       "y": 1594,
+       "w": 368,
+       "h": 260
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > div.card.card-body"
+     },
+     "eds": {
+      "path": "div.value-cards.block > div.grid-layout.desktop-3-column > div.card.card-body"
+     },
+     "rows": [
+      {
+       "key": "heading:accountability",
+       "role": "heading",
+       "text": "accountability",
+       "edsText": "accountability",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 318,
+        "h": 26
+       },
+       "eds": {
+        "x": 25,
+        "y": 25,
+        "w": 318,
+        "h": 26,
+        "sel": "h3#accountability",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:we follow our own wild ethics on every t",
+       "role": "text",
+       "text": "we follow our own wild ethics on every trip, no exceptions. ",
+       "edsText": "we follow our own wild ethics on every trip, no exceptions. ",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 75,
+        "w": 318,
+        "h": 115
+       },
+       "eds": {
+        "x": 25,
+        "y": 75,
+        "w": 318,
+        "h": 115,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 928,
+       "y": 1594,
+       "w": 368,
+       "h": 260
+      },
+      "eds": {
+       "x": 928,
+       "y": 1594,
+       "w": 368,
+       "h": 260
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": "[data-tabs] .tab-menu > .tab-menu-link=[data-tabs] .tab-menu > .tab-menu-link",
+   "family": null,
+   "required": true,
+   "originMatches": 4,
+   "edsMatches": 4,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.tab-menu > button.tab-menu-link.is-active"
+     },
+     "eds": {
+      "path": "div.team-tabs.block > div.tab-menu > div#team-tabs-1-0-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "jordan",
+       "boxed": false,
+       "x": 0,
+       "y": 8,
+       "w": 107,
+       "h": 22,
+       "absY": 2080,
+       "hidden": false,
+       "fs": 20,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "text:jordan"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 2072,
+       "w": 139,
+       "h": 42
+      },
+      "eds": {
+       "x": 144,
+       "y": 2072,
+       "w": 139,
+       "h": 42
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.tab-menu > button.tab-menu-link"
+     },
+     "eds": {
+      "path": "div.team-tabs.block > div.tab-menu > div#team-tabs-1-1-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "alex",
+       "boxed": false,
+       "x": 0,
+       "y": 8,
+       "w": 71,
+       "h": 22,
+       "absY": 2080,
+       "hidden": false,
+       "fs": 20,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(200, 194, 184)",
+       "bg": null,
+       "position": "static",
+       "key": "text:alex"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 283,
+       "y": 2072,
+       "w": 103,
+       "h": 42
+      },
+      "eds": {
+       "x": 283,
+       "y": 2072,
+       "w": 103,
+       "h": 42
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.tab-menu > button.tab-menu-link"
+     },
+     "eds": {
+      "path": "div.team-tabs.block > div.tab-menu > div#team-tabs-1-2-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "morgan",
+       "boxed": false,
+       "x": 0,
+       "y": 8,
+       "w": 118,
+       "h": 22,
+       "absY": 2080,
+       "hidden": false,
+       "fs": 20,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(200, 194, 184)",
+       "bg": null,
+       "position": "static",
+       "key": "text:morgan"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 386,
+       "y": 2072,
+       "w": 150,
+       "h": 42
+      },
+      "eds": {
+       "x": 386,
+       "y": 2072,
+       "w": 150,
+       "h": 42
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 3,
+     "origin": {
+      "path": "div.container > div.tab-menu > button.tab-menu-link"
+     },
+     "eds": {
+      "path": "div.team-tabs.block > div.tab-menu > div#team-tabs-1-3-tab"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "text",
+       "tag": "p",
+       "sel": "p",
+       "text": "taylor",
+       "boxed": false,
+       "x": 0,
+       "y": 8,
+       "w": 105,
+       "h": 22,
+       "absY": 2080,
+       "hidden": false,
+       "fs": 20,
+       "lh": 22,
+       "fw": "700",
+       "color": "rgb(200, 194, 184)",
+       "bg": null,
+       "position": "static",
+       "key": "text:taylor"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 2072,
+       "w": 137,
+       "h": 42
+      },
+      "eds": {
+       "x": 536,
+       "y": 2072,
+       "w": 137,
+       "h": 42
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".desktop-3-column > .article-card=.desktop-3-column > .article-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:mountain photography",
+       "role": "image",
+       "text": "mountain photography",
+       "edsText": "mountain photography",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:essay",
+       "role": "text",
+       "text": "essay",
+       "edsText": "essay",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 262,
+        "w": 66,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 262,
+        "w": 66,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:mountain photography",
+       "role": "heading",
+       "text": "mountain photography",
+       "edsText": "mountain photography",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44,
+        "sel": "h3#mountain-photography",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:the camera as creative tool and physical",
+       "role": "text",
+       "text": "the camera as creative tool and physical burden. alex r.'s l",
+       "edsText": "the camera as creative tool and physical burden. alex r.'s l",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 55
+       },
+       "eds": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 55,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 366,
+       "h": 229,
+       "absY": 5207,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 5206,
+       "w": 368,
+       "h": 458
+      },
+      "eds": {
+       "x": 144,
+       "y": 5206,
+       "w": 368,
+       "h": 458
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:ultralight backpacking",
+       "role": "image",
+       "text": "ultralight backpacking",
+       "edsText": "ultralight backpacking",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:gear guide",
+       "role": "text",
+       "text": "gear guide",
+       "edsText": "gear guide",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 262,
+        "w": 108,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 262,
+        "w": 108,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:ultralight backpacking",
+       "role": "heading",
+       "text": "ultralight backpacking",
+       "edsText": "ultralight backpacking",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44,
+        "sel": "h3#ultralight-backpacking",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:what to cut, what to keep, and what the ",
+       "role": "text",
+       "text": "what to cut, what to keep, and what the ultralight obsession",
+       "edsText": "what to cut, what to keep, and what the ultralight obsession",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 55
+       },
+       "eds": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 55,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 366,
+       "h": 229,
+       "absY": 5207,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 5206,
+       "w": 368,
+       "h": 458
+      },
+      "eds": {
+       "x": 536,
+       "y": 5206,
+       "w": 368,
+       "h": 458
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:desert survival guide",
+       "role": "image",
+       "text": "desert survival guide",
+       "edsText": "desert survival guide",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:desert",
+       "role": "text",
+       "text": "desert",
+       "edsText": "desert",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 262,
+        "w": 74,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 262,
+        "w": 74,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:desert survival guide",
+       "role": "heading",
+       "text": "desert survival guide",
+       "edsText": "desert survival guide",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44,
+        "sel": "h3#desert-survival-guide",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:from taylor b., after three weeks in the",
+       "role": "text",
+       "text": "from taylor b., after three weeks in the sonoran: the real l",
+       "edsText": "from taylor b., after three weeks in the sonoran: the real l",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 36
+       },
+       "eds": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 36,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 366,
+       "h": 229,
+       "absY": 5207,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 928,
+       "y": 5206,
+       "w": 368,
+       "h": 458
+      },
+      "eds": {
+       "x": 928,
+       "y": 5206,
+       "w": 368,
+       "h": 458
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 10,
+  "within": 18,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,733 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-18T04:40:44.392Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "basecamp-html",
+  "url": "https://wknd-adventures.com/basecamp.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-18T04:40:44.392Z",
+  "finalUrl": "https://wknd-adventures.com/basecamp.html",
+  "title": "Basecamp — WKND Adventures",
+  "description": "Your starting point for WKND Adventures. Pick an activity, find a route, and get moving — no prior experience required.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Your Basecamp."
+    },
+    {
+      "tag": "h2",
+      "text": "Browse by Activity"
+    },
+    {
+      "tag": "h3",
+      "text": "Why Cold Routes Demand Warm Minds"
+    },
+    {
+      "tag": "h3",
+      "text": "W Circuit, Patagonia"
+    },
+    {
+      "tag": "h3",
+      "text": "First Light on the Valley"
+    },
+    {
+      "tag": "h2",
+      "text": "Common Questions"
+    },
+    {
+      "tag": "h4",
+      "text": "Explore"
+    },
+    {
+      "tag": "h4",
+      "text": "Recent Stories"
+    },
+    {
+      "tag": "h4",
+      "text": "Info"
+    }
+  ],
+  "body": [
+    "Start Here",
+    "New to WKND Adventures? Pick an activity, find a route, and get moving. No prior experience required — just curiosity and decent footwear.",
+    "Winter mountaineering primer",
+    "9 days, 115 km in Torres del Paine",
+    "Yosemite beginner guide"
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Skip to main content",
+      "href": "#main-content"
+    },
+    {
+      "label": "WKNDAdventures",
+      "href": "index.html"
+    },
+    {
+      "label": "Explore",
+      "href": null
+    },
+    {
+      "label": "Stories",
+      "href": null
+    },
+    {
+      "label": "Info",
+      "href": null
+    },
+    {
+      "label": "Subscribe",
+      "href": "community.html"
+    },
+    {
+      "label": "Browse Adventures",
+      "href": "adventures.html"
+    },
+    {
+      "label": "Read Field Notes",
+      "href": "field-notes.html"
+    },
+    {
+      "label": "Climbing",
+      "href": null
+    },
+    {
+      "label": "Water",
+      "href": null
+    },
+    {
+      "label": "Cycling",
+      "href": null
+    },
+    {
+      "label": "Hiking",
+      "href": null
+    },
+    {
+      "label": "Winter Why Cold Routes Demand Warm Minds Winter mountaineering primer",
+      "href": "/blog/winter-mountaineering.html"
+    },
+    {
+      "label": "Expedition W Circuit, Patagonia 9 days, 115 km in Torres del Paine",
+      "href": "/blog/patagonia-trek.html"
+    },
+    {
+      "label": "Climbing First Light on the Valley Yosemite beginner guide",
+      "href": "/blog/yosemite-rock-climbing.html"
+    },
+    {
+      "label": "What skill level do I need?",
+      "href": null
+    },
+    {
+      "label": "How do I pick my first route?",
+      "href": null
+    },
+    {
+      "label": "What gear is essential for getting started?",
+      "href": null
+    },
+    {
+      "label": "Can I go solo?",
+      "href": null
+    },
+    {
+      "label": "Adventures",
+      "href": "adventures.html"
+    },
+    {
+      "label": "Expeditions",
+      "href": "expeditions.html"
+    },
+    {
+      "label": "Field Notes",
+      "href": "field-notes.html"
+    },
+    {
+      "label": "Destinations",
+      "href": "destinations.html"
+    },
+    {
+      "label": "Basecamp",
+      "href": "basecamp.html"
+    },
+    {
+      "label": "W Circuit, Patagonia",
+      "href": "blog/patagonia-trek.html"
+    },
+    {
+      "label": "Lofoten Islands",
+      "href": "blog/kayaking-norway.html"
+    },
+    {
+      "label": "High Alps by Bike",
+      "href": "blog/alpine-cycling.html"
+    },
+    {
+      "label": "Yosemite Climbing",
+      "href": "blog/yosemite-rock-climbing.html"
+    },
+    {
+      "label": "Mountain Photography",
+      "href": "blog/mountain-photography.html"
+    },
+    {
+      "label": "Gear",
+      "href": "gear.html"
+    },
+    {
+      "label": "Sustainability",
+      "href": "sustainability.html"
+    },
+    {
+      "label": "About",
+      "href": "about.html"
+    },
+    {
+      "label": "Community",
+      "href": "community.html"
+    },
+    {
+      "label": "FAQ",
+      "href": "faq.html"
+    }
+  ],
+  "links": [
+    "https://wknd-adventures.com/basecamp.html#main-content",
+    "https://wknd-adventures.com/index.html",
+    "https://wknd-adventures.com/adventures.html",
+    "https://wknd-adventures.com/expeditions.html",
+    "https://wknd-adventures.com/destinations.html",
+    "https://wknd-adventures.com/basecamp.html",
+    "https://wknd-adventures.com/field-notes.html",
+    "https://wknd-adventures.com/community.html",
+    "https://wknd-adventures.com/blog/patagonia-trek.html",
+    "https://wknd-adventures.com/blog/kayaking-norway.html",
+    "https://wknd-adventures.com/blog/alpine-cycling.html",
+    "https://wknd-adventures.com/blog/mountain-photography.html",
+    "https://wknd-adventures.com/gear.html",
+    "https://wknd-adventures.com/sustainability.html",
+    "https://wknd-adventures.com/about.html",
+    "https://wknd-adventures.com/faq.html",
+    "https://wknd-adventures.com/blog/winter-mountaineering.html",
+    "https://wknd-adventures.com/blog/yosemite-rock-climbing.html",
+    "https://wknd-adventures.com/blog/wild-swimming-guide.html",
+    "https://wknd-adventures.com/blog/surfing-costa-rica.html",
+    "https://wknd-adventures.com/blog/ultralight-backpacking.html",
+    "https://wknd-adventures.com/blog/desert-survival-guide.html"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://wknd-adventures.com/images/activities/camp-summer-night.jpg",
+        "alt": "Campsite glowing under a clear mountain sky at dusk",
+        "w": 1620,
+        "h": 1080
+      },
+      {
+        "src": "https://wknd-adventures.com/images/activities/ice-climbing.jpg",
+        "alt": "Winter mountaineering on steep snow slope",
+        "w": 1620,
+        "h": 1080
+      },
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-231698835.jpg",
+        "alt": "W Circuit Patagonia",
+        "w": 1600,
+        "h": 886
+      },
+      {
+        "src": "https://wknd-adventures.com/images/activities/sport-climbing.jpg",
+        "alt": "Yosemite rock climbing",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-231698835.jpg",
+        "alt": "Patagonia W Circuit",
+        "w": 1600,
+        "h": 886
+      }
+    ],
+    "allImgCount": 13,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--color-white": "#fff",
+    "--color-black": "#0f1a14",
+    "--color-amber": "#e8651a",
+    "--color-cream": "#f5f0e8",
+    "--color-gray-100": "#f0ece4",
+    "--color-gray-200": "#ddd8cf",
+    "--color-gray-300": "#c8c2b8",
+    "--color-gray-500": "#7a8a80",
+    "--color-gray-700": "#3d4f45",
+    "--font-heading": "\"Syncopate\",sans-serif",
+    "--font-body": "\"Instrument Sans\",sans-serif",
+    "--text-xs": "0.75rem",
+    "--text-sm": "0.875rem",
+    "--text-base": "1rem",
+    "--text-lg": "1.125rem",
+    "--text-xl": "1.25rem",
+    "--text-2xl": "1.5rem",
+    "--text-3xl": "2rem",
+    "--text-4xl": "2.5rem",
+    "--text-5xl": "3.5rem",
+    "--leading-tight": "1.1",
+    "--leading-snug": "1.3",
+    "--leading-normal": "1.6",
+    "--space-xxs": "0.25rem",
+    "--space-xs": "0.5rem",
+    "--space-sm": "0.75rem",
+    "--space-md": "1rem",
+    "--space-lg": "1.5rem",
+    "--space-xl": "2rem",
+    "--space-2xl": "3rem",
+    "--space-3xl": "4rem",
+    "--space-4xl": "5rem",
+    "--section-gap": "3rem",
+    "--container-max": "1200px",
+    "--container-narrow": "48rem",
+    "--container-padding": "1.5rem",
+    "--radius-md": "0.5rem",
+    "--radius-lg": "1rem",
+    "--radius-card": "1.25rem",
+    "--radius-full": "9999px",
+    "--shadow-button": "4px 4px 0 0 #0f1a14",
+    "--transition-fast": "0.15s ease",
+    "--focus-ring-color": "#0f1a14",
+    "--focus-ring-width": "2px",
+    "--focus-ring-offset": "2px"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 9,
+    "mainTextLen": 2718,
+    "realImageCount": 5,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 2368
+    }
+  },
+  "dynamic": {
+    "endpoints": [],
+    "thirdPartyScriptHosts": [],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 0,
+      "thirdPartyScriptHosts": 0,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/basecamp-html.png",
+  "renderedHtml": "pages/basecamp-html.html",
+  "slots": {
+    "pageType": "listing",
+    "_source": "pages/basecamp-html.html (rendered DOM); selectors are relative to the rendered document",
+    "index-headline": {
+      "selector": "#main-content > section:nth-of-type(1)",
+      "tag": "Start Here",
+      "headline": "Your Basecamp.",
+      "lead": "New to WKND Adventures? Pick an activity, find a route, and get moving. No prior experience required — just curiosity and decent footwear.",
+      "image": {
+        "src": "images/activities/camp-summer-night.jpg",
+        "alt": "Campsite glowing under a clear mountain sky at dusk",
+        "selector": "#main-content > section:nth-of-type(1) .hero-bg img"
+      },
+      "ctas": [
+        {
+          "label": "Browse Adventures",
+          "href": "adventures.html"
+        },
+        {
+          "label": "Read Field Notes",
+          "href": "field-notes.html"
+        }
+      ]
+    },
+    "filter-controls": {
+      "kind": "tabs",
+      "selector": "#main-content > section:nth-of-type(2) .tab-menu",
+      "labels": [
+        "Climbing",
+        "Water",
+        "Cycling",
+        "Hiking"
+      ]
+    },
+    "card-grid": [
+      {
+        "selector": "#main-content > section:nth-of-type(2)",
+        "heading": "Browse by Activity",
+        "cardSubSlots": [
+          "image",
+          "tag",
+          "title",
+          "summary",
+          "meta",
+          "href"
+        ],
+        "cards": [
+          {
+            "image": {
+              "src": "/images/activities/ice-climbing.jpg",
+              "alt": "Winter mountaineering on steep snow slope"
+            },
+            "tag": "Winter",
+            "title": "Why Cold Routes Demand Warm Minds",
+            "summary": "Winter mountaineering primer",
+            "meta": "Winter",
+            "href": "/blog/winter-mountaineering.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-231698835.jpg",
+              "alt": "W Circuit Patagonia"
+            },
+            "tag": "Expedition",
+            "title": "W Circuit, Patagonia",
+            "summary": "9 days, 115 km in Torres del Paine",
+            "meta": "Expedition",
+            "href": "/blog/patagonia-trek.html"
+          },
+          {
+            "image": {
+              "src": "/images/activities/sport-climbing.jpg",
+              "alt": "Yosemite rock climbing"
+            },
+            "tag": "Climbing",
+            "title": "First Light on the Valley",
+            "summary": "Yosemite beginner guide",
+            "meta": "Climbing",
+            "href": "/blog/yosemite-rock-climbing.html"
+          },
+          {
+            "image": {
+              "src": "/images/magazine/beach-walking.jpg",
+              "alt": "Wild swimming in a mountain pool"
+            },
+            "tag": "Water",
+            "title": "Reading a River",
+            "summary": "Wild swimming guide",
+            "meta": "Water",
+            "href": "/blog/wild-swimming-guide.html"
+          },
+          {
+            "image": {
+              "src": "/images/magazine/surfer-wave-02.jpg",
+              "alt": "Cold Atlantic swell, Lofoten Islands, Norway"
+            },
+            "tag": "Surf",
+            "title": "Lofoten Islands",
+            "summary": "Arctic surf expedition, Norway",
+            "meta": "Surf",
+            "href": "/blog/kayaking-norway.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-278302117.jpeg",
+              "alt": "Surfing Costa Rica"
+            },
+            "tag": "Surf",
+            "title": "Pavones & Playa Negra",
+            "summary": "Costa Rica break guide",
+            "meta": "Surf",
+            "href": "/blog/surfing-costa-rica.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-261097343.jpeg",
+              "alt": "Road cyclists riding hard through the high passes"
+            },
+            "tag": "Cycling",
+            "title": "Galibier, Izoard, Telegraphe",
+            "summary": "Six days through the High Alps by bike",
+            "meta": "Cycling",
+            "href": "/blog/alpine-cycling.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-277768563.jpeg",
+              "alt": "Mountain photography at alpenglow"
+            },
+            "tag": "Essay",
+            "title": "The Camera on Your Back",
+            "summary": "Mountain photography guide",
+            "meta": "Essay",
+            "href": "/blog/mountain-photography.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-257541512.jpeg",
+              "alt": "Ultralight backpacking gear"
+            },
+            "tag": "Gear",
+            "title": "Sub-10 lb: What to Cut",
+            "summary": "Ultralight backpacking guide",
+            "meta": "Gear",
+            "href": "/blog/ultralight-backpacking.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-231698835.jpg",
+              "alt": "Patagonia W Circuit"
+            },
+            "tag": "Expedition",
+            "title": "W Circuit, Patagonia",
+            "summary": "9 days, 115 km",
+            "meta": "Expedition",
+            "href": "/blog/patagonia-trek.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-257541512.jpeg",
+              "alt": "Ultralight backpacking gear laid out"
+            },
+            "tag": "Gear",
+            "title": "Sub-10 lb: What to Cut",
+            "summary": "Ultralight backpacking guide",
+            "meta": "Gear",
+            "href": "/blog/ultralight-backpacking.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-185324648.jpg",
+              "alt": "Desert landscape at golden hour"
+            },
+            "tag": "Desert",
+            "title": "48 Hours in the Sonoran",
+            "summary": "A field guide to desert survival",
+            "meta": "Desert",
+            "href": "/blog/desert-survival-guide.html"
+          }
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "selector": "#main-content > div.ticker-strip",
+        "kind": "ticker-strip",
+        "heading": null,
+        "items": [
+          "Trails",
+          "Peaks",
+          "Rivers",
+          "Coastlines",
+          "Glaciers",
+          "Forests",
+          "Deserts",
+          "Islands"
+        ]
+      },
+      {
+        "selector": "#main-content > section:nth-of-type(2)",
+        "kind": "activity-tabs",
+        "heading": "Browse by Activity",
+        "cards": [
+          {
+            "image": {
+              "src": "/images/activities/ice-climbing.jpg",
+              "alt": "Winter mountaineering on steep snow slope"
+            },
+            "tag": "Winter",
+            "title": "Why Cold Routes Demand Warm Minds",
+            "summary": "Winter mountaineering primer",
+            "meta": "Winter",
+            "href": "/blog/winter-mountaineering.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-231698835.jpg",
+              "alt": "W Circuit Patagonia"
+            },
+            "tag": "Expedition",
+            "title": "W Circuit, Patagonia",
+            "summary": "9 days, 115 km in Torres del Paine",
+            "meta": "Expedition",
+            "href": "/blog/patagonia-trek.html"
+          },
+          {
+            "image": {
+              "src": "/images/activities/sport-climbing.jpg",
+              "alt": "Yosemite rock climbing"
+            },
+            "tag": "Climbing",
+            "title": "First Light on the Valley",
+            "summary": "Yosemite beginner guide",
+            "meta": "Climbing",
+            "href": "/blog/yosemite-rock-climbing.html"
+          },
+          {
+            "image": {
+              "src": "/images/magazine/beach-walking.jpg",
+              "alt": "Wild swimming in a mountain pool"
+            },
+            "tag": "Water",
+            "title": "Reading a River",
+            "summary": "Wild swimming guide",
+            "meta": "Water",
+            "href": "/blog/wild-swimming-guide.html"
+          },
+          {
+            "image": {
+              "src": "/images/magazine/surfer-wave-02.jpg",
+              "alt": "Cold Atlantic swell, Lofoten Islands, Norway"
+            },
+            "tag": "Surf",
+            "title": "Lofoten Islands",
+            "summary": "Arctic surf expedition, Norway",
+            "meta": "Surf",
+            "href": "/blog/kayaking-norway.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-278302117.jpeg",
+              "alt": "Surfing Costa Rica"
+            },
+            "tag": "Surf",
+            "title": "Pavones & Playa Negra",
+            "summary": "Costa Rica break guide",
+            "meta": "Surf",
+            "href": "/blog/surfing-costa-rica.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-261097343.jpeg",
+              "alt": "Road cyclists riding hard through the high passes"
+            },
+            "tag": "Cycling",
+            "title": "Galibier, Izoard, Telegraphe",
+            "summary": "Six days through the High Alps by bike",
+            "meta": "Cycling",
+            "href": "/blog/alpine-cycling.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-277768563.jpeg",
+              "alt": "Mountain photography at alpenglow"
+            },
+            "tag": "Essay",
+            "title": "The Camera on Your Back",
+            "summary": "Mountain photography guide",
+            "meta": "Essay",
+            "href": "/blog/mountain-photography.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-257541512.jpeg",
+              "alt": "Ultralight backpacking gear"
+            },
+            "tag": "Gear",
+            "title": "Sub-10 lb: What to Cut",
+            "summary": "Ultralight backpacking guide",
+            "meta": "Gear",
+            "href": "/blog/ultralight-backpacking.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-231698835.jpg",
+              "alt": "Patagonia W Circuit"
+            },
+            "tag": "Expedition",
+            "title": "W Circuit, Patagonia",
+            "summary": "9 days, 115 km",
+            "meta": "Expedition",
+            "href": "/blog/patagonia-trek.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-257541512.jpeg",
+              "alt": "Ultralight backpacking gear laid out"
+            },
+            "tag": "Gear",
+            "title": "Sub-10 lb: What to Cut",
+            "summary": "Ultralight backpacking guide",
+            "meta": "Gear",
+            "href": "/blog/ultralight-backpacking.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-185324648.jpg",
+              "alt": "Desert landscape at golden hour"
+            },
+            "tag": "Desert",
+            "title": "48 Hours in the Sonoran",
+            "summary": "A field guide to desert survival",
+            "meta": "Desert",
+            "href": "/blog/desert-survival-guide.html"
+          }
+        ],
+        "tabs": [
+          "Climbing",
+          "Water",
+          "Cycling",
+          "Hiking"
+        ]
+      },
+      {
+        "selector": "#main-content > section:nth-of-type(3)",
+        "kind": "faq-accordion",
+        "heading": "Common Questions",
+        "items": [
+          {
+            "question": "What skill level do I need?",
+            "answer": "Most routes on WKND Adventures are graded for difficulty and include honest assessments of fitness requirements. Some are weekend walks. Some are serious alpine undertakings. Every route page tells you exactly what you're getting into — elevation gain, technical sections, gear requirements, and the fitness baseline we'd recommend. Start with anything tagged Beginner or Moderate and work from there."
+          },
+          {
+            "question": "How do I pick my first route?",
+            "answer": "Start with the Destinations section — it's organised by region, and every destination page links to every relevant route, gear guide, and field note we've published for that area. If you already know the activity you want, use the tabs above to browse by type. Read at least one full trip report before you commit. The conditions section alone will save you a bad weekend."
+          },
+          {
+            "question": "What gear is essential for getting started?",
+            "answer": "That depends entirely on the activity. Our Gear section breaks it down by discipline — but the universal essentials are: proper footwear fitted to your activity, weather-appropriate layers, navigation (map, compass, or GPS), water, food, and a first aid kit. Don't overbuy. Rent or borrow before you invest. The gear guides include budget alternatives for everything."
+          },
+          {
+            "question": "Can I go solo?",
+            "answer": "Yes, with caveats. Many of our routes are solo-friendly — well-marked trails, established campsites, reliable cell coverage. Others are emphatically not. Every route page includes a solo suitability note. If you're new to solo travel, start with popular routes in well-trafficked areas and leave a detailed itinerary with someone who'll notice if you don't check in."
+          }
+        ]
+      }
+    ]
+  }
+}

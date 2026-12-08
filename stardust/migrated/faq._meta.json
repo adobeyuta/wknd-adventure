@@ -1,0 +1,166 @@
+{
+  "slug": "faq-html",
+  "type": "static",
+  "renderBranch": "A'",
+  "template": "about-html",
+  "modules": [
+    "hero",
+    "faq",
+    "article-cards",
+    "cta-band"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": "cb928705f37b",
+    "css": "d1dc78b3dd45"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "FAQ — WKND Adventures",
+    "description": "Questions about WKND Adventures, planning trips, submitting stories, and more.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "FAQ — WKND Adventures",
+    "description": "Questions about WKND Adventures, planning trips, submitting stories, and more.",
+    "url": "https://wknd-adventures.com/faq.html"
+  },
+  "migratedAt": "2026-11-18T07:18:35Z",
+  "designMdSha": "93385d49f594",
+  "designJsonSha": "3bfd9ecd7ba1",
+  "sourceCurrentSha": "68039216a4a3",
+  "sourceProposedSha": "b66655276926",
+  "fidelityTier": "sibling",
+  "archetypeSource": "about-html",
+  "archetypeSha": "8720242186c2",
+  "variants": [
+    "hero-full"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity",
+    "delivery-lint",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance exit 2: deltas content-driven (section heights, heading/card counts, card heights); no per-page fork (stardust/.work/rollout/cluster-static/variance.json)",
+    "content-count": "content-diff capture vs migrated: looks-same 0 / nothing-lost 0 (stardust/.work/rollout/cluster-static/cdiff-faq.txt)",
+    "content-fidelity": "main injected verbatim from stardust/current/pages/faq-html.html; only asset paths transformed",
+    "delivery-lint": "delivery-lint content/faq.html: 0 P0 / 0 P1 / 1 P2 (cross-origin-optimize hero, hosted)",
+    "media-reconcile": "media-reconcile content/faq.html: all hosted, in stardust/deploy/media-ledger.json"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 8,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/yosemite-rock-climbing.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "faq.html",
+  "outputPathDefault": null,
+  "sidecar": "faq._meta.json",
+  "driverVersion": "1"
+}

@@ -1,0 +1,233 @@
+{
+  "slug": "index",
+  "type": "landing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "featured-article",
+    "activity-tabs",
+    "cta-band",
+    "faq",
+    "editorial-index",
+    "gallery-grid",
+    "header",
+    "footer"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-section",
+    "section",
+    "section",
+    "ticker-strip",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": "cb928705f37b",
+    "css": "d1dc78b3dd45"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "WKND Adventures — Bold Stories. Real Life. Wild Places.",
+    "description": "Bold Stories. Real Life. Wild Places. WKND Adventures documents the people, routes, and moments that make the outdoors worth protecting.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "WKND Adventures — Bold Stories. Real Life. Wild Places.",
+    "description": "Bold Stories. Real Life. Wild Places. WKND Adventures documents the people, routes, and moments that make the outdoors worth protecting.",
+    "url": "https://wknd-adventures.com/"
+  },
+  "migratedAt": "2026-11-18T05:55:06Z",
+  "designMdSha": "93385d49f594",
+  "designJsonSha": "3bfd9ecd7ba1",
+  "sourceCurrentSha": "a12ba52cdc20",
+  "sourceProposedSha": "67f40d556666",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 22,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "index.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "sustainability.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "faq.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/ultralight-backpacking.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/winter-mountaineering.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/yosemite-rock-climbing.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/wild-swimming-guide.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/surfing-costa-rica.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/ultralight-backpacking.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/ultralight-backpacking.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/desert-survival-guide.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/yosemite-rock-climbing.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "sustainability.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "faq.html",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "index.html",
+  "outputPathDefault": null,
+  "sidecar": "_meta.json",
+  "driverVersion": "1"
+}

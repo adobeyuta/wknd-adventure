@@ -1,0 +1,877 @@
+[live-session] waiting to pace live navigations to wknd-adventures.com (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 973 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/adventures-html-360/vdiff-iter1/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 9919,
+  "textLen": 5851,
+  "images": [
+   {
+    "src": "adobestock-196967522.jpg",
+    "natural": "1000x667",
+    "rendered": "360x650",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "surfer-wave-02.jpg",
+    "natural": "1279x853",
+    "rendered": "328x219",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ice-climbing.jpg",
+    "natural": "1620x1080",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sport-climbing.jpg",
+    "natural": "1920x1080",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beach-walking.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "surfer-wave-02.jpg",
+    "natural": "1279x853",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-278302117.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-261097343.jpeg",
+    "natural": "1381x920",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277768563.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-185324648.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "surfer-wave-02.jpg",
+    "natural": "1279x853",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-261097343.jpeg",
+    "natural": "1381x920",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Adventures",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Every route here has been walked",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Lofoten Islands: Arctic Surfing ",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Browse by Activity",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Why Cold Routes Demand Warm Mind",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit, Patagonia",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "First Light on the Valley",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reading a River",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lofoten Islands",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Pavones & Playa Negra",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Galibier, Izoard, Telegraphe",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Camera on Your Back",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sub-10 lb: What to Cut",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit, Patagonia",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sub-10 lb: What to Cut",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "48 Hours in the Sonoran",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Choosing Your Adventure",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Recent Reports",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit: 9 Days, 115 km",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lofoten Islands: Arctic Surfing ",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Six Days Through the High Alps b",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Adventure by Skill Level",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "First Ventures",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Building Confidence",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Technical Terrain",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Expeditions",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "22px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Field Notes",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "22px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Know your kit before you go.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-content-inner",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "featured-article",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 9919,
+  "textLen": 5851,
+  "images": [
+   {
+    "src": "adobestock-196967522.jpg",
+    "natural": "1000x667",
+    "rendered": "360x650",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "surfer-wave-02.jpg",
+    "natural": "1279x853",
+    "rendered": "328x219",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ice-climbing.jpg",
+    "natural": "1620x1080",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sport-climbing.jpg",
+    "natural": "1920x1080",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beach-walking.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "surfer-wave-02.jpg",
+    "natural": "1279x853",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-278302117.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-261097343.jpeg",
+    "natural": "1381x920",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277768563.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-185324648.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "surfer-wave-02.jpg",
+    "natural": "1279x853",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-261097343.jpeg",
+    "natural": "1381x920",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Adventures",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Every route here has been walked",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Lofoten Islands: Arctic Surfing ",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Browse by Activity",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Why Cold Routes Demand Warm Mind",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit, Patagonia",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "First Light on the Valley",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reading a River",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lofoten Islands",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Pavones & Playa Negra",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Galibier, Izoard, Telegraphe",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Camera on Your Back",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sub-10 lb: What to Cut",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit, Patagonia",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sub-10 lb: What to Cut",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "48 Hours in the Sonoran",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Choosing Your Adventure",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Recent Reports",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit: 9 Days, 115 km",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lofoten Islands: Arctic Surfing ",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Six Days Through the High Alps b",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "20px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Adventure by Skill Level",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "First Ventures",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Building Confidence",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Technical Terrain",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Expeditions",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "22px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Field Notes",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "22px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Know your kit before you go.",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-content-inner",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "featured-article",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   }
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-18T05:56:10.568Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-18T09:59:17.107Z",
+  "templates": [
+    {
+      "id": "about-html",
+      "representativeSlug": "about-html",
+      "pages": [
+        "about-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "article-cards",
+        "cta-band",
+        "footer",
+        "header",
+        "hero",
+        "story-split",
+        "team-tabs",
+        "text-band",
+        "value-cards"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "adventures-html",
+      "representativeSlug": "adventures-html",
+      "pages": [
+        "adventures-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "activity-tabs",
+        "article-cards",
+        "cta-band",
+        "editorial-index",
+        "featured-article",
+        "footer",
+        "header",
+        "hero",
+        "text-band"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "article",
+      "representativeSlug": "blog-alpine-cycling-html",
+      "pages": [
+        "blog-alpine-cycling-html",
+        "blog-desert-survival-guide-html",
+        "blog-kayaking-norway-html",
+        "blog-mountain-photography-html",
+        "blog-surfing-costa-rica-html",
+        "blog-ultralight-backpacking-html",
+        "blog-wild-swimming-guide-html",
+        "blog-winter-mountaineering-html",
+        "blog-yosemite-rock-climbing-html"
+      ],
+      "pageCount": 9,
+      "blocks": [],
+      "delivery": {
+        "verified": 9,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "blog-patagonia-trek-html",
+      "representativeSlug": "blog-patagonia-trek-html",
+      "pages": [
+        "blog-patagonia-trek-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "article-aside",
+        "article-body",
+        "article-cards",
+        "article-hero",
+        "footer",
+        "gallery-grid",
+        "header"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "index",
+      "representativeSlug": "index",
+      "pages": [
+        "index"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "activity-tabs",
+        "cta-band",
+        "editorial-index",
+        "faq",
+        "featured-article",
+        "footer",
+        "gallery-grid",
+        "header",
+        "hero"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "listing",
+      "representativeSlug": "basecamp-html",
+      "pages": [
+        "basecamp-html",
+        "community-html",
+        "destinations-html",
+        "expeditions-html",
+        "field-notes-html",
+        "gear-html"
+      ],
+      "pageCount": 6,
+      "blocks": [],
+      "delivery": {
+        "verified": 6,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "static",
+      "representativeSlug": "faq-html",
+      "pages": [
+        "faq-html",
+        "sustainability-html"
+      ],
+      "pageCount": 2,
+      "blocks": [],
+      "delivery": {
+        "verified": 2,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

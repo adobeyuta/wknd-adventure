@@ -1,0 +1,6300 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T09:12:04.308Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/blog/winter-mountaineering.html",
+  "at": "2026-11-18T09:11:39.463Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9521,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 24,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/blog/winter-mountaineering.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 496,
+    "text": "winter alpine route in early morning darkness",
+    "file": "ice-climbing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > span.tag",
+    "x": 144,
+    "y": 141,
+    "w": 237,
+    "h": 25,
+    "text": "Climbing / Winter · Europe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 144,
+    "y": 182,
+    "w": 1152,
+    "h": 185,
+    "level": 1,
+    "text": "why cold routes demand warm minds: a winter mountaineering primer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div.avatar > img",
+    "x": 144,
+    "y": 403,
+    "w": 80,
+    "h": 80,
+    "text": "jordan m.",
+    "file": "alex-iby-343837"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-name",
+    "x": 236,
+    "y": 419,
+    "w": 151,
+    "h": 26,
+    "text": "Jordan M."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-meta",
+    "x": 236,
+    "y": 445,
+    "w": 151,
+    "h": 22,
+    "text": "June 2025 · 8 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 619,
+    "w": 720,
+    "h": 136,
+    "text": "Winter mountaineering has a reputation problem. The people who do it don't talk "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 803,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "why winter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 859,
+    "w": 720,
+    "h": 27,
+    "text": "Three things change in winter that matter: consolidation, solitude, and conseque"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 903,
+    "w": 720,
+    "h": 136,
+    "text": "Consolidation means that snow and ice create stable, predictable (though not saf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1054,
+    "w": 720,
+    "h": 82,
+    "text": "Solitude is real and valuable. The same route that has a hundred people on it in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1152,
+    "w": 720,
+    "h": 109,
+    "text": "Consequence is the critical difference. Mistakes that are minor in summer — a sl"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 1309,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "technical basics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h3",
+    "x": 360,
+    "y": 1385,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "ice axe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1428,
+    "w": 720,
+    "h": 163,
+    "text": "A 60cm ice axe is the standard length for most alpine terrain. Longer axes are f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h3",
+    "x": 360,
+    "y": 1623,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "crampons"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1666,
+    "w": 720,
+    "h": 136,
+    "text": "Twelve-point adjustable crampons fit most stiff-soled mountain boots. The key sk"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h3",
+    "x": 360,
+    "y": 1834,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "rope work on snow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1877,
+    "w": 720,
+    "h": 136,
+    "text": "On glacier travel and steep snow, roping up with a partner provides a critical s"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2061,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "avalanche awareness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2117,
+    "w": 720,
+    "h": 82,
+    "text": "This section is not a substitute for a formal avalanche safety course. It is the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2215,
+    "w": 696,
+    "h": 77,
+    "text": "The avalanche danger scale runs from 1 (Low) to 5 (Extreme). Most fatal avalanch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2300,
+    "w": 696,
+    "h": 77,
+    "text": "Avalanche terrain features: convex rolls (the outside of bends on slopes), leewa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2384,
+    "w": 696,
+    "h": 102,
+    "text": "The rescue window is narrow: 90% of people buried in an avalanche survive if fou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2495,
+    "w": 696,
+    "h": 51,
+    "text": "A formal avalanche safety course (AIARE Level 1 in North America, SWG in Europe)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > blockquote > p",
+    "x": 388,
+    "y": 2578,
+    "w": 692,
+    "h": 27,
+    "text": "\"The mountain will be there next winter. You have to be too.\""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2653,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "the cold start"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2709,
+    "w": 720,
+    "h": 109,
+    "text": "Winter mountaineering days begin in darkness. Not \"early morning\" darkness but p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2834,
+    "w": 720,
+    "h": 109,
+    "text": "The reasons for early starts are not motivational. They are structural: stable s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2959,
+    "w": 720,
+    "h": 109,
+    "text": "The psychology of beginning when it's dark and cold is eased by routine. The sam"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > img.gallery-img--wide",
+    "x": 0,
+    "y": 3115,
+    "w": 1440,
+    "h": 520,
+    "text": "steep freeride skiing above a valley — terrain where the com",
+    "file": "freeride-steep"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > figcaption",
+    "x": 336,
+    "y": 3635,
+    "w": 768,
+    "h": 57,
+    "text": "The decisions that matter happen at the top. Name your turnaround conditions bef"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 3740,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "when to turn around"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3796,
+    "w": 720,
+    "h": 136,
+    "text": "This is the hardest skill in mountaineering and the one that saves the most live"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3948,
+    "w": 720,
+    "h": 136,
+    "text": "The decision to turn around is always available to you. It costs nothing except "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4100,
+    "w": 720,
+    "h": 82,
+    "text": "Before you leave the trailhead on any winter route, name your turnaround conditi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 4230,
+    "w": 720,
+    "h": 176,
+    "level": 2,
+    "text": "ben nevis in february: the route that taught me to read consolidation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4418,
+    "w": 720,
+    "h": 136,
+    "text": "The northeast face of Ben Nevis in February is one of the most instructive winte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4570,
+    "w": 720,
+    "h": 163,
+    "text": "I was on the Tower Ridge approach in February of my third winter season when the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4749,
+    "w": 720,
+    "h": 163,
+    "text": "I took one step onto the slab section and felt it settle with a whump sound that"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 4960,
+    "w": 720,
+    "h": 176,
+    "level": 2,
+    "text": "the layer system that actually works: not what the gear guide says"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 5148,
+    "w": 720,
+    "h": 109,
+    "text": "Every gear guide for winter mountaineering includes a version of the three-layer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 5273,
+    "w": 720,
+    "h": 163,
+    "text": "When you're moving uphill in winter, you generate significant heat. The hardshel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 5452,
+    "w": 720,
+    "h": 190,
+    "text": "Hands are the specific failure point in winter climbing. The standard approach i"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > img.gallery-img--wide",
+    "x": 0,
+    "y": 5690,
+    "w": 1440,
+    "h": 520,
+    "text": "the aiguille du midi in full winter — the starting point for",
+    "file": "adobestock-238230356"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > figcaption",
+    "x": 336,
+    "y": 6210,
+    "w": 768,
+    "h": 57,
+    "text": "What looks like solid ice from the car park feels different at 50 degrees and 1,"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 6315,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6371,
+    "w": 696,
+    "h": 51,
+    "text": "60cm ice axe with wrist leash — standard alpine length; practiced self-arrest un"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6430,
+    "w": 696,
+    "h": 51,
+    "text": "12-point adjustable crampons with anti-balling plates — anti-balling prevents sn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6489,
+    "w": 696,
+    "h": 51,
+    "text": "50m x 8mm glacier rope, dry-treated — thinner than sport rope; sufficient for gl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6548,
+    "w": 696,
+    "h": 51,
+    "text": "Avalanche beacon, probe (240cm), and shovel — every member of the party; not one"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6608,
+    "w": 696,
+    "h": 51,
+    "text": "Down belay jacket (750-fill, hood up design) — on at every stop, off before movi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6667,
+    "w": 696,
+    "h": 51,
+    "text": "Three-layer glove system: liner, insulated mid, expedition mitt — spare insulate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6726,
+    "w": 696,
+    "h": 51,
+    "text": "Neoprene face protection (balaclava + neoprene half-mask for wind) — frostbite o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6785,
+    "w": 696,
+    "h": 51,
+    "text": "Boot crampons compatibility check — crampon-compatible boots only; running shoes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6844,
+    "w": 696,
+    "h": 51,
+    "text": "Head torch rated to -20°C — standard lithium batteries fail in cold; carry lithi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 6904,
+    "w": 696,
+    "h": 51,
+    "text": "High-calorie emergency ration (not the day's food) — separate, accessible, for t"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div > h3.h3-heading.utility-margin-bottom-md",
+    "x": 144,
+    "y": 7099,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 7181,
+    "w": 344,
+    "h": 26,
+    "text": "60cm ice axe + wrist leash"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 7215,
+    "w": 344,
+    "h": 26,
+    "text": "12-point crampons (adjustable)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 7248,
+    "w": 344,
+    "h": 26,
+    "text": "50m 8mm glacier rope"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 7282,
+    "w": 344,
+    "h": 26,
+    "text": "Avalanche probe + beacon + shovel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 7315,
+    "w": 344,
+    "h": 26,
+    "text": "Insulated belay jacket"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 7349,
+    "w": 344,
+    "h": 26,
+    "text": "3-layer glove system"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 7383,
+    "w": 344,
+    "h": 26,
+    "text": "Neoprene face protection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > p.pull-quote-body",
+    "x": 564,
+    "y": 7207,
+    "w": 732,
+    "h": 56,
+    "text": "\"I heard the whump and we backed off without discussing it. That's what practice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > cite.pull-quote-attribution",
+    "x": 564,
+    "y": 7292,
+    "w": 306,
+    "h": 11,
+    "text": "— Jordan M., Ben Nevis, February"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 7544,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > a.text-button",
+    "x": 1161,
+    "y": 7562,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 144,
+    "y": 7632,
+    "w": 368,
+    "h": 280,
+    "text": "two ski tourers crossing a high ridge — at altitude the marg",
+    "file": "skitouring5sjoeberg"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 536,
+    "y": 7632,
+    "w": 368,
+    "h": 280,
+    "text": "vallée blanche in powder — the descent that justifies the en",
+    "file": "adobestock-21422513"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 928,
+    "y": 7632,
+    "w": 368,
+    "h": 280,
+    "text": "splitboarding above chamonix — the modern alpine tool for wi",
+    "file": "adobestock-222643220"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-margin-top-lg > img.gallery-img.gallery-img--wide",
+    "x": 144,
+    "y": 7936,
+    "w": 1152,
+    "h": 360,
+    "text": "first tracks on an untracked slope — the reward for starting",
+    "file": "adobestock-273139829"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 8424,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 144,
+    "y": 8500,
+    "w": 368,
+    "h": 498,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 145,
+    "y": 8501,
+    "w": 366,
+    "h": 229,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "adobestock-231698835"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 161,
+    "y": 8811,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 536,
+    "y": 8500,
+    "w": 368,
+    "h": 498,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 537,
+    "y": 8501,
+    "w": 366,
+    "h": 229,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "surfer-wave-02"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 553,
+    "y": 8811,
+    "w": 334,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 928,
+    "y": 8500,
+    "w": 368,
+    "h": 498,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 929,
+    "y": 8501,
+    "w": 366,
+    "h": 229,
+    "text": "alpine cycling through the high passes",
+    "file": "adobestock-261097343"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 945,
+    "y": 8811,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 184,
+    "y": 9132,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 9178,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 440,
+    "y": 9130,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 9162,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 9200,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 9239,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 9277,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 9315,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 736,
+    "y": 9130,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 9162,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 9200,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 9239,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 9277,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 9315,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 1032,
+    "y": 9130,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 9162,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 9200,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 9239,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 9277,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 9315,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 9435,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 1115,
+    "y": 9435,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 105,
+    "controls": 25,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/blog/winter-mountaineering",
+  "at": "2026-11-18T09:12:04.188Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 9521,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 144,
+    "y": 21,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-right > p.button-wrapper > a.button.primary",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 496,
+    "text": "winter alpine route in early morning darkness",
+    "file": "media_108012df626ceadec9b2a4a22aedb3cbea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-eyebrow > p",
+    "x": 144,
+    "y": 141,
+    "w": 237,
+    "h": 25,
+    "text": "Climbing / Winter · Europe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-title > h1#why-cold-routes-demand-warm-minds-a-winter-mountaineering-primer",
+    "x": 144,
+    "y": 182,
+    "w": 1152,
+    "h": 185,
+    "level": 1,
+    "text": "why cold routes demand warm minds: a winter mountaineering primer"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.avatar > picture > img",
+    "x": 144,
+    "y": 403,
+    "w": 80,
+    "h": 80,
+    "text": "jordan m.",
+    "file": "media_1f40e3118907b15ffb10dd48d2a0437c7b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-name > p",
+    "x": 236,
+    "y": 418,
+    "w": 151,
+    "h": 26,
+    "text": "Jordan M."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-meta > p",
+    "x": 236,
+    "y": 446,
+    "w": 151,
+    "h": 22,
+    "text": "June 2025 · 8 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 619,
+    "w": 720,
+    "h": 136,
+    "text": "Winter mountaineering has a reputation problem. The people who do it don't talk "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#why-winter",
+    "x": 360,
+    "y": 803,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "why winter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 859,
+    "w": 720,
+    "h": 27,
+    "text": "Three things change in winter that matter: consolidation, solitude, and conseque"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 903,
+    "w": 720,
+    "h": 136,
+    "text": "Consolidation means that snow and ice create stable, predictable (though not saf"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1054,
+    "w": 720,
+    "h": 82,
+    "text": "Solitude is real and valuable. The same route that has a hundred people on it in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1152,
+    "w": 720,
+    "h": 109,
+    "text": "Consequence is the critical difference. Mistakes that are minor in summer — a sl"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#technical-basics",
+    "x": 360,
+    "y": 1309,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "technical basics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h3#ice-axe",
+    "x": 360,
+    "y": 1385,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "ice axe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1428,
+    "w": 720,
+    "h": 163,
+    "text": "A 60cm ice axe is the standard length for most alpine terrain. Longer axes are f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h3#crampons",
+    "x": 360,
+    "y": 1623,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "crampons"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1666,
+    "w": 720,
+    "h": 136,
+    "text": "Twelve-point adjustable crampons fit most stiff-soled mountain boots. The key sk"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h3#rope-work-on-snow",
+    "x": 360,
+    "y": 1834,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "rope work on snow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1877,
+    "w": 720,
+    "h": 136,
+    "text": "On glacier travel and steep snow, roping up with a partner provides a critical s"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#avalanche-awareness",
+    "x": 360,
+    "y": 2061,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "avalanche awareness"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2117,
+    "w": 720,
+    "h": 82,
+    "text": "This section is not a substitute for a formal avalanche safety course. It is the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2215,
+    "w": 696,
+    "h": 77,
+    "text": "The avalanche danger scale runs from 1 (Low) to 5 (Extreme). Most fatal avalanch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2300,
+    "w": 696,
+    "h": 77,
+    "text": "Avalanche terrain features: convex rolls (the outside of bends on slopes), leewa"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2384,
+    "w": 696,
+    "h": 102,
+    "text": "The rescue window is narrow: 90% of people buried in an avalanche survive if fou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2495,
+    "w": 696,
+    "h": 51,
+    "text": "A formal avalanche safety course (AIARE Level 1 in North America, SWG in Europe)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > blockquote > p",
+    "x": 388,
+    "y": 2578,
+    "w": 692,
+    "h": 27,
+    "text": "\"The mountain will be there next winter. You have to be too.\""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-cold-start",
+    "x": 360,
+    "y": 2653,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "the cold start"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2709,
+    "w": 720,
+    "h": 109,
+    "text": "Winter mountaineering days begin in darkness. Not \"early morning\" darkness but p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2834,
+    "w": 720,
+    "h": 109,
+    "text": "The reasons for early starts are not motivational. They are structural: stable s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2959,
+    "w": 720,
+    "h": 109,
+    "text": "The psychology of beginning when it's dark and cold is eased by routine. The sam"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 3115,
+    "w": 1440,
+    "h": 520,
+    "text": "steep freeride skiing above a valley — terrain where the com",
+    "file": "media_1ac7775ecab9375ac30d7e1e0bc217c422"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.blog-figure > figcaption.blog-figure-caption > p",
+    "x": 336,
+    "y": 3635,
+    "w": 768,
+    "h": 57,
+    "text": "The decisions that matter happen at the top. Name your turnaround conditions bef"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#when-to-turn-around",
+    "x": 360,
+    "y": 3740,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "when to turn around"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3796,
+    "w": 720,
+    "h": 136,
+    "text": "This is the hardest skill in mountaineering and the one that saves the most live"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3948,
+    "w": 720,
+    "h": 136,
+    "text": "The decision to turn around is always available to you. It costs nothing except "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4100,
+    "w": 720,
+    "h": 82,
+    "text": "Before you leave the trailhead on any winter route, name your turnaround conditi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#ben-nevis-in-february-the-route-that-taught-me-to-read-consolidation",
+    "x": 360,
+    "y": 4230,
+    "w": 720,
+    "h": 176,
+    "level": 2,
+    "text": "ben nevis in february: the route that taught me to read consolidation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4418,
+    "w": 720,
+    "h": 136,
+    "text": "The northeast face of Ben Nevis in February is one of the most instructive winte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4570,
+    "w": 720,
+    "h": 163,
+    "text": "I was on the Tower Ridge approach in February of my third winter season when the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4749,
+    "w": 720,
+    "h": 163,
+    "text": "I took one step onto the slab section and felt it settle with a whump sound that"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-layer-system-that-actually-works-not-what-the-gear-guide-says",
+    "x": 360,
+    "y": 4960,
+    "w": 720,
+    "h": 176,
+    "level": 2,
+    "text": "the layer system that actually works: not what the gear guide says"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 5148,
+    "w": 720,
+    "h": 109,
+    "text": "Every gear guide for winter mountaineering includes a version of the three-layer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 5273,
+    "w": 720,
+    "h": 163,
+    "text": "When you're moving uphill in winter, you generate significant heat. The hardshel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 5452,
+    "w": 720,
+    "h": 190,
+    "text": "Hands are the specific failure point in winter climbing. The standard approach i"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 5690,
+    "w": 1440,
+    "h": 520,
+    "text": "the aiguille du midi in full winter — the starting point for",
+    "file": "media_1429fa23d65c95bb9a5e30c2784695e1f5"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.blog-figure > figcaption.blog-figure-caption > p",
+    "x": 336,
+    "y": 6210,
+    "w": 768,
+    "h": 57,
+    "text": "What looks like solid ice from the car park feels different at 50 degrees and 1,"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-we-carried",
+    "x": 360,
+    "y": 6315,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6371,
+    "w": 696,
+    "h": 51,
+    "text": "60cm ice axe with wrist leash — standard alpine length; practiced self-arrest un"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6430,
+    "w": 696,
+    "h": 51,
+    "text": "12-point adjustable crampons with anti-balling plates — anti-balling prevents sn"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6489,
+    "w": 696,
+    "h": 51,
+    "text": "50m x 8mm glacier rope, dry-treated — thinner than sport rope; sufficient for gl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6548,
+    "w": 696,
+    "h": 51,
+    "text": "Avalanche beacon, probe (240cm), and shovel — every member of the party; not one"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6608,
+    "w": 696,
+    "h": 51,
+    "text": "Down belay jacket (750-fill, hood up design) — on at every stop, off before movi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6667,
+    "w": 696,
+    "h": 51,
+    "text": "Three-layer glove system: liner, insulated mid, expedition mitt — spare insulate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6726,
+    "w": 696,
+    "h": 51,
+    "text": "Neoprene face protection (balaclava + neoprene half-mask for wind) — frostbite o"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6785,
+    "w": 696,
+    "h": 51,
+    "text": "Boot crampons compatibility check — crampon-compatible boots only; running shoes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6844,
+    "w": 696,
+    "h": 51,
+    "text": "Head torch rated to -20°C — standard lithium batteries fail in cold; carry lithi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 6904,
+    "w": 696,
+    "h": 51,
+    "text": "High-calorie emergency ration (not the day's food) — separate, accessible, for t"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.aside-list > h3#what-we-carried-1",
+    "x": 144,
+    "y": 7099,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 7181,
+    "w": 344,
+    "h": 26,
+    "text": "60cm ice axe + wrist leash"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 7215,
+    "w": 344,
+    "h": 26,
+    "text": "12-point crampons (adjustable)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 7248,
+    "w": 344,
+    "h": 26,
+    "text": "50m 8mm glacier rope"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 7282,
+    "w": 344,
+    "h": 26,
+    "text": "Avalanche probe + beacon + shovel"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 7315,
+    "w": 344,
+    "h": 26,
+    "text": "Insulated belay jacket"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 7349,
+    "w": 344,
+    "h": 26,
+    "text": "3-layer glove system"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 7383,
+    "w": 344,
+    "h": 26,
+    "text": "Neoprene face protection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-body > p",
+    "x": 564,
+    "y": 7207,
+    "w": 732,
+    "h": 56,
+    "text": "\"I heard the whump and we backed off without discussing it. That's what practice"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-attribution > p",
+    "x": 564,
+    "y": 7292,
+    "w": 306,
+    "h": 11,
+    "text": "— Jordan M., Ben Nevis, February"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading > div.section-heading-title > h2#in-the-field",
+    "x": 144,
+    "y": 7544,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading-link > p > a",
+    "x": 1161,
+    "y": 7562,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 144,
+    "y": 7632,
+    "w": 368,
+    "h": 280,
+    "text": "two ski tourers crossing a high ridge — at altitude the marg",
+    "file": "media_139ca701d4581ba5ee72977826d38cb44b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 536,
+    "y": 7632,
+    "w": 368,
+    "h": 280,
+    "text": "vallée blanche in powder — the descent that justifies the en",
+    "file": "media_1ed1ce73dbeb52bf58d2001fd7dbec78d8"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 928,
+    "y": 7632,
+    "w": 368,
+    "h": 280,
+    "text": "splitboarding above chamonix — the modern alpine tool for wi",
+    "file": "media_149574bf94bc1910c580c9945eec41816d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img.gallery-img-wide > picture > img",
+    "x": 144,
+    "y": 7936,
+    "w": 1152,
+    "h": 360,
+    "text": "first tracks on an untracked slope — the reward for starting",
+    "file": "media_1f26cd3bb378c272ae3df334c905bb5830"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#more-stories",
+    "x": 144,
+    "y": 8424,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 144,
+    "y": 8500,
+    "w": 368,
+    "h": 498,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 145,
+    "y": 8501,
+    "w": 366,
+    "h": 229,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "media_1e4b49be43a70d306b1c312d0d78dd369b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#w-circuit-9-days-115-km",
+    "x": 161,
+    "y": 8811,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 536,
+    "y": 8500,
+    "w": 368,
+    "h": 498,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 537,
+    "y": 8501,
+    "w": 366,
+    "h": 229,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "media_1bd10685af4f3d38127de55d4da60d4ef8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#lofoten-islands-arctic-surfing-and-swell",
+    "x": 553,
+    "y": 8811,
+    "w": 334,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 928,
+    "y": 8500,
+    "w": 368,
+    "h": 498,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 929,
+    "y": 8501,
+    "w": 366,
+    "h": 229,
+    "text": "alpine cycling through the high passes",
+    "file": "media_1e56ff87aeb7dc7d3d4eb4acd41d468f58"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#six-days-through-the-high-alps-by-bike",
+    "x": 945,
+    "y": 8811,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 144,
+    "y": 9130,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 184,
+    "y": 9132,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 144,
+    "y": 9178,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 440,
+    "y": 9130,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 9162,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 9200,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 9239,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 9277,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 9315,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 736,
+    "y": 9130,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 9162,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 9200,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 9239,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 9277,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 9315,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 1032,
+    "y": 9130,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 9162,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 9200,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 9239,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 9277,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 9315,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 144,
+    "y": 9435,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 1115,
+    "y": 9435,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 104,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "why cold routes demand warm minds: a winter mountaineering primer",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "why winter",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "technical basics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "ice axe",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "crampons",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "rope work on snow",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "avalanche awareness",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 6,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "the cold start",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "when to turn around",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "ben nevis in february: the route that taught me to read consolidation",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "the layer system that actually works: not what the gear guide says",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 10,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "in the field",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "more stories",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "w circuit: 9 days, 115 km",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "lofoten islands: arctic surfing and swell",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "six days through the high alps by bike",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 40,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 149,
+    "w": 221,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 185,
+    "w": 1102,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 246,
+    "w": 898,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 308,
+    "w": 987,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 421,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 447,
+    "w": 151,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 622,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 650,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 677,
+    "w": 697,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 704,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 731,
+    "w": 663,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 806,
+    "w": 358,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 862,
+    "w": 616,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 906,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 933,
+    "w": 637,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 960,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 987,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1014,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1057,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1085,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1112,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1155,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1182,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1209,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1237,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1312,
+    "w": 521,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1387,
+    "w": 173,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1431,
+    "w": 700,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1458,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1485,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1513,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1540,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1567,
+    "w": 145,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1625,
+    "w": 250,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1669,
+    "w": 720,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1696,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1724,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1751,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1778,
+    "w": 460,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1836,
+    "w": 489,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1880,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1908,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1935,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1962,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1989,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2064,
+    "w": 697,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2120,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2148,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2175,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2217,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2243,
+    "w": 596,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2268,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2302,
+    "w": 678,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2327,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2353,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2386,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2412,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2438,
+    "w": 660,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2463,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2497,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2522,
+    "w": 607,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 2581,
+    "w": 433,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2656,
+    "w": 455,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2712,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2739,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2767,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2794,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2837,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2864,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2891,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2919,
+    "w": 495,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2962,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2989,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3016,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3043,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3649,
+    "w": 697,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 3672,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 3743,
+    "w": 663,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3799,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3826,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3854,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3881,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3908,
+    "w": 459,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3951,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3978,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4006,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4033,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4060,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4103,
+    "w": 693,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4130,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4158,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4233,
+    "w": 682,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4277,
+    "w": 709,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4321,
+    "w": 344,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4365,
+    "w": 449,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4421,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4448,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4475,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4502,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4529,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4573,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4600,
+    "w": 652,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4627,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4654,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4681,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4709,
+    "w": 617,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4752,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4779,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4806,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4833,
+    "w": 665,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4861,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4888,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4963,
+    "w": 711,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 5007,
+    "w": 641,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 5051,
+    "w": 639,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 5095,
+    "w": 146,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 5151,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5178,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5205,
+    "w": 693,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5232,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5276,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5303,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5330,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5357,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5384,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5412,
+    "w": 619,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5455,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5482,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5509,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5536,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5564,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5591,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5618,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 6224,
+    "w": 710,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 6246,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 6318,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 6373,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6398,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6432,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6458,
+    "w": 345,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6491,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6517,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6550,
+    "w": 693,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6576,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6610,
+    "w": 625,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6635,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6669,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6694,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6728,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6754,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6787,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6813,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6846,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6872,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6906,
+    "w": 658,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6931,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 7101,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 7136,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 7183,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7217,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7250,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7284,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7317,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7351,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7385,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 7209,
+    "w": 653,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 7237,
+    "w": 619,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 7292,
+    "w": 306,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7547,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 7566,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 8427,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 8770,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 8812,
+    "w": 299,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 8834,
+    "w": 47,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 8879,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 8897,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 8915,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 8933,
+    "w": 199,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 8770,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 8812,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 8834,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 8856,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 8901,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 8919,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 8937,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 8955,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 8770,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 8812,
+    "w": 329,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 8834,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 8879,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 8897,
+    "w": 332,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 8915,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 8933,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 9133,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 9147,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 9180,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 9203,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 9225,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9130,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 9172,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9210,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9249,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9287,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9325,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9130,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 9172,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9210,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9249,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9287,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9325,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9130,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 9172,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9210,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9249,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9287,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9325,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 9437,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 9437,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 149,
+    "w": 221,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 185,
+    "w": 1102,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 246,
+    "w": 898,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 308,
+    "w": 987,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 420,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 448,
+    "w": 151,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 622,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 650,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 677,
+    "w": 697,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 704,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 731,
+    "w": 663,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 806,
+    "w": 358,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 862,
+    "w": 616,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 906,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 933,
+    "w": 637,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 960,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 987,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1014,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1057,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1085,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1112,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1155,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1182,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1209,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1237,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1312,
+    "w": 521,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1387,
+    "w": 173,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1431,
+    "w": 700,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1458,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1485,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1513,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1540,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1567,
+    "w": 145,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1625,
+    "w": 250,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1669,
+    "w": 720,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1696,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1724,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1751,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1778,
+    "w": 460,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1836,
+    "w": 489,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1880,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1908,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1935,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1962,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1989,
+    "w": 184,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2064,
+    "w": 697,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2120,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2148,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2175,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2217,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2243,
+    "w": 596,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2268,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2302,
+    "w": 678,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2327,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2353,
+    "w": 169,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2386,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2412,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2438,
+    "w": 660,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2463,
+    "w": 179,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2497,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2522,
+    "w": 607,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 2581,
+    "w": 433,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2656,
+    "w": 455,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2712,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2739,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2767,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2794,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2837,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2864,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2891,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2919,
+    "w": 495,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2962,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2989,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3016,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3043,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3649,
+    "w": 697,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 3672,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 3743,
+    "w": 663,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3799,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3826,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3854,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3881,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3908,
+    "w": 459,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3951,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3978,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4006,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4033,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4060,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4103,
+    "w": 693,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4130,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4158,
+    "w": 102,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4233,
+    "w": 682,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4277,
+    "w": 709,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4321,
+    "w": 344,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4365,
+    "w": 449,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4421,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4448,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4475,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4502,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4529,
+    "w": 98,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4573,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4600,
+    "w": 652,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4627,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4654,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4681,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4709,
+    "w": 617,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4752,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4779,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4806,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4833,
+    "w": 665,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4861,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4888,
+    "w": 284,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4963,
+    "w": 711,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 5007,
+    "w": 641,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 5051,
+    "w": 639,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 5095,
+    "w": 146,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 5151,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5178,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5205,
+    "w": 693,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5232,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5276,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5303,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5330,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5357,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5384,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5412,
+    "w": 619,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5455,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5482,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5509,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5536,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5564,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5591,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5618,
+    "w": 142,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 6224,
+    "w": 710,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 6246,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 6318,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 6373,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6398,
+    "w": 88,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6432,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6458,
+    "w": 345,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6491,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6517,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6550,
+    "w": 693,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6576,
+    "w": 95,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6610,
+    "w": 625,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6635,
+    "w": 204,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6669,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6694,
+    "w": 168,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6728,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6754,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6787,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6813,
+    "w": 223,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6846,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6872,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6906,
+    "w": 658,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 6931,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 7101,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 7136,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 7183,
+    "w": 189,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7217,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7250,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7284,
+    "w": 255,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7317,
+    "w": 157,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7351,
+    "w": 151,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 7385,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 7209,
+    "w": 653,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 7237,
+    "w": 619,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 7292,
+    "w": 306,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7547,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 7566,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 8427,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 8770,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 8812,
+    "w": 299,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 8834,
+    "w": 47,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 8879,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 8897,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 8915,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 8933,
+    "w": 199,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 8770,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 8812,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 8834,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 8856,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 8901,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 8919,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 8937,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 8955,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 8770,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 8812,
+    "w": 329,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 8834,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 8879,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 8897,
+    "w": 332,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 8915,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 8933,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 9133,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 9147,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 9180,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 9203,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 9225,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9130,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 9172,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9210,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9249,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9287,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 9325,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9130,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 9172,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9210,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9249,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9287,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 9325,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9130,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 9172,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9210,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9249,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9287,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 9325,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 9437,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 9437,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

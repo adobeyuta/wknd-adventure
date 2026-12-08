@@ -1,0 +1,68 @@
+{
+  "total": 15,
+  "limit": 15,
+  "offset": 0,
+  "data": [
+    {
+      "name": "activity-tabs",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/activity-tabs"
+    },
+    {
+      "name": "article-aside",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/article-aside"
+    },
+    {
+      "name": "article-body",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/article-body"
+    },
+    {
+      "name": "article-cards",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/article-cards"
+    },
+    {
+      "name": "article-hero",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/article-hero"
+    },
+    {
+      "name": "cta-band",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/cta-band"
+    },
+    {
+      "name": "editorial-index",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/editorial-index"
+    },
+    {
+      "name": "faq",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/faq"
+    },
+    {
+      "name": "featured-article",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/featured-article"
+    },
+    {
+      "name": "gallery-grid",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/gallery-grid"
+    },
+    {
+      "name": "hero",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/hero"
+    },
+    {
+      "name": "story-split",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/story-split"
+    },
+    {
+      "name": "team-tabs",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/team-tabs"
+    },
+    {
+      "name": "ticker",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/ticker"
+    },
+    {
+      "name": "value-cards",
+      "path": "https://content.da.live/aemcoder/c30aaaf6/library/blocks/value-cards"
+    }
+  ],
+  ":type": "sheet"
+}

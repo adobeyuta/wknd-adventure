@@ -1,0 +1,67 @@
+{
+ "url": "https://main--c30aaaf6--aemcoder.aem.page/about",
+ "at": "2026-11-18T09:52:03.447Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 3,
+  "offPage": 0,
+  "textNodes": 72,
+  "controls": 27,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-menu",
+   "path": "div.team-tabs-wrapper > div.team-tabs.block > div.tab-menu > div#team-tabs-1-2-tab",
+   "text": "morgan",
+   "cutMin": 11,
+   "cutMax": 11
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-menu",
+   "path": "div.team-tabs-wrapper > div.team-tabs.block > div.tab-menu > div#team-tabs-1-3-tab",
+   "text": "taylor",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-menu",
+   "path": "div.team-tabs.block > div.tab-menu > div#team-tabs-1-3-tab > p",
+   "text": "taylor",
+   "cutMin": 89,
+   "cutMax": 89
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 3,
+   "offPage": 0,
+   "textNodes": 74,
+   "controls": 29,
+   "total": 0
+  }
+ }
+}

@@ -1,0 +1,95 @@
+/* Featured article — canon .featured-article (values lifted from canon.css) */
+.featured-article {
+  align-items: stretch;
+  display: grid;
+  gap: var(--space-2xl);
+  grid-template-columns: 1fr;
+}
+
+.featured-article .featured-article-image {
+  border-radius: var(--radius-card);
+  min-height: 11rem;
+  overflow: hidden;
+}
+
+.featured-article .featured-article-image :is(a, picture) {
+  display: block;
+  height: 100%;
+}
+
+.featured-article .featured-article-image img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* tag = canon p.tag (margin-bottom sm inside the featured article) */
+.featured-article .featured-article-tag p {
+  align-items: center;
+  background-color: var(--color-amber);
+  border-radius: var(--radius-full);
+  color: var(--color-white);
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-sm);
+  padding: var(--space-xxs) var(--space-xs);
+  padding-bottom: calc(var(--space-xxs) - 1px);
+  padding-top: calc(var(--space-xxs) + 1px);
+  text-shadow: none;
+}
+
+.featured-article .featured-article-title :is(h1, h2, h3, h4, h5, h6) {
+  margin-bottom: var(--space-sm);
+}
+
+.featured-article .featured-article-tag + .featured-article-title :is(h1, h2, h3, h4) {
+  margin-top: var(--space-md);
+}
+
+/* copy = canon p.paragraph-lg.utility-text-secondary */
+.featured-article .featured-article-copy p {
+  color: var(--color-gray-500);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+}
+
+.featured-article .featured-article-footer {
+  align-items: stretch;
+  border-top: 1px solid var(--color-gray-200);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-lg);
+  padding-top: var(--space-sm);
+}
+
+.featured-article .featured-article-footer p {
+  margin: 0;
+}
+
+@media (width >= 769px) {
+  .featured-article {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .featured-article .featured-article-image {
+    min-height: 20rem;
+  }
+
+  .featured-article .featured-article-footer {
+    align-items: center;
+    flex-flow: row wrap;
+    gap: var(--space-md);
+    justify-content: flex-end;
+  }
+
+  .featured-article .featured-article-footer p {
+    flex-shrink: 0;
+  }
+}
+
+.inverse-section .featured-article .featured-article-copy p {
+  color: hsl(0deg 0% 100% / 55%);
+}

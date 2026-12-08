@@ -1,0 +1,74 @@
+/* Gallery grid — canon .section-heading + .text-button, .gallery-img / .gallery-img--wide
+   (values lifted from canon.css) */
+.gallery-grid .section-heading :is(h1, h2, h3, h4) {
+  margin: 0 0 var(--space-sm);
+}
+
+.gallery-grid .section-heading p {
+  margin: 0;
+}
+
+.gallery-grid .section-heading:has(.section-heading-link) {
+  align-items: baseline;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md) var(--space-lg);
+}
+
+.gallery-grid .section-heading-title {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.gallery-grid .section-heading-link {
+  flex-shrink: 0;
+  margin-inline-start: auto;
+}
+
+/* link = canon .text-button */
+.gallery-grid .section-heading-link p {
+  color: inherit;
+}
+
+.gallery-grid .section-heading-link a {
+  align-items: center;
+  color: inherit;
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  gap: var(--space-xs);
+  letter-spacing: 0.06em;
+  text-decoration: underline;
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+  transition: opacity var(--transition-fast);
+}
+
+.gallery-grid .section-heading-link a:hover {
+  opacity: 0.65;
+}
+
+.gallery-grid .gallery-rows > * + * {
+  margin-top: var(--space-lg);
+}
+
+.gallery-grid .gallery-img picture {
+  display: block;
+}
+
+.gallery-grid .gallery-img img {
+  border-radius: var(--radius-card);
+  display: block;
+  height: 280px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.gallery-grid .gallery-img-wide img {
+  height: 360px;
+}
+
+.gallery-grid .gallery-copy p {
+  margin-bottom: var(--space-md);
+}

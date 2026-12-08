@@ -1,0 +1,15 @@
+{
+ "pages": 4,
+ "vendors": [
+  {
+   "host": "wknd-adventures.com",
+   "pages": 4,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": false
+  }
+ ],
+ "inline": {},
+ "cspHosts": []
+}

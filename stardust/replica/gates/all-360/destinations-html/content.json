@@ -1,0 +1,5900 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T09:49:32.933Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/destinations.html",
+  "at": "2026-11-18T09:49:05.059Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 11717,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 16,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 16,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 196,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section.hero-section--full > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 360,
+    "h": 585,
+    "text": "torres del paine peaks and glacial plains, patagonia",
+    "file": "adobestock-59459597"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > p.tag",
+    "x": 16,
+    "y": 209,
+    "w": 167,
+    "h": 25,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 249,
+    "w": 328,
+    "h": 35,
+    "level": 1,
+    "text": "destinations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > p.paragraph-xl.hero-lead",
+    "x": 16,
+    "y": 308,
+    "w": 328,
+    "h": 96,
+    "text": "From Patagonian valleys to Norwegian fjords — where will you go next?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.button-group > a.button",
+    "x": 16,
+    "y": 428,
+    "w": 328,
+    "h": 42,
+    "text": "americas",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.button-group > a.button",
+    "x": 16,
+    "y": 486,
+    "w": 328,
+    "h": 42,
+    "text": "europe",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 692,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "explore by region"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > p.paragraph-lg",
+    "x": 16,
+    "y": 766,
+    "w": 328,
+    "h": 346,
+    "text": "Yosemite. Patagonia. Sonoran. Costa Rica. From Valley granite to Patagonian wind"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.featured-article > a.featured-article-image",
+    "x": 16,
+    "y": 1175,
+    "w": 328,
+    "h": 182,
+    "text": "w circuit, torres del paine, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article > a.featured-article-image > img",
+    "x": 16,
+    "y": 1175,
+    "w": 328,
+    "h": 182,
+    "text": "w circuit, torres del paine, patagonia",
+    "file": "adobestock-231698835"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article > div > h2.h2-heading",
+    "x": 16,
+    "y": 1405,
+    "w": 328,
+    "h": 92,
+    "level": 2,
+    "text": "w circuit, torres del paine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article > div > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 1509,
+    "w": 328,
+    "h": 230,
+    "text": "South America's defining long-distance trail — the W Circuit in Torres del Paine"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.featured-article-footer > a.button",
+    "x": 16,
+    "y": 1769,
+    "w": 328,
+    "h": 42,
+    "text": "read the full report",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 1875,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "americas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 1937,
+    "w": 328,
+    "h": 433,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 1938,
+    "w": 326,
+    "h": 204,
+    "text": "mountain photography",
+    "file": "adobestock-277768563"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 2223,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 2394,
+    "w": 328,
+    "h": 433,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 2395,
+    "w": 326,
+    "h": 204,
+    "text": "ultralight backpacking",
+    "file": "adobestock-257541512"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 2680,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 2851,
+    "w": 328,
+    "h": 433,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 2852,
+    "w": 326,
+    "h": 204,
+    "text": "desert survival guide",
+    "file": "adobestock-185324648"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 3137,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 3348,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "europe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.secondary-section > div.container > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 3411,
+    "w": 328,
+    "h": 29,
+    "text": "Planning by Season"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 3456,
+    "w": 328,
+    "h": 469,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 3457,
+    "w": 326,
+    "h": 204,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "adobestock-231698835"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 3741,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 3949,
+    "w": 328,
+    "h": 473,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 3950,
+    "w": 326,
+    "h": 204,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "surfer-wave-02"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 4235,
+    "w": 294,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 4446,
+    "w": 328,
+    "h": 473,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 4447,
+    "w": 326,
+    "h": 204,
+    "text": "alpine cycling through the high passes",
+    "file": "adobestock-261097343"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 4732,
+    "w": 294,
+    "h": 66,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.container--narrow > h2.h2-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 4983,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "permits & logistics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.container--narrow > p.paragraph-lg.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 5057,
+    "w": 328,
+    "h": 490,
+    "text": "The permit systems at the world's most celebrated destinations have become genui"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.container--narrow > p.paragraph-lg.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 5563,
+    "w": 328,
+    "h": 547,
+    "text": "Yosemite's wilderness permit system is different in structure but equally unforg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.container--narrow > p.paragraph-lg.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 6126,
+    "w": 328,
+    "h": 490,
+    "text": "In the Dolomites, the Alta Via networks are unregulated for hiking, but the netw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.container--narrow > p.paragraph-lg",
+    "x": 16,
+    "y": 6631,
+    "w": 328,
+    "h": 403,
+    "text": "Every WKND trip report includes a dedicated Logistics section covering: trailhea"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container--narrow > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 7098,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "regional editors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.secondary-section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 7192,
+    "w": 328,
+    "h": 1037,
+    "text": "Jordan has been writing about the Americas for WKND since the first issue — from"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container--narrow > div.button-group > a.accent-button",
+    "x": 16,
+    "y": 8253,
+    "w": 328,
+    "h": 42,
+    "text": "read their reports",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container--narrow > div.button-group > a.button--ghost",
+    "x": 16,
+    "y": 8311,
+    "w": 328,
+    "h": 42,
+    "text": "read the expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 8417,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "every destination starts with a good briefing."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.utility-text-align-center > p.paragraph-lg.utility-margin-bottom-xl",
+    "x": 16,
+    "y": 8552,
+    "w": 328,
+    "h": 202,
+    "text": "Know the terrain, the weather windows, the access routes, and the stories of peo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.utility-text-align-center > div.button-group.button-group--centered > a.button",
+    "x": 16,
+    "y": 8777,
+    "w": 328,
+    "h": 42,
+    "text": "browse all adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 8883,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "planning by season"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 9002,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "winter in the alps"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 9079,
+    "w": 278,
+    "h": 317,
+    "text": "December through March locks in the ski touring calendar — high passes are burie"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 9486,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "spring in patagonia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 9562,
+    "w": 278,
+    "h": 288,
+    "text": "October and November in the southern hemisphere are Patagonia's best trekking mo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 9940,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "summer in scandinavia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 10017,
+    "w": 278,
+    "h": 374,
+    "text": "June through August is the midnight-sun window for the Lofoten Islands — low swe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 56,
+    "y": 10534,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 10580,
+    "w": 328,
+    "h": 45,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 10657,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10689,
+    "w": 328,
+    "h": 46,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10735,
+    "w": 328,
+    "h": 46,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10781,
+    "w": 328,
+    "h": 46,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10828,
+    "w": 328,
+    "h": 46,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10874,
+    "w": 328,
+    "h": 46,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 10953,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10984,
+    "w": 328,
+    "h": 46,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11030,
+    "w": 328,
+    "h": 46,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11077,
+    "w": 328,
+    "h": 46,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11123,
+    "w": 328,
+    "h": 46,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11170,
+    "w": 328,
+    "h": 46,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 11248,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11279,
+    "w": 328,
+    "h": 46,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11326,
+    "w": 328,
+    "h": 46,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11372,
+    "w": 328,
+    "h": 46,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11419,
+    "w": 328,
+    "h": 46,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11465,
+    "w": 328,
+    "h": 46,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 11592,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 11631,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 77,
+    "controls": 32,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/destinations",
+  "at": "2026-11-18T09:49:32.821Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 11717,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 16,
+    "y": 20,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 16,
+    "y": 20,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-inner > div.nav-right > button.nav-mobile-menu-button",
+    "x": 304,
+    "y": 16,
+    "w": 40,
+    "h": 40,
+    "text": "toggle navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-inner > div.nav-right > button.nav-mobile-menu-button",
+    "x": 304,
+    "y": 16,
+    "w": 40,
+    "h": 40,
+    "label": "toggle navigation",
+    "value": "toggle navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 360,
+    "h": 585,
+    "text": "torres del paine peaks and glacial plains, patagonia",
+    "file": "media_1bac413f3fb7872aec76c9a452e2f43fd6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-eyebrow > p",
+    "x": 16,
+    "y": 209,
+    "w": 167,
+    "h": 25,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-title > h1#destinations",
+    "x": 16,
+    "y": 249,
+    "w": 328,
+    "h": 35,
+    "level": 1,
+    "text": "destinations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-lead > p",
+    "x": 16,
+    "y": 308,
+    "w": 328,
+    "h": 96,
+    "text": "From Patagonian valleys to Norwegian fjords — where will you go next?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 428,
+    "w": 328,
+    "h": 42,
+    "text": "americas",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 486,
+    "w": 328,
+    "h": 42,
+    "text": "europe",
+    "href": "/destinations"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.text-band > div.default-content-wrapper > h2#explore-by-region",
+    "x": 16,
+    "y": 692,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "explore by region"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.text-band > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 766,
+    "w": 328,
+    "h": 346,
+    "text": "Yosemite. Patagonia. Sonoran. Costa Rica. From Valley granite to Patagonian wind"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article.block > div.featured-article-image > a",
+    "x": 16,
+    "y": 1175,
+    "w": 328,
+    "h": 181,
+    "text": "w circuit, torres del paine, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 16,
+    "y": 1175,
+    "w": 328,
+    "h": 181,
+    "text": "w circuit, torres del paine, patagonia",
+    "file": "media_1e4b49be43a70d306b1c312d0d78dd369b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article-text > div.featured-article-title > h2#w-circuit-torres-del-paine",
+    "x": 16,
+    "y": 1405,
+    "w": 328,
+    "h": 92,
+    "level": 2,
+    "text": "w circuit, torres del paine"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article-text > div.featured-article-copy > p",
+    "x": 16,
+    "y": 1509,
+    "w": 328,
+    "h": 230,
+    "text": "South America's defining long-distance trail — the W Circuit in Torres del Paine"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article-footer > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 1768,
+    "w": 328,
+    "h": 42,
+    "text": "read the full report",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#americas",
+    "x": 16,
+    "y": 1874,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "americas"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 1937,
+    "w": 328,
+    "h": 433,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 1938,
+    "w": 326,
+    "h": 204,
+    "text": "mountain photography",
+    "file": "media_1133e47f59378ddc186f3a3f410745aa74"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#mountain-photography",
+    "x": 33,
+    "y": 2223,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 2394,
+    "w": 328,
+    "h": 433,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 2395,
+    "w": 326,
+    "h": 204,
+    "text": "ultralight backpacking",
+    "file": "media_11542d7349fe7aaf3224ac0eaa71c09bc9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#ultralight-backpacking",
+    "x": 33,
+    "y": 2680,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 2851,
+    "w": 328,
+    "h": 433,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 2852,
+    "w": 326,
+    "h": 204,
+    "text": "desert survival guide",
+    "file": "media_13f721df562523f0924be582404e750aaf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#desert-survival-guide",
+    "x": 33,
+    "y": 3137,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#europe",
+    "x": 16,
+    "y": 3348,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "europe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > p",
+    "x": 16,
+    "y": 3411,
+    "w": 328,
+    "h": 29,
+    "text": "Planning by Season"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 3456,
+    "w": 328,
+    "h": 469,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 3457,
+    "w": 326,
+    "h": 204,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "media_1e4b49be43a70d306b1c312d0d78dd369b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#w-circuit-9-days-115-km",
+    "x": 33,
+    "y": 3741,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 3949,
+    "w": 328,
+    "h": 473,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 3950,
+    "w": 326,
+    "h": 204,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "media_1bd10685af4f3d38127de55d4da60d4ef8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#lofoten-islands-arctic-surfing-and-swell",
+    "x": 33,
+    "y": 4234,
+    "w": 294,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 4446,
+    "w": 328,
+    "h": 473,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 4447,
+    "w": 326,
+    "h": 204,
+    "text": "alpine cycling through the high passes",
+    "file": "media_1e56ff87aeb7dc7d3d4eb4acd41d468f58"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#six-days-through-the-high-alps-by-bike",
+    "x": 33,
+    "y": 4732,
+    "w": 294,
+    "h": 66,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.narrow > div.default-content-wrapper > h2#permits--logistics",
+    "x": 16,
+    "y": 4983,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "permits & logistics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.narrow > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 5057,
+    "w": 328,
+    "h": 490,
+    "text": "The permit systems at the world's most celebrated destinations have become genui"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.narrow > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 5562,
+    "w": 328,
+    "h": 547,
+    "text": "Yosemite's wilderness permit system is different in structure but equally unforg"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.narrow > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 6126,
+    "w": 328,
+    "h": 490,
+    "text": "In the Dolomites, the Alta Via networks are unregulated for hiking, but the netw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.narrow > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 6631,
+    "w": 328,
+    "h": 403,
+    "text": "Every WKND trip report includes a dedicated Logistics section covering: trailhea"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.left > div.cta-band-title > h2#regional-editors",
+    "x": 16,
+    "y": 7098,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "regional editors"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.left > div.cta-band-copy > p",
+    "x": 16,
+    "y": 7192,
+    "w": 328,
+    "h": 1037,
+    "text": "Jordan has been writing about the Americas for WKND since the first issue — from"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group > p.button-wrapper > a.button.accent",
+    "x": 16,
+    "y": 8253,
+    "w": 328,
+    "h": 42,
+    "text": "read their reports",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group > p.button-wrapper > a.button.secondary",
+    "x": 16,
+    "y": 8311,
+    "w": 328,
+    "h": 42,
+    "text": "read the expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.block > div.cta-band-title > h2#every-destination-starts-with-a-good-briefing",
+    "x": 16,
+    "y": 8417,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "every destination starts with a good briefing."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.block > div.cta-band-copy > p",
+    "x": 16,
+    "y": 8552,
+    "w": 328,
+    "h": 202,
+    "text": "Know the terrain, the weather windows, the access routes, and the stories of peo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group.button-group-centered > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 8777,
+    "w": 328,
+    "h": 42,
+    "text": "browse all adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value-cards.block > div.section-heading > h2#planning-by-season",
+    "x": 16,
+    "y": 8883,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "planning by season"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#winter-in-the-alps",
+    "x": 41,
+    "y": 9002,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "winter in the alps"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 9079,
+    "w": 278,
+    "h": 317,
+    "text": "December through March locks in the ski touring calendar — high passes are burie"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#spring-in-patagonia",
+    "x": 41,
+    "y": 9485,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "spring in patagonia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 9562,
+    "w": 278,
+    "h": 288,
+    "text": "October and November in the southern hemisphere are Patagonia's best trekking mo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#summer-in-scandinavia",
+    "x": 41,
+    "y": 9940,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "summer in scandinavia"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 10017,
+    "w": 278,
+    "h": 374,
+    "text": "June through August is the midnight-sun window for the Lofoten Islands — low swe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 16,
+    "y": 10532,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 56,
+    "y": 10534,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 16,
+    "y": 10580,
+    "w": 328,
+    "h": 45,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 16,
+    "y": 10657,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10689,
+    "w": 328,
+    "h": 46,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10735,
+    "w": 328,
+    "h": 46,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10781,
+    "w": 328,
+    "h": 46,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10828,
+    "w": 328,
+    "h": 46,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10874,
+    "w": 328,
+    "h": 46,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 16,
+    "y": 10952,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10984,
+    "w": 328,
+    "h": 46,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11030,
+    "w": 328,
+    "h": 46,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11077,
+    "w": 328,
+    "h": 46,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11123,
+    "w": 328,
+    "h": 46,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11169,
+    "w": 328,
+    "h": 46,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 16,
+    "y": 11248,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11279,
+    "w": 328,
+    "h": 46,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11326,
+    "w": 328,
+    "h": 46,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11372,
+    "w": 328,
+    "h": 46,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11418,
+    "w": 328,
+    "h": 46,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11465,
+    "w": 328,
+    "h": 46,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 16,
+    "y": 11592,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 16,
+    "y": 11631,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 75,
+    "controls": 30,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "destinations",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "explore by region",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "w circuit, torres del paine",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "americas",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "mountain photography",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "ultralight backpacking",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "desert survival guide",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "europe",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "w circuit: 9 days, 115 km",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "lofoten islands: arctic surfing and swell",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "six days through the high alps by bike",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "permits & logistics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "regional editors",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "every destination starts with a good briefing.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "planning by season",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "winter in the alps",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "spring in patagonia",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "summer in scandinavia",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 32,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 56,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 230,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 217,
+    "w": 151,
+    "h": 10
+   },
+   {
+    "x": 16,
+    "y": 251,
+    "w": 313,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 312,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 344,
+    "w": 310,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 376,
+    "w": 80,
+    "h": 24
+   },
+   {
+    "x": 126,
+    "y": 442,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 138,
+    "y": 500,
+    "w": 83,
+    "h": 14
+   },
+   {
+    "x": 61,
+    "y": 693,
+    "w": 238,
+    "h": 27
+   },
+   {
+    "x": 106,
+    "y": 724,
+    "w": 149,
+    "h": 27
+   },
+   {
+    "x": 29,
+    "y": 769,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 797,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 22,
+    "y": 826,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 56,
+    "y": 855,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 33,
+    "y": 884,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 23,
+    "y": 913,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 941,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 23,
+    "y": 970,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 22,
+    "y": 999,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 29,
+    "y": 1028,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 29,
+    "y": 1057,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 99,
+    "y": 1085,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1406,
+    "w": 197,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1437,
+    "w": 230,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1467,
+    "w": 119,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1512,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1541,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1570,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1599,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1627,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1656,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1685,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1714,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 1783,
+    "w": 251,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 1876,
+    "w": 199,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 2182,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 2224,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 2246,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 2291,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 2309,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 2327,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 2639,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 2681,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 2703,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 2748,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 2766,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 2784,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 3096,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 3138,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 3160,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 3205,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3223,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3241,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3349,
+    "w": 155,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3414,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 3701,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 3742,
+    "w": 256,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 3764,
+    "w": 90,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 3809,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3827,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3846,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3864,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3882,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 4194,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 4236,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4258,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4280,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4325,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4343,
+    "w": 222,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4361,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4379,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 4691,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 4733,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4755,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4777,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4822,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4840,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4858,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4876,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 4984,
+    "w": 206,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5015,
+    "w": 196,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5060,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5089,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5118,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5146,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5175,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5204,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5233,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5262,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5290,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5319,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5348,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5377,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5406,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5434,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5463,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5492,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5521,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5566,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5594,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5623,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5652,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5681,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5710,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5738,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5767,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5796,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5825,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5854,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5882,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5911,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5940,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5969,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5998,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6026,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6055,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6084,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6129,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6157,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6186,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6215,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6244,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6273,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6301,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6330,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6359,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6388,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6417,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6445,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6474,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6503,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6532,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6561,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6589,
+    "w": 95,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6634,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6663,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6692,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6721,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6749,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6778,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6807,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6836,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6865,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6893,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6922,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6951,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6980,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7009,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7099,
+    "w": 199,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7130,
+    "w": 158,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7195,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7224,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7253,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7281,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7310,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7339,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7368,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7397,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7425,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7454,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7483,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7512,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7541,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7569,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7598,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7627,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7656,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7685,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7713,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7742,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7771,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7800,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7829,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7857,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7886,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7915,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7944,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7973,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8001,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8030,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8059,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8088,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8116,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8145,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8174,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8203,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 70,
+    "y": 8267,
+    "w": 220,
+    "h": 14
+   },
+   {
+    "x": 55,
+    "y": 8325,
+    "w": 250,
+    "h": 14
+   },
+   {
+    "x": 118,
+    "y": 8418,
+    "w": 125,
+    "h": 27
+   },
+   {
+    "x": 51,
+    "y": 8448,
+    "w": 257,
+    "h": 27
+   },
+   {
+    "x": 38,
+    "y": 8479,
+    "w": 285,
+    "h": 27
+   },
+   {
+    "x": 26,
+    "y": 8510,
+    "w": 308,
+    "h": 27
+   },
+   {
+    "x": 18,
+    "y": 8555,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 33,
+    "y": 8584,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 44,
+    "y": 8612,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 33,
+    "y": 8641,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 64,
+    "y": 8670,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 31,
+    "y": 8699,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 131,
+    "y": 8728,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 42,
+    "y": 8791,
+    "w": 276,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 8884,
+    "w": 264,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8915,
+    "w": 159,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 9003,
+    "w": 244,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9029,
+    "w": 84,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9082,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9111,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9139,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9168,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9197,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9226,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9255,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9283,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9312,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9341,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9370,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9487,
+    "w": 160,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9513,
+    "w": 192,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9565,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9594,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9623,
+    "w": 273,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9652,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9681,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9709,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9738,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9767,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9796,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9825,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9941,
+    "w": 196,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9968,
+    "w": 224,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 10020,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10049,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10078,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10107,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10135,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10164,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10193,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10222,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10250,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10279,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10308,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10337,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10366,
+    "w": 42,
+    "h": 22
+   },
+   {
+    "x": 56,
+    "y": 10535,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 10549,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 10582,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10605,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10657,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10703,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10749,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10795,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10842,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10888,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10953,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10998,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11044,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11091,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11137,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11184,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11248,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 11293,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11340,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11386,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11433,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11479,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11594,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11633,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 56,
+    "y": 23,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 37,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 24,
+    "y": 217,
+    "w": 151,
+    "h": 10
+   },
+   {
+    "x": 16,
+    "y": 251,
+    "w": 313,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 312,
+    "w": 246,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 344,
+    "w": 310,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 376,
+    "w": 80,
+    "h": 24
+   },
+   {
+    "x": 126,
+    "y": 442,
+    "w": 107,
+    "h": 14
+   },
+   {
+    "x": 138,
+    "y": 500,
+    "w": 83,
+    "h": 14
+   },
+   {
+    "x": 61,
+    "y": 693,
+    "w": 238,
+    "h": 27
+   },
+   {
+    "x": 106,
+    "y": 724,
+    "w": 149,
+    "h": 27
+   },
+   {
+    "x": 29,
+    "y": 769,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 20,
+    "y": 797,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 22,
+    "y": 826,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 56,
+    "y": 855,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 33,
+    "y": 884,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 23,
+    "y": 913,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 45,
+    "y": 941,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 23,
+    "y": 970,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 22,
+    "y": 999,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 29,
+    "y": 1028,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 29,
+    "y": 1057,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 99,
+    "y": 1085,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1406,
+    "w": 197,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1436,
+    "w": 230,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1467,
+    "w": 119,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1512,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1541,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1570,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1598,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1627,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1656,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1685,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1714,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 54,
+    "y": 1782,
+    "w": 251,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 1875,
+    "w": 199,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 2182,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 2224,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 2246,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 2291,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 2309,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 2327,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 2639,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 2681,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 2703,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 2748,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 2766,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 2784,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 3096,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 3138,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 3160,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 3205,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3223,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3241,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3349,
+    "w": 155,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3414,
+    "w": 161,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 3700,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 3742,
+    "w": 256,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 3764,
+    "w": 90,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 3809,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3827,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3845,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3864,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 3882,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 4194,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 4235,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4257,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4279,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4324,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4343,
+    "w": 222,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4361,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4379,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 4691,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 4733,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4755,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4777,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 4822,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4840,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4858,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 4876,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 4984,
+    "w": 206,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5015,
+    "w": 196,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5060,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5089,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5117,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5146,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5175,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5204,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5233,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5261,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5290,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5319,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5348,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5377,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5405,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5434,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5463,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5492,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5521,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5565,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5594,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5623,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5652,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5681,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5709,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5738,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5767,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5796,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5825,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5853,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5882,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5911,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5940,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5969,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5997,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6026,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6055,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6084,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6129,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6157,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6186,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6215,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6244,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6273,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6301,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6330,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6359,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6388,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6417,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6445,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6474,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6503,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6532,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6561,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6589,
+    "w": 95,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6634,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6663,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6692,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6720,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6749,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6778,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6807,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6836,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6864,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6893,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6922,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6951,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6980,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7008,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7099,
+    "w": 199,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7130,
+    "w": 158,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7195,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7224,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7252,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7281,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7310,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7339,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7368,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7396,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7425,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7454,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7483,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7512,
+    "w": 300,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7540,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7569,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7598,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7627,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7656,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7684,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7713,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7742,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7771,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7800,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7828,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7857,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7886,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7915,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7944,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7972,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8001,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8030,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8059,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8088,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8116,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8145,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8174,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8203,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 70,
+    "y": 8267,
+    "w": 220,
+    "h": 14
+   },
+   {
+    "x": 55,
+    "y": 8325,
+    "w": 250,
+    "h": 14
+   },
+   {
+    "x": 118,
+    "y": 8418,
+    "w": 125,
+    "h": 27
+   },
+   {
+    "x": 51,
+    "y": 8448,
+    "w": 257,
+    "h": 27
+   },
+   {
+    "x": 38,
+    "y": 8479,
+    "w": 285,
+    "h": 27
+   },
+   {
+    "x": 26,
+    "y": 8510,
+    "w": 308,
+    "h": 27
+   },
+   {
+    "x": 18,
+    "y": 8555,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 33,
+    "y": 8584,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 44,
+    "y": 8612,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 33,
+    "y": 8641,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 64,
+    "y": 8670,
+    "w": 232,
+    "h": 22
+   },
+   {
+    "x": 31,
+    "y": 8699,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 131,
+    "y": 8728,
+    "w": 98,
+    "h": 22
+   },
+   {
+    "x": 42,
+    "y": 8791,
+    "w": 276,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 8884,
+    "w": 264,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8915,
+    "w": 159,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 9003,
+    "w": 244,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9029,
+    "w": 84,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9082,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9110,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9139,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9168,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9197,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9226,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9254,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9283,
+    "w": 174,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9312,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9341,
+    "w": 252,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9370,
+    "w": 160,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9486,
+    "w": 160,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9513,
+    "w": 192,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9565,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9594,
+    "w": 207,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9623,
+    "w": 273,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9652,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9680,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9709,
+    "w": 262,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9738,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9767,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9796,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9824,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 9941,
+    "w": 196,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 9968,
+    "w": 224,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 10020,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10049,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10078,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10106,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10135,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10164,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10193,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10222,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10250,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10279,
+    "w": 235,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10308,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10337,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 10366,
+    "w": 42,
+    "h": 22
+   },
+   {
+    "x": 56,
+    "y": 10535,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 10549,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 10582,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10605,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10657,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10703,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10749,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10795,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10842,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10888,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10952,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10998,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11044,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11091,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11137,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11183,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11248,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 11293,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11340,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11386,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11432,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11479,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11594,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11633,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

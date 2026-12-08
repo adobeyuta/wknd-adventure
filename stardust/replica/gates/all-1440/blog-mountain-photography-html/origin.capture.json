@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://wknd-adventures.com/blog/mountain-photography.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 7548,
+  "chunks": 9,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-18T07:31:10.103Z"
+}

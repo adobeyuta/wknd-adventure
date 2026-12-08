@@ -1,0 +1,24 @@
+content-presence @ 360px (chrome) — origin https://wknd-adventures.com/blog/patagonia-trek.html (docH 13417, 99 items, HTTP 200) vs served https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek (docH 13420, 100 items, HTTP 200)
+scope: main#main-content vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 1/1 | 1/1 | - |
+| 1 | w circuit: 9 days, 115 km, one life-chan | 0/0 | 0/0 | 3/3 | 1/1 | - |
+| 2 | days 1–2: into the park | 0/0 | 0/0 | 3/3 | 0/0 | - |
+| 3 | days 3–4: the french valley and the wind | 0/0 | 0/0 | 3/3 | 0/0 | - |
+| 4 | days 5–6: gear failures and grey glacier | 0/0 | 0/0 | 2/2 | 0/0 | - |
+| 5 | days 7–9: the long return and wildlife | 0/0 | 0/0 | 2/2 | 0/0 | - |
+| 6 | weather reality check | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 7 | the permit system: what actually gets yo | 0/0 | 0/0 | 5/5 | 1/1 | - |
+| 8 | the logistics that broke us (and what we | 0/0 | 0/0 | 4/4 | 1/1 | - |
+| 9 | what we carried | 0/0 | 0/0 | 10/10 | 0/0 | - |
+| 10 | what we carried | 0/0 | 0/0 | 10/10 | 0/0 | - |
+| 11 | in the field | 1/1 | 0/0 | 0/0 | 4/4 | - |
+| 12 | more stories | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 13 | mountain photography | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 14 | ultralight backpacking | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 15 | desert survival guide | 0/0 | 0/0 | 0/0 | 0/0 | - |
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 0 hidden 0 / moved 0 extra 0 / count deltas 0
+Findings: none — every visible origin heading and link is visible on the served page
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/blog-patagonia-trek-html-360/content-presence-pub1.json

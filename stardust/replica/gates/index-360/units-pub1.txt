@@ -1,0 +1,74 @@
+origin: cached index-360-units (2026-11-18T05:14:02.071Z)
+[live-session] waiting to pace live navigations to main--c30aaaf6--aemcoder.aem.page (1000 ms apart, 2 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 906 ms
+unit-geometry @ 360px, tol 4px — https://wknd-adventures.com/ vs https://main--c30aaaf6--aemcoder.aem.page/
+unit 1 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 16,1529 328×371 vs served 16,1529 328×371 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "winter mountaineering on steep snow " | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "winter" | 17,237 73×25 | 17,237 73×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "why cold routes demand warm minds" | 17,273 294×31 | 17,273 294×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "winter mountaineering primer" | 17,328 294×18 | 17,328 294×18 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | — | 1,1 326×204 | | | | | 🟡 extra |
+unit 2 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 16,1917 328×356 vs served 16,1917 328×356 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "w circuit patagonia" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "expedition" | 17,237 107×25 | 17,237 107×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "w circuit, patagonia" | 17,273 294×15 | 17,273 294×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "9 days, 115 km in torres del paine" | 17,313 294×18 | 17,313 294×18 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | — | 1,1 326×204 | | | | | 🟡 extra |
+unit 3 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 16,2289 328×356 vs served 16,2288 328×356 → Δx 0 Δy -1 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "yosemite rock climbing" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "climbing" | 17,237 91×25 | 17,237 91×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "first light on the valley" | 17,273 294×15 | 17,273 294×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "yosemite beginner guide" | 17,313 294×18 | 17,313 294×18 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | — | 1,1 326×204 | | | | | 🟡 extra |
+unit 1 of faq-item (required) .faq-item=.faq-item: origin 16,3670 328×78 vs served 16,3670 328×78 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "who is wknd adventures for?" | 1,1 326×76 | 1,1 326×76 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of faq-item (required) .faq-item=.faq-item: origin 16,3760 328×78 vs served 16,3760 328×78 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "are route conditions kept up to date" | 1,1 326×76 | 1,1 326×76 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of faq-item (required) .faq-item=.faq-item: origin 16,3850 328×56 vs served 16,3850 328×56 → Δx 0 Δy 0 Δw 0 Δh 0; 1 elements: 1 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| button "can i contribute a story?" | 1,1 326×54 | 1,1 326×54 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 16,4045 328×551 vs served 16,4045 328×551 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "01" | 0,33 48×40 | 0,33 48×40 | 0 | 0 | 0 | 0 | ✓ |
+| heading "we go first" | 72,33 256×26 | 72,33 256×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "every route published on wknd advent" | 72,71 256×432 | 72,71 256×432 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 16,4596 328×633 vs served 16,4596 328×633 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "02" | 0,33 48×40 | 0,33 48×40 | 0 | 0 | 0 | 0 | ✓ |
+| heading "we document everything" | 72,33 256×79 | 72,33 256×79 | 0 | 0 | 0 | 0 | ✓ |
+| text "a wknd trip report is not a summary." | 72,124 256×461 | 72,124 256×461 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 16,5229 328×579 vs served 16,5229 328×579 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "03" | 0,33 48×40 | 0,33 48×40 | 0 | 0 | 0 | 0 | ✓ |
+| heading "we update our work" | 72,33 256×53 | 72,33 256×53 | 0 | 0 | 0 | 0 | ✓ |
+| text "routes change. bridges wash out. acc" | 72,98 256×432 | 72,98 256×432 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of gallery-img (required) .grid-images .gallery-img=.grid-images .gallery-img: origin 16,5985 328×280 vs served 16,5988 328×280 → Δx 0 Δy +3 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | — | 0,0 328×280 | | | | | 🟡 extra |
+| image "canadian mountain scenery with turqu" | — | 0,0 328×280 | | | | | 🟡 extra |
+unit 2 of gallery-img (required) .grid-images .gallery-img=.grid-images .gallery-img: origin 16,6289 328×280 vs served 16,6292 328×280 → Δx 0 Δy +3 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | — | 0,0 328×280 | | | | | 🟡 extra |
+| image "skier in deep powder, extreme mounta" | — | 0,0 328×280 | | | | | 🟡 extra |
+unit 3 of gallery-img (required) .grid-images .gallery-img=.grid-images .gallery-img: origin 16,6593 328×280 vs served 16,6596 328×280 → Δx 0 Δy +3 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 2 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "image:picture#1" | — | 0,0 328×280 | | | | | 🟡 extra |
+| image "small float or ski plane on a gravel" | — | 0,0 328×280 | | | | | 🟡 extra |
+Units: 12 compared; elements within 24, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/index-360/units-pub1.json

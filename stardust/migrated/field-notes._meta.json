@@ -1,0 +1,80 @@
+{
+  "slug": "field-notes-html",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "adventures-html",
+  "modules": [
+    "hero",
+    "featured-article",
+    "article-cards",
+    "cta-band",
+    "header",
+    "footer"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": "cb928705f37b",
+    "css": "d1dc78b3dd45"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Field Notes — WKND Adventures",
+    "description": "Photo essays and dispatches from the field.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Field Notes — WKND Adventures",
+    "description": "Photo essays and dispatches from the field.",
+    "url": "https://wknd-adventures.com/field-notes.html"
+  },
+  "migratedAt": "2026-11-18T07:24:21Z",
+  "designMdSha": "93385d49f594",
+  "designJsonSha": "3bfd9ecd7ba1",
+  "sourceCurrentSha": "b0273b13273a",
+  "sourceProposedSha": "8547f5f2de55",
+  "fidelityTier": "sibling",
+  "archetypeSource": "adventures-html",
+  "archetypeSha": "5d4e41c6a053",
+  "variants": [
+    "hero-full"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance 1440 vs adventures.html, 9 archetype probes; deltas budgeted as block variant classes (stardust/.work/rollout/cluster-listing/variance-1440.json)",
+    "content-count": "content-diff file capture vs migrated: looks-same 0 / nothing-lost 0 (.work/rollout/cluster-listing/cdiff-field-notes.txt)",
+    "content-fidelity": "structural clone of capture <main>, strings verbatim; content-diff 0/0",
+    "pixel-gate-1440": "gate-all --only published preview: 0 Δh 0, clip 0, presence 0 (row FAIL (fonts) only — queued fallback-face request) (cl-gate1440b.log)",
+    "pixel-gate-360": "gate-all --only published preview: 0.4 Δh 0, clip 0, presence 0 (row FAIL (fonts) only) (cl-gate360.log)",
+    "delivery-lint": "delivery-lint 0 P0 / 0 P1 (content/field-notes.html)",
+    "media-reconcile": "media-reconcile: all hosted, in media ledger; plain.html 0 about:error"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 9,
+  "missingAssets": [],
+  "brokenInternalLinks": [],
+  "outputPath": "field-notes.html",
+  "outputPathDefault": null,
+  "sidecar": "field-notes._meta.json",
+  "driverVersion": "1"
+}

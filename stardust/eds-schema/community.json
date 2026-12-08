@@ -1,0 +1,406 @@
+{
+ "source": "file:///workspace/c30aaaf6/stardust/prototypes/community-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero-section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Community"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Community"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Real adventures from real readers. One story a month — chosen by the editors."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Submit Your Story",
+     "href": "#submit"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "One story a month. Chosen by the editors. Written by you."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Not polished. Not perfect. True — and specific enough that only someone who was there could have written it."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Traversing the Rochefort Ridge: Two Days on Skis Above Chamonix"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Alex C. from Brisbane had been planning the Rochefort Ridge for three seasons. A classic ski mountaineering traverse in the Mont Blanc massif — approached from the Helbronner cable car on the Italian side, moving across the high ridge above the Mer de Glace with glacier travel, mixed terrain, and the kind of exposure that narrows the whole world to the next placement. He sent us his account two weeks after returning and we read it in one sitting."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Read Alex's Story",
+     "href": "blog/winter-mountaineering.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "How to Submit"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "01"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Write your dispatch"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "A WKND dispatch is a first-person account of a specific route on specific dates. It should include: the full route name and location, the dates you travelled, your experience level and party size, the conditions you encountered (weather, snow, river levels — whatever was relevant), the gear you relied on, and an honest assessment of difficulty. Write about what happened, not what you planned. If the route went sideways, write about that. If you turned around, write about why. We're not interested in summary; we want the experience from the inside. 1,000–1,500 words is the target length."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "02"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Gather your evidence"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Include at least one photograph — ideally several. They don't need to be professional; they need to be honest and, where possible, informative. Images showing the terrain, conditions, camp locations, and key decision points on the route are more useful than posed summit shots, though we'll take both. If you have a GPX track, include it — we'll use it to verify and supplement the route description. A gear list is strongly encouraged: brand, model, and a one-line note on performance. The more evidence you provide, the stronger your submission and the more useful it becomes for readers planning the same route."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "03"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Send it in"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Email your submission to stories@wknd-adventures.com with the subject line formatted as: [SUBMISSION] Route Name, Location, Month Year. Attach photos as JPEGs (minimum 1800px on the long edge) and your GPX file if you have one. Paste your text in the body of the email — don't send a Google Doc link as your only copy. We review submissions monthly and respond to every one within six weeks, regardless of the outcome. If we decline, we'll tell you why. If we're interested but need revisions, we'll work with you on them."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.editorial-index-item",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "From the Wild"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Americas"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "W Circuit: 9 Days, 115 km"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "A full account of the W Circuit in Torres del Paine — permit strategy, daily stage breakdowns, refugio conditions, and the one weather window that made it worth every hour of planning."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Europe"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Lofoten Islands: Arctic Surfing and Swell"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Seven days surfing between the Lofoten peaks — swell windows, cold-water preparation, and why Unstad produces some of the best Arctic waves in Europe."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Europe"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Six Days Through the High Alps by Bike"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Stelvio, Gavia, Mortirolo, Gavia again — a self-supported traverse of the highest road passes in the Alps with notes on resupply, surface conditions, and which climbs to ride at dawn."
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "A.article-card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Reader Dispatches"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "When Morgan published the Lofoten Arctic surfing article in November, we weren't prepared for the response. Dozens of reader emails, three international surf trip inquiries, and more than a few people who said they'd already booked flights to Bodø. The lesson the article kept teaching — and that readers kept writing back about — was that surfing in the Arctic is not about toughness. It's about the right equipment, the right timing, and patience for the swell. The ocean has its own schedule."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Read the Story",
+     "href": "blog/kayaking-norway.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Join in"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "1,200 words max. One route, one honest account. No fluff. Weekly dispatches from the trail. New stories, route updates, gear notes — no spam, unsubscribe any time."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Submit via email",
+     "href": "mailto:stories@wknd-adventures.com"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Subscribe",
+     "href": "#subscribe"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "A.button",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Submission FAQ"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "How long should my story be?"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "1,000–1,500 words is the sweet spot. Long enough to tell the story properly; short enough to stay taut. We'll edit, but we won't rebuild."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Do I need professional photos?"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "No. Phone photos are fine if they're honest. A blurry shot in the right moment beats a sharp shot staged for the camera. We care about authenticity, not polish."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Do you pay contributors?"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Not yet — we're small and independently funded. We promote your story across our channels, link back to any site or social you'd like credited, and treat your work with the care it deserves. We're working toward paid contributions as we grow."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Can I write about an adventure that didn't go to plan?"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Especially yes. The stories that go sideways are often the ones worth telling. A summit you reached is fine. A summit you turned around from, and what made you do it — that's the story we want."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "How long does review take?"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "We review submissions monthly. You'll hear from us within 6 weeks of sending, regardless of the outcome. If we're not going to publish, we'll tell you why — no form rejections."
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Can I submit something I've already published?"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Only if you own the rights and it hasn't appeared in a major publication. Your personal blog is fine. A piece you published in a print magazine is not. When in doubt, ask us first."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq-item",
+     "count": 6,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Start reading."
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Adventures",
+     "href": "adventures.html"
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Field Notes",
+     "href": "field-notes.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "A.button",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

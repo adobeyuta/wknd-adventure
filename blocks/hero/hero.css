@@ -1,37 +1,106 @@
-.hero-container .hero-wrapper {
-  max-width: unset;
+/* Hero — canon .hero-section / .hero-section--full (values lifted from canon.css) */
+main > .section.hero-container {
   padding: 0;
 }
 
-.hero {
+main > .section > .hero-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.hero .hero-section {
+  align-items: center;
+  display: flex;
+  min-height: 55vh;
+  overflow: hidden;
+  padding: 0;
   position: relative;
-  padding: 40px 24px;
-  min-height: 300px;
 }
 
-.hero h1 {
-  max-width: 1200px;
-  margin-left: auto;
-  margin-right: auto;
-  color: var(--background-color);
+.hero.full .hero-section {
+  min-height: 65vh;
 }
 
-.hero picture {
-  position: absolute;
-  z-index: -1;
+.hero .hero-bg {
   inset: 0;
-  object-fit: cover;
-  box-sizing: border-box;
+  position: absolute;
 }
 
-.hero img {
-  object-fit: cover;
-  width: 100%;
+.hero .hero-bg picture {
+  display: block;
   height: 100%;
 }
 
-@media (width >= 900px) {
-  .hero {
-    padding: 40px 32px;
+.hero .hero-bg img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.hero .hero-content {
+  color: var(--color-white);
+  padding-block: var(--space-xl);
+  position: relative;
+  text-shadow: 0 1px 3px rgb(0 0 0 / 35%);
+  width: 100%;
+  z-index: 2;
+}
+
+.hero .hero-content-inner {
+  max-width: 52rem;
+}
+
+.hero .hero-content-inner p {
+  margin: 0;
+}
+
+/* eyebrow = canon .tag */
+.hero .hero-eyebrow p {
+  align-items: center;
+  background-color: var(--color-amber);
+  border-radius: var(--radius-full);
+  color: var(--color-white);
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: var(--space-xxs) var(--space-xs);
+  padding-bottom: calc(var(--space-xxs) - 1px);
+  padding-top: calc(var(--space-xxs) + 1px);
+  text-shadow: none;
+}
+
+.hero .hero-eyebrow + .hero-title {
+  margin-top: var(--space-md);
+}
+
+.hero .hero-title :is(h1, h2, h3) {
+  color: var(--color-white);
+  font-size: var(--text-5xl);
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-lg);
+}
+
+/* lead = canon .paragraph-xl.hero-lead */
+.hero .hero-lead p {
+  color: hsl(0deg 0% 100% / 85%);
+  font-size: var(--text-xl);
+  line-height: var(--leading-normal);
+  margin-bottom: var(--space-lg);
+  max-width: 38rem;
+}
+
+.hero .button-group p {
+  width: 100%;
+}
+
+@media (width >= 769px) {
+  .hero .hero-content {
+    padding-block: var(--space-3xl);
+  }
+
+  .hero .button-group p {
+    width: auto;
   }
 }

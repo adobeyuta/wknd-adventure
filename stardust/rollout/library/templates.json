@@ -1,0 +1,36 @@
+{
+  "total": 7,
+  "limit": 7,
+  "offset": 0,
+  "data": [
+    {
+      "key": "About",
+      "value": "https://content.da.live/aemcoder/c30aaaf6/library/templates/about"
+    },
+    {
+      "key": "Adventures",
+      "value": "https://content.da.live/aemcoder/c30aaaf6/library/templates/adventures"
+    },
+    {
+      "key": "Article",
+      "value": "https://content.da.live/aemcoder/c30aaaf6/library/templates/article"
+    },
+    {
+      "key": "Blog patagonia trek",
+      "value": "https://content.da.live/aemcoder/c30aaaf6/library/templates/blog-patagonia-trek"
+    },
+    {
+      "key": "Index",
+      "value": "https://content.da.live/aemcoder/c30aaaf6/library/templates/index"
+    },
+    {
+      "key": "Listing",
+      "value": "https://content.da.live/aemcoder/c30aaaf6/library/templates/listing"
+    },
+    {
+      "key": "Static",
+      "value": "https://content.da.live/aemcoder/c30aaaf6/library/templates/static"
+    }
+  ],
+  ":type": "sheet"
+}

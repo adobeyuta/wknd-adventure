@@ -1,0 +1,145 @@
+{
+  "live": "stardust/replica/motion/blog-patagonia-trek-html.json",
+  "build": "stardust/replica/motion/blog-patagonia-trek-html-build.json",
+  "toleranceMs": 150,
+  "tolerancePx": 8,
+  "advisory": true,
+  "findings": 0,
+  "counts": {
+    "behaviors": 18,
+    "parity": 14,
+    "missing": 0,
+    "extra": 0,
+    "tolerance": 0,
+    "dead": 4,
+    "advisory": 0
+  },
+  "verdicts": [
+    {
+      "cls": "hover",
+      "name": ".nav-megamenu-item",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .nav-megamenu-item: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".article-card",
+      "state": "parity",
+      "note": "self.background, self.boxShadow; 150ms",
+      "line": "motion hover .article-card: parity (self.background, self.boxShadow; 150ms)"
+    },
+    {
+      "cls": "hover",
+      "name": ".button",
+      "state": "parity",
+      "note": "self.boxShadow, self.transform; 150ms",
+      "line": "motion hover .button: parity (self.boxShadow, self.transform; 150ms)"
+    },
+    {
+      "cls": "hover",
+      "name": ".text-button",
+      "state": "parity",
+      "note": "self.opacity; 150ms",
+      "line": "motion hover .text-button: parity (self.opacity; 150ms)"
+    },
+    {
+      "cls": "hover",
+      "name": ".footer-link",
+      "state": "parity",
+      "note": "self.color; 150ms",
+      "line": "motion hover .footer-link: parity (self.color; 150ms)"
+    },
+    {
+      "cls": "hover",
+      "name": ".nav-megamenu-link",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .nav-megamenu-link: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".gallery-img",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .gallery-img: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "hover",
+      "name": ".pull-quote",
+      "state": "dead",
+      "note": "no measured hover diff",
+      "line": "motion hover .pull-quote: dead on live — not required (no measured hover diff)"
+    },
+    {
+      "cls": "transition",
+      "name": "background-color",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 150ms",
+      "line": "motion transition background-color: parity (4 event(s) on live, 4 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-bottom-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition border-bottom-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-left-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition border-left-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-right-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition border-right-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "border-top-color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition border-top-color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "box-shadow",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 150ms",
+      "line": "motion transition box-shadow: parity (4 event(s) on live, 4 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "color",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition color: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "opacity",
+      "state": "parity",
+      "note": "2 event(s) on live, 2 on build, 150ms",
+      "line": "motion transition opacity: parity (2 event(s) on live, 2 on build, 150ms)"
+    },
+    {
+      "cls": "transition",
+      "name": "transform",
+      "state": "parity",
+      "note": "4 event(s) on live, 4 on build, 150ms",
+      "line": "motion transition transform: parity (4 event(s) on live, 4 on build, 150ms)"
+    },
+    {
+      "cls": "class",
+      "name": "mega-open",
+      "state": "parity",
+      "note": "added 1× on live, 1× on build",
+      "line": "motion class mega-open: parity (added 1× on live, 1× on build)"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+origin: cached about-html-360-units (2026-11-18T05:49:44.547Z)
+unit-geometry @ 360px, tol 4px — https://wknd-adventures.com/about.html vs https://main--c30aaaf6--aemcoder.aem.page/about
+unit 1 of value-card (required) .inverse-section .desktop-3-column > .card=.inverse-section .desktop-3-column > .card: origin 16,2211 328×260 vs served 16,2211 328×260 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "authenticity" | 25,25 278×26 | 25,25 278×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "we publish the hard days, not just t" | 25,75 278×144 | 25,75 278×144 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of value-card (required) .inverse-section .desktop-3-column > .card=.inverse-section .desktop-3-column > .card: origin 16,2495 328×289 vs served 16,2495 328×289 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "access" | 25,25 278×26 | 25,25 278×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "adventure should be for everyone, no" | 25,75 278×173 | 25,75 278×173 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of value-card (required) .inverse-section .desktop-3-column > .card=.inverse-section .desktop-3-column > .card: origin 16,2808 328×232 vs served 16,2808 328×232 → Δx 0 Δy 0 Δw 0 Δh 0; 2 elements: 2 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| heading "accountability" | 25,25 278×26 | 25,25 278×26 | 0 | 0 | 0 | 0 | ✓ |
+| text "we follow our own wild ethics on eve" | 25,75 278×115 | 25,75 278×115 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of team-tab-link (required) [data-tabs] .tab-menu > .tab-menu-link=[data-tabs] .tab-menu > .tab-menu-link: origin 16,3181 121×40 vs served 16,3181 121×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "jordan" | — | 0,8 97×20 | | | | | 🟡 extra |
+unit 2 of team-tab-link (required) [data-tabs] .tab-menu > .tab-menu-link=[data-tabs] .tab-menu > .tab-menu-link: origin 137,3181 88×40 vs served 137,3181 88×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "alex" | — | 0,8 64×20 | | | | | 🟡 extra |
+unit 3 of team-tab-link (required) [data-tabs] .tab-menu > .tab-menu-link=[data-tabs] .tab-menu > .tab-menu-link: origin 224,3181 130×40 vs served 224,3181 130×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "morgan" | — | 0,8 106×20 | | | | | 🟡 extra |
+unit 4 of team-tab-link (required) [data-tabs] .tab-menu > .tab-menu-link=[data-tabs] .tab-menu > .tab-menu-link: origin 355,3181 119×40 vs served 355,3181 119×40 → Δx 0 Δy 0 Δw 0 Δh 0; 0 elements: 0 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "taylor" | — | 0,8 95×20 | | | | | 🟡 extra |
+unit 1 of editors-article-card (required) .desktop-3-column > .article-card=.desktop-3-column > .article-card: origin 16,8382 328×433 vs served 16,8381 328×433 → Δx 0 Δy -1 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "mountain photography" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "essay" | 17,237 66×25 | 17,237 66×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "mountain photography" | 17,285 294×44 | 17,285 294×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "the camera as creative tool and phys" | 17,353 294×55 | 17,353 294×55 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | — | 1,1 326×204 | | | | | 🟡 extra |
+unit 2 of editors-article-card (required) .desktop-3-column > .article-card=.desktop-3-column > .article-card: origin 16,8838 328×433 vs served 16,8838 328×433 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "ultralight backpacking" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "gear guide" | 17,237 108×25 | 17,237 108×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "ultralight backpacking" | 17,285 294×44 | 17,285 294×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "what to cut, what to keep, and what " | 17,353 294×55 | 17,353 294×55 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | — | 1,1 326×204 | | | | | 🟡 extra |
+unit 3 of editors-article-card (required) .desktop-3-column > .article-card=.desktop-3-column > .article-card: origin 16,9295 328×433 vs served 16,9295 328×433 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 1 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "desert survival guide" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "desert" | 17,237 74×25 | 17,237 74×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "desert survival guide" | 17,285 294×44 | 17,285 294×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "from taylor b., after three weeks in" | 17,353 294×55 | 17,353 294×55 | 0 | 0 | 0 | 0 | ✓ |
+| image "image:picture#1" | — | 1,1 326×204 | | | | | 🟡 extra |
+Units: 10 compared; elements within 18, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/about-html-360/units-pub1.json

@@ -1,0 +1,47 @@
+{
+ "url": "https://main--c30aaaf6--aemcoder.aem.live/",
+ "at": "2026-11-18T09:05:48.840Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 1,
+  "offPage": 20,
+  "textNodes": 110,
+  "controls": 38,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.ticker-strip",
+   "path": "div.ticker-strip > div.ticker-track > div.ticker-set > p.ticker-word",
+   "text": "wild swimming",
+   "cutMin": 9,
+   "cutMax": 9
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 28,
+   "textNodes": 120,
+   "controls": 39,
+   "total": 0
+  }
+ }
+}

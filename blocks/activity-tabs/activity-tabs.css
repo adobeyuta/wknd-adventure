@@ -1,0 +1,168 @@
+/* Activity tabs — canon .tab-container[data-tabs] + a.article-card (h6 title) */
+.activity-tabs .tab-menu {
+  border-top: 2px solid var(--color-black);
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0;
+  overflow-x: auto;
+  padding-top: var(--space-sm);
+  scrollbar-width: none;
+}
+
+.activity-tabs .tab-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.activity-tabs .tab-menu-link {
+  border-bottom: 4px solid transparent;
+  border-radius: 0;
+  color: var(--color-gray-300);
+  cursor: pointer;
+  flex-shrink: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  padding: var(--space-xs) var(--space-lg) var(--space-xs) 0;
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.activity-tabs .tab-menu-link p {
+  font: inherit;
+  letter-spacing: inherit;
+  margin: 0;
+}
+
+.activity-tabs .tab-menu-link:hover {
+  color: var(--color-gray-500);
+}
+
+.activity-tabs .tab-menu-link.is-active {
+  border-bottom-color: var(--color-amber);
+  color: var(--color-black);
+}
+
+.inverse-section .activity-tabs .tab-menu {
+  border-top-color: var(--color-white);
+}
+
+.inverse-section .activity-tabs .tab-menu-link.is-active {
+  color: var(--color-white);
+}
+
+.activity-tabs .tab-panes {
+  margin-top: var(--space-2xl);
+}
+
+.activity-tabs .tab-pane {
+  display: none;
+}
+
+.activity-tabs .tab-pane.is-active {
+  display: block;
+}
+
+/* cards = canon a.article-card */
+.activity-tabs .article-card {
+  background: var(--color-white);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-card);
+  color: inherit;
+  display: block;
+  overflow: hidden;
+  text-decoration: none;
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.activity-tabs a.article-card:hover {
+  background-color: var(--color-cream);
+  border-color: var(--color-gray-300);
+  box-shadow: 0 4px 20px rgb(0 0 0 / 8%);
+}
+
+.activity-tabs .article-card-image {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.activity-tabs .article-card-image picture {
+  display: block;
+  height: 100%;
+}
+
+.activity-tabs .article-card-image img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.activity-tabs .article-card-body {
+  align-items: stretch;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  min-width: 0;
+  padding: var(--space-lg) var(--space-md);
+}
+
+.activity-tabs .article-card-body :is(p, h2, h3, h4, h5, h6) {
+  margin-block: 0;
+}
+
+.activity-tabs .article-card-meta {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-xs);
+  width: 100%;
+}
+
+.activity-tabs .article-card-meta p {
+  align-items: center;
+  background-color: var(--color-amber);
+  border-radius: var(--radius-full);
+  color: var(--color-white);
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: var(--space-xxs) var(--space-xs);
+  padding-bottom: calc(var(--space-xxs) - 1px);
+  padding-top: calc(var(--space-xxs) + 1px);
+  text-shadow: none;
+}
+
+/* title = canon h3.h6-heading.utility-margin-bottom-sm (.section h3 keeps margin-bottom sm) */
+.activity-tabs .article-card-title :is(h2, h3, h4, h5, h6) {
+  font-size: var(--text-sm);
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-sm);
+}
+
+/* summary = canon p.paragraph-sm.utility-text-secondary */
+.activity-tabs .article-card-summary p {
+  color: var(--color-gray-500);
+  font-size: var(--text-sm);
+  line-height: var(--leading-snug);
+}
+
+@media (width >= 769px) {
+  .activity-tabs .tab-menu {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+
+  .activity-tabs .tab-menu-link {
+    font-size: var(--text-xl);
+    padding-right: var(--space-xl);
+  }
+}

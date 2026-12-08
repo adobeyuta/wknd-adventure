@@ -1,0 +1,622 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-18T08:47:18.245Z",
+  "tol": 4,
+  "n": 3,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/destinations.html",
+  "at": "2026-11-18T08:46:57.049Z",
+  "docH": 6145
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/destinations",
+  "at": "2026-11-18T08:47:18.109Z",
+  "docH": 6145
+ },
+ "results": [
+  {
+   "sel": ".tab-pane.is-active .article-card=.tab-pane.is-active .article-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".editorial-index-item=.editorial-index-item",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".grid-layout.grid-gap-lg > .article-card=.grid-layout.grid-gap-lg > .article-card",
+   "family": null,
+   "required": true,
+   "originMatches": 6,
+   "edsMatches": 6,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:mountain photography",
+       "role": "image",
+       "text": "mountain photography",
+       "edsText": "mountain photography",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:essay",
+       "role": "text",
+       "text": "essay",
+       "edsText": "essay",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 262,
+        "w": 66,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 262,
+        "w": 66,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:mountain photography",
+       "role": "heading",
+       "text": "mountain photography",
+       "edsText": "mountain photography",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44,
+        "sel": "h3#mountain-photography",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:the camera as creative tool and physical",
+       "role": "text",
+       "text": "the camera as creative tool and physical burden. alex r.'s l",
+       "edsText": "the camera as creative tool and physical burden. alex r.'s l",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 55
+       },
+       "eds": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 55,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 366,
+       "h": 229,
+       "absY": 1548,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 144,
+       "y": 1547,
+       "w": 368,
+       "h": 458
+      },
+      "eds": {
+       "x": 144,
+       "y": 1547,
+       "w": 368,
+       "h": 458
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:ultralight backpacking",
+       "role": "image",
+       "text": "ultralight backpacking",
+       "edsText": "ultralight backpacking",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:gear guide",
+       "role": "text",
+       "text": "gear guide",
+       "edsText": "gear guide",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 262,
+        "w": 108,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 262,
+        "w": 108,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:ultralight backpacking",
+       "role": "heading",
+       "text": "ultralight backpacking",
+       "edsText": "ultralight backpacking",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44,
+        "sel": "h3#ultralight-backpacking",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:what to cut, what to keep, and what the ",
+       "role": "text",
+       "text": "what to cut, what to keep, and what the ultralight obsession",
+       "edsText": "what to cut, what to keep, and what the ultralight obsession",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 55
+       },
+       "eds": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 55,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 366,
+       "h": 229,
+       "absY": 1548,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 536,
+       "y": 1547,
+       "w": 368,
+       "h": 458
+      },
+      "eds": {
+       "x": 536,
+       "y": 1547,
+       "w": 368,
+       "h": 458
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:desert survival guide",
+       "role": "image",
+       "text": "desert survival guide",
+       "edsText": "desert survival guide",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 366,
+        "h": 229,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:desert",
+       "role": "text",
+       "text": "desert",
+       "edsText": "desert",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 262,
+        "w": 74,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 262,
+        "w": 74,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:desert survival guide",
+       "role": "heading",
+       "text": "desert survival guide",
+       "edsText": "desert survival guide",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 310,
+        "w": 334,
+        "h": 44,
+        "sel": "h3#desert-survival-guide",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:from taylor b., after three weeks in the",
+       "role": "text",
+       "text": "from taylor b., after three weeks in the sonoran: the real l",
+       "edsText": "from taylor b., after three weeks in the sonoran: the real l",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 36
+       },
+       "eds": {
+        "x": 17,
+        "y": 378,
+        "w": 334,
+        "h": 36,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 366,
+       "h": 229,
+       "absY": 1548,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 928,
+       "y": 1547,
+       "w": 368,
+       "h": 458
+      },
+      "eds": {
+       "x": 928,
+       "y": 1547,
+       "w": 368,
+       "h": 458
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grid-layout--2col > .card=.grid-layout--2col > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 3,
+  "within": 12,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 3,
+  "requiredOff": 0
+ }
+}

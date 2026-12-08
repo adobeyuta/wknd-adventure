@@ -1,0 +1,67 @@
+{
+ "url": "https://main--c30aaaf6--aemcoder.aem.page/basecamp",
+ "at": "2026-11-18T09:50:04.055Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 4,
+  "offPage": 21,
+  "textNodes": 77,
+  "controls": 30,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.ticker-strip",
+   "path": "div.ticker-strip > div.ticker-track > div.ticker-set > p.ticker-word",
+   "text": "coastlines",
+   "cutMin": 69,
+   "cutMax": 167
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-menu",
+   "path": "div.activity-tabs.block > div.tab-container > div.tab-menu > div#activity-tabs-1-2-tab",
+   "text": "cycling",
+   "cutMin": 58,
+   "cutMax": 58
+  },
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.tab-menu",
+   "path": "div.tab-container > div.tab-menu > div#activity-tabs-1-2-tab > p",
+   "text": "cycling",
+   "cutMin": 34,
+   "cutMax": 34
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 4,
+   "offPage": 28,
+   "textNodes": 86,
+   "controls": 32,
+   "total": 0
+  }
+ }
+}

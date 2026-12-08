@@ -1,0 +1,333 @@
+{
+  "types": {
+    "index": {
+      "slug": "index",
+      "type": "landing",
+      "liveUrl": "https://wknd-adventures.com/",
+      "prototype": "stardust/prototypes/index-proposed.html",
+      "regime": "prototype",
+      "iterations": {
+        "360": 3,
+        "1440": 2
+      },
+      "gates": {
+        "360": {
+          "pixel": "0.05%",
+          "heightDelta": 0,
+          "contentDiff": "none — content + roles match",
+          "visualDiff": "0 flags",
+          "clip": "Clipped: 0",
+          "overflow": "ok (scrollWidth 360) after iter2 guard; live itself overflows +75px",
+          "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+          "units": "12 compared, 0 off → PASS",
+          "verdict": "PASS",
+          "evidence": "stardust/replica/gates/index-360/verdict-iter3.json"
+        },
+        "1440": {
+          "pixel": "0.15%",
+          "heightDelta": 0,
+          "contentDiff": "0 looks-same red, 0 nothing-lost yellow; 1 advisory orange FONT FORK [footer] (live side: Syncopate not yet loaded off-screen at probe time, 'Syncopate→sys'; build renders the declared face; pixel crop of footer 0.00%)",
+          "visualDiff": "0 flags",
+          "clip": "Clipped: 0",
+          "overflow": "ok (scrollWidth 1440)",
+          "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+          "units": "12 compared, 0 off → PASS",
+          "verdict": "PASS",
+          "evidence": "stardust/replica/gates/index-1440/verdict-iter2.json"
+        }
+      },
+      "capProbe": "cap-probe: PASS at 2560 — 0 of 10 rows failed (evidence stardust/replica/gates/index-2560/cap-iter.json)",
+      "motion": {
+        "observed": [
+          "hover .button / .accent-button / .button--ghost (box-shadow, transform, bg/colour; 150ms)",
+          "hover .text-button (opacity 150ms)",
+          "hover .tab-menu-link (color 150ms)",
+          "hover .footer-link (color 150ms)",
+          "tabs click → .is-active on link + pane",
+          "faq click → .faq-item.is-open (max-height/padding 350ms, icon rotate 300ms)",
+          "mega menu hover > 1024 → .mega-open (200ms close delay)",
+          "360: #nav-toggle → #nav-menu.is-open; mega trigger click → .nav-megamenu-item.is-open"
+        ],
+        "implemented": [
+          "canon.js: mobile toggle, mega-menu hover/close-delay + mobile click, [data-tabs] tabs, .faq-question accordion (behaviour as source site.js)",
+          "canon.css: lifted hover/transition rules; ticker-scroll 40s keyframes (source CSS; instrument recorded 0 animations on both sides — parity by construction)"
+        ],
+        "dead": [
+          "tab/faq widget frame-sampling (class change only, no sampled box motion)",
+          "hover .nav-megamenu-item, .article-card, .faq-item, .nav-megamenu-link (no measured diff on live)",
+          "360 widget frame-sampling for #nav-toggle / .nav-megamenu-trigger"
+        ],
+        "compare": "1440: 21 parity, 0 missing, 0 extra; 360: 2 parity, 0 missing, 0 extra"
+      },
+      "residuals": [
+        {
+          "id": "proposed R-01",
+          "kind": "live-defect-not-mirrored",
+          "where": "header at <=768px",
+          "detail": "Live document overflows +75px at 360 (source `.button{width:100%}` at <=768 stretches the header Subscribe button past the viewport). Canon adds `@media (max-width:768px){.navbar{overflow-x:clip}}` — zero visible-pixel change (crop 0.00%), sticky unaffected. Needs a register entry by the coordinator (register is currently empty).",
+          "permanent": false
+        },
+        {
+          "kind": "advisory",
+          "detail": "1440 content-diff 🟠 FONT FORK [footer] is a live-side font-load timing artifact (live reported Syncopate→sys); not reproduced at 360; pixel footer crop 0.00%."
+        }
+      ],
+      "units": [
+        "article-card",
+        "faq-item",
+        "editorial-index-item",
+        "gallery-img"
+      ],
+      "files": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/canon.js",
+        "stardust/prototypes/index.css",
+        "stardust/prototypes/index-proposed.html",
+        "stardust/prototypes/assets/",
+        "stardust/replica/units.json",
+        "stardust/replica/motion/index.json",
+        "stardust/replica/motion/index-build.json",
+        "stardust/replica/motion/index-360.json",
+        "stardust/replica/motion/index-360-build.json"
+      ],
+      "recordedAt": "2026-11-18T05:20:26.857Z"
+    },
+    "blog-patagonia-trek-html": {
+      "slug": "blog-patagonia-trek-html",
+      "type": "article",
+      "liveUrl": "https://wknd-adventures.com/blog/patagonia-trek.html",
+      "prototype": "stardust/prototypes/blog-patagonia-trek-html-proposed.html",
+      "regime": "prototype",
+      "css": [
+        "stardust/prototypes/canon.css (unchanged)",
+        "stardust/prototypes/blog-patagonia-trek-html.css (new modules, source @28189–@30146 in order)"
+      ],
+      "iterations": {
+        "360": 1,
+        "1440": 1
+      },
+      "gates": {
+        "360": {
+          "pixel": "0.00%",
+          "heightDelta": 0,
+          "contentDiff": "none — content + roles match (0 red, 0 nothing-lost yellow, 0 advisory)",
+          "visualDiff": "0 flags",
+          "clip": "Clipped: 0 (advisory horizontal 1: header Subscribe X-cut by .navbar — canon R-01 overflow-x:clip, mirrors live)",
+          "overflow": "ok (scrollWidth 360)",
+          "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+          "units": "11 compared, 0 off → PASS",
+          "verdict": "PASS",
+          "evidence": "stardust/replica/gates/blog-patagonia-trek-html-360/verdict-iter1.json"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "heightDelta": 0,
+          "contentDiff": "none — content + roles match (0 red, 0 nothing-lost yellow, 0 advisory)",
+          "visualDiff": "0 flags",
+          "clip": "Clipped: 0",
+          "overflow": "ok (scrollWidth 1440)",
+          "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+          "units": "11 compared, 0 off → PASS",
+          "verdict": "PASS",
+          "evidence": "stardust/replica/gates/blog-patagonia-trek-html-1440/verdict-iter1.json"
+        }
+      },
+      "capProbe": "cap-probe: PASS at 2560 — 0 of 6 rows failed (evidence stardust/replica/gates/blog-patagonia-trek-html-2560/cap-iter.json)",
+      "motion": {
+        "observed": [
+          "hover .article-card (background, box-shadow; 150ms)",
+          "hover .button (box-shadow, transform; 150ms)",
+          "hover .text-button (opacity 150ms)",
+          "hover .footer-link (color 150ms)",
+          "mega menu hover > 1024 → .mega-open",
+          "360: #nav-toggle / .nav-megamenu-trigger → .is-open (2×)"
+        ],
+        "implemented": [
+          "all via canon.css + canon.js (unchanged) — no page-specific motion"
+        ],
+        "dead": [
+          "hover .nav-megamenu-item, .nav-megamenu-link, .gallery-img, .pull-quote",
+          "360 widget frame-sampling for #nav-toggle / .nav-megamenu-trigger"
+        ],
+        "compare": "1440: 14 parity, 0 missing, 0 extra; 360: 2 parity, 0 missing, 0 extra (stardust/replica/motion/blog-patagonia-trek-html-compare-{1440,360}.json)"
+      },
+      "residuals": [],
+      "notes": [
+        "Chrome = canon header/footer with captured hrefs verbatim (../ prefix as on /blog/); asset paths local (assets/media/...).",
+        "Meta description kept verbatim as captured (live value truncated at 'doesn').",
+        "Media added: assets/media/activities/{camp-summer-night,hiking-campaign}.jpg, magazine/{alaskan-landscape-01,dorado-fish-03,milkyway-amazon}.jpg, adventures/adobestock-238491803.jpeg",
+        "No canon override needed; no pixel re-run after motion since no code changed."
+      ],
+      "units": [
+        "gallery-img (page added)",
+        "recent-report-card (page added, More Stories)",
+        "blog-gear-item (new)",
+        "blog-figure (new)"
+      ],
+      "recordedAt": "2026-11-18T05:41:16.848Z"
+    },
+    "adventures-html": {
+      "slug": "adventures-html",
+      "type": "listing",
+      "liveUrl": "https://wknd-adventures.com/adventures.html",
+      "prototype": "stardust/prototypes/adventures-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css",
+        "stardust/prototypes/adventures-html.css (comment only — no page-only rules)"
+      ],
+      "regime": "prototype",
+      "iterations": {
+        "360": 1,
+        "1440": 1
+      },
+      "gates": {
+        "360": {
+          "pixel": "0.00%",
+          "heightDelta": 0,
+          "contentDiff": "0 looks-same red, 0 nothing-lost yellow; 1 advisory orange FONT FORK [footer] (live side Syncopate→sys: off-screen face not yet loaded at probe time; build renders the declared face; footer crop 0.00%) — same justification as index",
+          "visualDiff": "0 flags",
+          "clip": "Clipped: 0 (advisory horizontal 3: header Subscribe clipped by .navbar = canon R-01; 'Cycling' tab cut by scrollable .tab-menu — mirrors live overflow-x scroll)",
+          "overflow": "ok (scrollWidth 360)",
+          "chromeParity": "within tolerance; crop header (y0+75) 0.00%, footer (y9929+1253) 0.00%",
+          "units": "11 compared, 0 off → PASS",
+          "verdict": "PASS",
+          "evidence": "stardust/replica/gates/adventures-html-360/verdict-iter1.json; post-motion confirm round 0.00% / Δ0"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "heightDelta": 0,
+          "contentDiff": "none — content + roles match (0 looks-same red, 0 nothing-lost yellow, 0 advisory)",
+          "visualDiff": "0 flags",
+          "clip": "Clipped: 0",
+          "overflow": "ok (scrollWidth 1440)",
+          "chromeParity": "within tolerance; crop header (y0+75) 0.00%, footer (y6062+459) 0.00%",
+          "units": "11 compared, 0 off → PASS",
+          "verdict": "PASS",
+          "evidence": "stardust/replica/gates/adventures-html-1440/verdict-iter1.json; post-motion confirm round 0.00% / Δ0"
+        }
+      },
+      "capProbe": "cap-probe: PASS at 2560 — 0 of 9 rows failed (evidence stardust/replica/gates/adventures-html-2560/cap-iter.json)",
+      "motion": {
+        "observed": [
+          "hover .nav-megamenu-trigger (background 150ms) + mega-open class on hover",
+          "hover .button (box-shadow, transform 150ms)",
+          "hover .button--ghost (bg, shadow, color, transform 150ms)",
+          "hover .article-card (background, box-shadow 150ms)",
+          "hover .footer-link (color 150ms)",
+          "tabs click → .is-active on link + pane",
+          "360: #nav-toggle → #nav-menu.is-open; mega trigger click → .nav-megamenu-item.is-open"
+        ],
+        "implemented": [
+          "all via canon.js / canon.css (no page-specific motion code)"
+        ],
+        "dead": [
+          "tab widget frame-sampling (class swap only)",
+          "hover .tab-menu-link, .card (no measured diff on live)",
+          "360 widget frame-sampling for #nav-toggle / .nav-megamenu-trigger"
+        ],
+        "compare": "1440: 15 parity, 0 missing, 0 extra; 360: 2 parity, 0 missing, 0 extra",
+        "evidence": "stardust/replica/motion/adventures-html{,-build,-360,-360-build}.json"
+      },
+      "residuals": [
+        {
+          "id": "R-01 (canon)",
+          "kind": "live-defect-not-mirrored",
+          "where": "header ≤768px",
+          "detail": "inherited canon .navbar overflow-x:clip; zero pixel change",
+          "permanent": false
+        }
+      ],
+      "assets": [
+        "added stardust/prototypes/assets/media/adventures/adobestock-196967522.jpg (hero, from /images/adventures/)"
+      ],
+      "units": [
+        "article-card (shared, page added)",
+        "editorial-index-item (shared, page added)",
+        "recent-report-card (new)",
+        "hub-card (new)"
+      ],
+      "canonNotes": "Canon covered every module on this page unchanged; .tab-container--wide and .button-label have no source rules.",
+      "recordedAt": "2026-11-18T05:42:29.106Z"
+    },
+    "about-html": {
+      "slug": "about-html",
+      "type": "static",
+      "liveUrl": "https://wknd-adventures.com/about.html",
+      "prototype": "stardust/prototypes/about-html-proposed.html",
+      "css": [
+        "stardust/prototypes/canon.css (unchanged)",
+        "stardust/prototypes/about-html.css (team-profile module)"
+      ],
+      "regime": "prototype",
+      "iterations": {
+        "360": 2,
+        "1440": 2
+      },
+      "gates": {
+        "360": {
+          "pixel": "0.00%",
+          "heightDelta": 0,
+          "contentDiff": "none — content + roles match (0 red, 0 nothing-lost yellow, 0 advisory)",
+          "visualDiff": "0 flags",
+          "clip": "Clipped: 0 (advisory horizontal 4: header Subscribe = R-01 canon guard; .tab-menu Morgan/Taylor scroll-hidden in the source's own horizontally scrolling tab row — identical on live, pixel 0.00%)",
+          "overflow": "ok (scrollWidth 360)",
+          "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+          "units": "10 compared, 0 off → PASS",
+          "verdict": "PASS",
+          "evidence": "stardust/replica/gates/about-html-360/verdict-iter2.json"
+        },
+        "1440": {
+          "pixel": "0.00%",
+          "heightDelta": 0,
+          "contentDiff": "none — content + roles match (0 red, 0 nothing-lost yellow, 0 advisory)",
+          "visualDiff": "0 flags",
+          "clip": "Clipped: 0",
+          "overflow": "ok (scrollWidth 1440)",
+          "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+          "units": "10 compared, 0 off → PASS",
+          "verdict": "PASS",
+          "evidence": "stardust/replica/gates/about-html-1440/verdict-iter2.json"
+        }
+      },
+      "capProbe": "cap-probe: PASS at 2560 — 0 of 10 rows failed (evidence stardust/replica/gates/about-html-2560/cap-iter.json)",
+      "motion": {
+        "observed": [
+          "hover .button / .button--ghost (box-shadow, transform, bg/colour; 150ms)",
+          "hover .tab-menu-link (color 150ms)",
+          "hover .article-card (background, box-shadow 150ms)",
+          "hover .footer-link (color 150ms)",
+          "team tabs click → .is-active on link + pane",
+          "mega menu hover > 1024 → .mega-open",
+          "360: #nav-toggle → .is-open; team tabs click → .is-active"
+        ],
+        "implemented": [
+          "all via canon (canon.js [data-tabs] tabs, menus/toggle; canon.css lifted hover transitions) — no page-specific JS"
+        ],
+        "dead": [
+          "hover .inverse-section .card (value cards), hover .nav-megamenu-item (no measured diff on live)",
+          "tab / #nav-toggle widget frame-sampling (class change only, no sampled box motion)"
+        ],
+        "compare": "1440: 15 parity, 0 missing, 0 extra; 360: 4 parity, 0 missing, 0 extra (stardust/replica/motion/about-html*.json); no code changed after motion, iter2 numbers stand"
+      },
+      "residuals": [
+        {
+          "id": "capture-note-1",
+          "kind": "instrument/markup-neutral",
+          "where": "Editorial Standard figure img (assets/media/adventures/adobestock-196967522.jpg)",
+          "detail": "Added width=\"1000\" height=\"667\" (intrinsic size) to the lazy figure image. Source markup has none; without them the un-settled build capture measured the document before the lazy image loaded (iter1 height Δ −480 @1440 / −219 @360, = the image height). No rendered change (CSS img{height:auto;max-width:100%} keeps 768×512 / 328×219); delivery should keep intrinsic dims on this picture.",
+          "permanent": false
+        }
+      ],
+      "units": [
+        "value-card",
+        "team-tab-link",
+        "editors-article-card"
+      ],
+      "media": [
+        "assets/media/magazine/adobe-waadobe-wa-mg-3094.jpg",
+        "assets/media/contributors/{jacob-wester,alex-iby-343837,ian-provo,ayo-ogunseinde-237739,justin-barr}.jpg (new dir mirroring source /images/contributors/)"
+      ],
+      "recordedAt": "2026-11-18T05:42:44.711Z"
+    }
+  }
+}

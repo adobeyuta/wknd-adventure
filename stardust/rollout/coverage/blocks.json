@@ -1,0 +1,387 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/blocks",
+    "writtenAt": "2026-11-18T05:56:10.663Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage/pages.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-18T08:02:37.187Z",
+  "blocks": [
+    {
+      "id": "activity-tabs",
+      "label": "activity-tabs",
+      "kind": "module",
+      "signature": "module:activity-tabs",
+      "source": null,
+      "usedByTemplates": [
+        "adventures-html",
+        "index"
+      ],
+      "usedByPages": [
+        "adventures-html",
+        "index"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "activity-tabs",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "article-aside",
+      "label": "article-aside",
+      "kind": "module",
+      "signature": "module:article-aside",
+      "source": null,
+      "usedByTemplates": [
+        "blog-patagonia-trek-html"
+      ],
+      "usedByPages": [
+        "blog-patagonia-trek-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "article-aside",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "article-body",
+      "label": "article-body",
+      "kind": "module",
+      "signature": "module:article-body",
+      "source": null,
+      "usedByTemplates": [
+        "blog-patagonia-trek-html"
+      ],
+      "usedByPages": [
+        "blog-patagonia-trek-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "article-body",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "article-cards",
+      "label": "article-cards",
+      "kind": "module",
+      "signature": "module:article-cards",
+      "source": null,
+      "usedByTemplates": [
+        "about-html",
+        "adventures-html",
+        "blog-patagonia-trek-html"
+      ],
+      "usedByPages": [
+        "about-html",
+        "adventures-html",
+        "blog-patagonia-trek-html"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "article-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "article-hero",
+      "label": "article-hero",
+      "kind": "module",
+      "signature": "module:article-hero",
+      "source": null,
+      "usedByTemplates": [
+        "blog-patagonia-trek-html"
+      ],
+      "usedByPages": [
+        "blog-patagonia-trek-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "article-hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "cta-band",
+      "label": "cta-band",
+      "kind": "module",
+      "signature": "module:cta-band",
+      "source": null,
+      "usedByTemplates": [
+        "about-html",
+        "adventures-html",
+        "index"
+      ],
+      "usedByPages": [
+        "about-html",
+        "adventures-html",
+        "index"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "cta-band",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "editorial-index",
+      "label": "editorial-index",
+      "kind": "module",
+      "signature": "module:editorial-index",
+      "source": null,
+      "usedByTemplates": [
+        "adventures-html",
+        "index"
+      ],
+      "usedByPages": [
+        "adventures-html",
+        "index"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "editorial-index",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "faq",
+      "label": "faq",
+      "kind": "module",
+      "signature": "module:faq",
+      "source": null,
+      "usedByTemplates": [
+        "index"
+      ],
+      "usedByPages": [
+        "index"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "faq",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "featured-article",
+      "label": "featured-article",
+      "kind": "module",
+      "signature": "module:featured-article",
+      "source": null,
+      "usedByTemplates": [
+        "adventures-html",
+        "index"
+      ],
+      "usedByPages": [
+        "adventures-html",
+        "index"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "featured-article",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "footer",
+      "label": "footer",
+      "kind": "chrome",
+      "signature": "chrome:footer",
+      "source": null,
+      "usedByTemplates": [
+        "about-html",
+        "adventures-html",
+        "blog-patagonia-trek-html",
+        "index"
+      ],
+      "usedByPages": [
+        "about-html",
+        "adventures-html",
+        "blog-patagonia-trek-html",
+        "index"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": null,
+        "blockPath": "fragments/footer.html",
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "gallery-grid",
+      "label": "gallery-grid",
+      "kind": "module",
+      "signature": "module:gallery-grid",
+      "source": null,
+      "usedByTemplates": [
+        "blog-patagonia-trek-html",
+        "index"
+      ],
+      "usedByPages": [
+        "blog-patagonia-trek-html",
+        "index"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "gallery-grid",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "header",
+      "label": "header",
+      "kind": "chrome",
+      "signature": "chrome:header",
+      "source": null,
+      "usedByTemplates": [
+        "about-html",
+        "adventures-html",
+        "blog-patagonia-trek-html",
+        "index"
+      ],
+      "usedByPages": [
+        "about-html",
+        "adventures-html",
+        "blog-patagonia-trek-html",
+        "index"
+      ],
+      "instanceCount": 4,
+      "delivery": {
+        "status": "pending",
+        "edsBlockName": null,
+        "blockPath": "fragments/header.html",
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "hero",
+      "label": "hero",
+      "kind": "module",
+      "signature": "module:hero",
+      "source": null,
+      "usedByTemplates": [
+        "about-html",
+        "adventures-html",
+        "index"
+      ],
+      "usedByPages": [
+        "about-html",
+        "adventures-html",
+        "index"
+      ],
+      "instanceCount": 3,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "hero",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "story-split",
+      "label": "story-split",
+      "kind": "module",
+      "signature": "module:story-split",
+      "source": null,
+      "usedByTemplates": [
+        "about-html"
+      ],
+      "usedByPages": [
+        "about-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "story-split",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "team-tabs",
+      "label": "team-tabs",
+      "kind": "module",
+      "signature": "module:team-tabs",
+      "source": null,
+      "usedByTemplates": [
+        "about-html"
+      ],
+      "usedByPages": [
+        "about-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "team-tabs",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    },
+    {
+      "id": "text-band",
+      "label": "text-band",
+      "kind": "module",
+      "signature": "module:text-band",
+      "source": null,
+      "usedByTemplates": [
+        "about-html",
+        "adventures-html"
+      ],
+      "usedByPages": [
+        "about-html",
+        "adventures-html"
+      ],
+      "instanceCount": 2,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "default-content",
+        "blockPath": null,
+        "convertedAt": "2026-11-18T05:56:13.346Z"
+      }
+    },
+    {
+      "id": "value-cards",
+      "label": "value-cards",
+      "kind": "module",
+      "signature": "module:value-cards",
+      "source": null,
+      "usedByTemplates": [
+        "about-html"
+      ],
+      "usedByPages": [
+        "about-html"
+      ],
+      "instanceCount": 1,
+      "delivery": {
+        "status": "deployed",
+        "edsBlockName": "value-cards",
+        "blockPath": null,
+        "convertedAt": null
+      }
+    }
+  ]
+}

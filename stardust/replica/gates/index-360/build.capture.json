@@ -1,0 +1,19 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/",
+  "width": 360,
+  "vh": 900,
+  "height": 8895,
+  "chunks": 10,
+  "denialCheck": "ok",
+  "fontsFailed": [
+    "instrument-sans-fallback",
+    "syncopate-fallback"
+  ],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-18T08:00:37.392Z"
+}

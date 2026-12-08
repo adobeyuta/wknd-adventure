@@ -1,0 +1,232 @@
+{
+  "slug": "adventures-html",
+  "type": "listing",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "hero",
+    "text-band",
+    "featured-article",
+    "activity-tabs",
+    "article-cards",
+    "editorial-index",
+    "cta-band",
+    "header",
+    "footer"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": "cb928705f37b",
+    "css": "d1dc78b3dd45"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Adventures — WKND Adventures",
+    "description": "World-class routes, from day hikes to multi-week expeditions.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Adventures — WKND Adventures",
+    "description": "World-class routes, from day hikes to multi-week expeditions.",
+    "url": "https://wknd-adventures.com/adventures.html"
+  },
+  "migratedAt": "2026-11-18T05:54:27Z",
+  "designMdSha": "93385d49f594",
+  "designJsonSha": "3bfd9ecd7ba1",
+  "sourceCurrentSha": "1946bf5fcbe8",
+  "sourceProposedSha": "5d4e41c6a053",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 18,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "index.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "sustainability.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "faq.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/winter-mountaineering.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/yosemite-rock-climbing.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/wild-swimming-guide.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/surfing-costa-rica.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/ultralight-backpacking.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/ultralight-backpacking.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/desert-survival-guide.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/yosemite-rock-climbing.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "sustainability.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "faq.html",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "adventures.html",
+  "outputPathDefault": null,
+  "sidecar": "adventures._meta.json",
+  "driverVersion": "1"
+}
