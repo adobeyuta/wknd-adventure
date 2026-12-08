@@ -1,0 +1,183 @@
+/* Team tabs — canon .tab-menu / .tab-pane + about-html team-profile values */
+.team-tabs .tab-menu {
+  border-top: 2px solid var(--color-black);
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0;
+  overflow-x: auto;
+  padding-top: var(--space-sm);
+  scrollbar-width: none;
+}
+
+.team-tabs .tab-menu::-webkit-scrollbar {
+  display: none;
+}
+
+.team-tabs .tab-menu-link {
+  border-bottom: 4px solid transparent;
+  border-radius: 0;
+  color: var(--color-gray-300);
+  cursor: pointer;
+  flex-shrink: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-lg);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  padding: var(--space-xs) var(--space-lg) var(--space-xs) 0;
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.team-tabs .tab-menu-link p {
+  font: inherit;
+  letter-spacing: inherit;
+  margin: 0;
+}
+
+.team-tabs .tab-menu-link:hover {
+  color: var(--color-gray-500);
+}
+
+.team-tabs .tab-menu-link.is-active {
+  border-bottom-color: var(--color-amber);
+  color: var(--color-black);
+}
+
+.team-tabs .tab-pane {
+  display: none;
+}
+
+.team-tabs .tab-pane.is-active {
+  display: block;
+}
+
+.team-tabs .tab-pane-padded {
+  margin-top: var(--space-xl);
+}
+
+.team-tabs .team-profile-grid {
+  --team-profile-col-width: 11rem;
+
+  width: 100%;
+}
+
+.team-tabs .team-profile-row {
+  align-items: flex-start;
+  display: flex;
+  flex-flow: column wrap;
+  gap: var(--space-md);
+  width: 100%;
+}
+
+.team-tabs .team-profile-spacer {
+  display: none;
+  flex: 0 0 auto;
+  min-height: 1px;
+  pointer-events: none;
+}
+
+.team-tabs .team-profile-col {
+  align-items: flex-start;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  gap: var(--space-md);
+  max-width: var(--team-profile-col-width);
+  text-align: left;
+  width: auto;
+}
+
+.team-tabs .team-profile-bio {
+  flex: none;
+  max-width: none;
+  min-width: 0;
+  width: 100%;
+}
+
+.team-tabs .profile-circle {
+  border: 3px solid var(--color-amber);
+  border-radius: 50%;
+  height: 8rem;
+  overflow: hidden;
+  width: 8rem;
+}
+
+.team-tabs .profile-circle picture {
+  display: block;
+  height: 100%;
+}
+
+.team-tabs .profile-circle img {
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* name = canon p.h5-heading.profile-name (.section p margin wins in the canon cascade) */
+.team-tabs .profile-name p {
+  font-family: var(--font-heading);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  line-height: var(--leading-tight);
+}
+
+/* role + bio = canon .paragraph-sm / .paragraph-lg .utility-text-secondary */
+.team-tabs .profile-role p {
+  color: var(--color-gray-500);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}
+
+.team-tabs .team-profile-bio p {
+  color: var(--color-gray-500);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+}
+
+.inverse-section .team-tabs :is(.profile-role, .team-profile-bio) p {
+  color: hsl(0deg 0% 100% / 55%);
+}
+
+@media (width >= 769px) {
+  .team-tabs .tab-menu {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+
+  .team-tabs .tab-menu-link {
+    flex-shrink: 1;
+    font-size: var(--text-xl);
+    padding-right: var(--space-xl);
+  }
+
+  .team-tabs .team-profile-row {
+    flex-flow: row nowrap;
+  }
+
+  .team-tabs .team-profile-spacer {
+    display: block;
+    width:
+      max(
+        0px,
+        calc(
+          (100% - min(100%, var(--container-narrow))) / 2
+          - var(--team-profile-col-width) - var(--space-md)
+        )
+      );
+  }
+
+  .team-tabs .team-profile-col {
+    flex: 0 0 var(--team-profile-col-width);
+    max-width: none;
+    width: var(--team-profile-col-width);
+  }
+
+  .team-tabs .team-profile-bio {
+    flex: 1 1 min(var(--container-narrow), 100%);
+    max-width: min(var(--container-narrow), 100%);
+    width: auto;
+  }
+}

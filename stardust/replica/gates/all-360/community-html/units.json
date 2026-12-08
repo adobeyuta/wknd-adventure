@@ -1,0 +1,1021 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-18T08:51:18.488Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/community.html",
+  "at": "2026-11-18T08:50:53.567Z",
+  "docH": 9308
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/community",
+  "at": "2026-11-18T08:51:18.349Z",
+  "docH": 9308
+ },
+ "results": [
+  {
+   "sel": ".tab-pane.is-active .article-card=.tab-pane.is-active .article-card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  },
+  {
+   "sel": ".editorial-index-item=.editorial-index-item",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.editorial-index.wide > div.editorial-index-list > div.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:01",
+       "role": "text",
+       "text": "01",
+       "edsText": "01",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/40/700",
+        "eds": "40/40/700"
+       }
+      },
+      {
+       "key": "heading:write your dispatch",
+       "role": "heading",
+       "text": "write your dispatch",
+       "edsText": "write your dispatch",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53
+       },
+       "eds": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53,
+        "sel": "h3#write-your-dispatch",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:a wknd dispatch is a first-person accoun",
+       "role": "text",
+       "text": "a wknd dispatch is a first-person account of a specific rout",
+       "edsText": "a wknd dispatch is a first-person account of a specific rout",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 634
+       },
+       "eds": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 634,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 2046,
+       "w": 328,
+       "h": 779
+      },
+      "eds": {
+       "x": 16,
+       "y": 2046,
+       "w": 328,
+       "h": 779
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.editorial-index.wide > div.editorial-index-list > div.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:02",
+       "role": "text",
+       "text": "02",
+       "edsText": "02",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/40/700",
+        "eds": "40/40/700"
+       }
+      },
+      {
+       "key": "heading:gather your evidence",
+       "role": "heading",
+       "text": "gather your evidence",
+       "edsText": "gather your evidence",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53
+       },
+       "eds": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53,
+        "sel": "h3#gather-your-evidence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:include at least one photograph — ideall",
+       "role": "text",
+       "text": "include at least one photograph — ideally several. they don'",
+       "edsText": "include at least one photograph — ideally several. they don'",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 662
+       },
+       "eds": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 662,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 2825,
+       "w": 328,
+       "h": 808
+      },
+      "eds": {
+       "x": 16,
+       "y": 2825,
+       "w": 328,
+       "h": 808
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.editorial-index.wide > div.editorial-index-list > div.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:03",
+       "role": "text",
+       "text": "03",
+       "edsText": "03",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/40/700",
+        "eds": "40/40/700"
+       }
+      },
+      {
+       "key": "heading:send it in",
+       "role": "heading",
+       "text": "send it in",
+       "edsText": "send it in",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 26
+       },
+       "eds": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 26,
+        "sel": "h3#send-it-in",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:email your submission to stories@wknd-ad",
+       "role": "text",
+       "text": "email your submission to stories@wknd-adventures.com with th",
+       "edsText": "email your submission to stories@wknd-adventures.com with th",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 71,
+        "w": 256,
+        "h": 576
+       },
+       "eds": {
+        "x": 72,
+        "y": 71,
+        "w": 256,
+        "h": 576,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 3633,
+       "w": 328,
+       "h": 696
+      },
+      "eds": {
+       "x": 16,
+       "y": 3633,
+       "w": 328,
+       "h": 696
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grid-layout.grid-gap-lg > .article-card=.grid-layout.grid-gap-lg > .article-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:torres del paine massif under dramatic p",
+       "role": "image",
+       "text": "torres del paine massif under dramatic patagonian sky",
+       "edsText": "torres del paine massif under dramatic patagonian sky",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:americas",
+       "role": "text",
+       "text": "americas",
+       "edsText": "americas",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 94,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 94,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:w circuit: 9 days, 115 km",
+       "role": "heading",
+       "text": "w circuit: 9 days, 115 km",
+       "edsText": "w circuit: 9 days, 115 km",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44,
+        "sel": "h3#w-circuit-9-days-115-km",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:a full account of the w circuit in torre",
+       "role": "text",
+       "text": "a full account of the w circuit in torres del paine — permit",
+       "edsText": "a full account of the w circuit in torres del paine — permit",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 91
+       },
+       "eds": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 91,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 4458,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 4457,
+       "w": 328,
+       "h": 469
+      },
+      "eds": {
+       "x": 16,
+       "y": 4457,
+       "w": 328,
+       "h": 469
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:cold atlantic swell, lofoten islands, no",
+       "role": "image",
+       "text": "cold atlantic swell, lofoten islands, norway",
+       "edsText": "cold atlantic swell, lofoten islands, norway",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:europe",
+       "role": "text",
+       "text": "europe",
+       "edsText": "europe",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:lofoten islands: arctic surfing and swel",
+       "role": "heading",
+       "text": "lofoten islands: arctic surfing and swell",
+       "edsText": "lofoten islands: arctic surfing and swell",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66,
+        "sel": "h3#lofoten-islands-arctic-surfing-and-swell",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:seven days surfing between the lofoten p",
+       "role": "text",
+       "text": "seven days surfing between the lofoten peaks — swell windows",
+       "edsText": "seven days surfing between the lofoten peaks — swell windows",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73
+       },
+       "eds": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 4951,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 4950,
+       "w": 328,
+       "h": 473
+      },
+      "eds": {
+       "x": 16,
+       "y": 4950,
+       "w": 328,
+       "h": 473
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:alpine cycling through the high passes",
+       "role": "image",
+       "text": "alpine cycling through the high passes",
+       "edsText": "alpine cycling through the high passes",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:europe",
+       "role": "text",
+       "text": "europe",
+       "edsText": "europe",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:six days through the high alps by bike",
+       "role": "heading",
+       "text": "six days through the high alps by bike",
+       "edsText": "six days through the high alps by bike",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66,
+        "sel": "h3#six-days-through-the-high-alps-by-bike",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:stelvio, gavia, mortirolo, gavia again —",
+       "role": "text",
+       "text": "stelvio, gavia, mortirolo, gavia again — a self-supported tr",
+       "edsText": "stelvio, gavia, mortirolo, gavia again — a self-supported tr",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73
+       },
+       "eds": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 5448,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 5447,
+       "w": 328,
+       "h": 473
+      },
+      "eds": {
+       "x": 16,
+       "y": 5447,
+       "w": 328,
+       "h": 473
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grid-layout--2col > .card=.grid-layout--2col > .card",
+   "family": null,
+   "required": true,
+   "originMatches": 0,
+   "edsMatches": 0,
+   "units": [],
+   "error": "no visible unit on the origin side (0 / 0 DOM matches)"
+  }
+ ],
+ "verdict": {
+  "units": 6,
+  "within": 21,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 2,
+  "requiredOff": 0
+ }
+}

@@ -1,0 +1,5824 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T09:12:34.030Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/blog/yosemite-rock-climbing.html",
+  "at": "2026-11-18T09:12:10.623Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8184,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 24,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 496,
+    "text": "a climber hanging on an exposed sea cliff overhang above a c",
+    "file": "sport-climbing"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > span.tag",
+    "x": 144,
+    "y": 141,
+    "w": 182,
+    "h": 25,
+    "text": "Climbing · Americas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 144,
+    "y": 182,
+    "w": 1152,
+    "h": 185,
+    "level": 1,
+    "text": "first light on the valley: a beginner's guide to yosemite climbing"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div.avatar > img",
+    "x": 144,
+    "y": 403,
+    "w": 80,
+    "h": 80,
+    "text": "jordan m.",
+    "file": "alex-iby-343837"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-name",
+    "x": 236,
+    "y": 419,
+    "w": 163,
+    "h": 26,
+    "text": "Jordan M."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-meta",
+    "x": 236,
+    "y": 445,
+    "w": 163,
+    "h": 22,
+    "text": "March 2026 · 6 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 619,
+    "w": 720,
+    "h": 109,
+    "text": "The first time I drove into Yosemite Valley I pulled over at the Tunnel View and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 744,
+    "w": 720,
+    "h": 82,
+    "text": "I'd been climbing at indoor gyms for eight months before that trip. I thought I "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 874,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "the valley and its routes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 974,
+    "w": 720,
+    "h": 136,
+    "text": "Yosemite's climbing history is inseparable from American climbing's history. The"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1126,
+    "w": 720,
+    "h": 109,
+    "text": "The granite here is unlike anything you'll find indoors. It's coarse and unforgi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 1282,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "beginner crags: where to start"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h3",
+    "x": 360,
+    "y": 1402,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "swan slab"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1446,
+    "w": 720,
+    "h": 136,
+    "text": "Swan Slab sits near Camp 4 and is where most beginners find their footing. Route"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h3",
+    "x": 360,
+    "y": 1614,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "manure pile buttress"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1657,
+    "w": 720,
+    "h": 136,
+    "text": "The name does not inspire confidence. The climbing does. Manure Pile sits across"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > blockquote > p",
+    "x": 388,
+    "y": 1825,
+    "w": 692,
+    "h": 27,
+    "text": "\"Yosemite teaches you that rock doesn't care how confident you feel at the trail"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 1900,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what to bring"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1956,
+    "w": 720,
+    "h": 54,
+    "text": "The gear list for Yosemite climbing can spiral quickly if you let it. For single"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2026,
+    "w": 696,
+    "h": 26,
+    "text": "A 60m dry-treated rope — shorter won't get you down on many routes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2060,
+    "w": 696,
+    "h": 26,
+    "text": "Harness fitted properly, belay device, and locking carabiner"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2093,
+    "w": 696,
+    "h": 26,
+    "text": "12 quickdraws for sport routes; a rack of cams for trad (borrow or rent before y"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2127,
+    "w": 696,
+    "h": 26,
+    "text": "Climbing shoes sized half a size down from your street shoes for moderate routes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2161,
+    "w": 696,
+    "h": 26,
+    "text": "Chalk bag — the granite will dry your skin fast, especially in low-humidity mont"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2194,
+    "w": 696,
+    "h": 26,
+    "text": "Helmet — always, no exceptions, no debate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 2228,
+    "w": 696,
+    "h": 26,
+    "text": "High-SPF sun protection — the Valley reflects a lot of light off light-colored g"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2301,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "logistics: permits, camping, best season"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2401,
+    "w": 720,
+    "h": 109,
+    "text": "Yosemite requires reservation-based entry for day visitors during peak season (r"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2526,
+    "w": 720,
+    "h": 109,
+    "text": "The best seasons for rock climbing are late spring (May–June) and fall (Septembe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2683,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "safety and ethics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2739,
+    "w": 720,
+    "h": 136,
+    "text": "Yosemite's climbing community has its own ethics, and they are observed seriousl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2891,
+    "w": 720,
+    "h": 136,
+    "text": "On safety: take a course before you go. The Yosemite Mountaineering School runs "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3043,
+    "w": 720,
+    "h": 82,
+    "text": "The Valley rewards patience. The walls will not be rushed, the rock will not be "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 3172,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "my first crack: what the granite actually feels like"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3316,
+    "w": 720,
+    "h": 136,
+    "text": "I had been to Yosemite twice before I attempted my first trad pitch. Both previo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3468,
+    "w": 720,
+    "h": 190,
+    "text": "The rock at Swan Slab is coarse Yosemite granite — the texture they call \"chicke"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3675,
+    "w": 720,
+    "h": 109,
+    "text": "I downclimbed four feet to a stance, placed a cam, and thought about it. That fo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > img.gallery-img--wide",
+    "x": 0,
+    "y": 3831,
+    "w": 1440,
+    "h": 520,
+    "text": "rock climbing and bouldering above an alpine lake with mount",
+    "file": "adobestock-140634652"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > figcaption",
+    "x": 336,
+    "y": 4351,
+    "w": 768,
+    "h": 34,
+    "text": "The rock doesn't care where you learned. It cares what you learned."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 4434,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "understanding yosemite grades: why 5.7 isn't 5.7"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4578,
+    "w": 720,
+    "h": 163,
+    "text": "The Yosemite Decimal System was developed in the Valley, and the grades establis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4757,
+    "w": 720,
+    "h": 136,
+    "text": "The useful reframe: when you're looking at a route guide for the Valley, subtrac"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4909,
+    "w": 720,
+    "h": 163,
+    "text": "Crack climbing specifically requires technique that gym climbing does not teach "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 5120,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5176,
+    "w": 696,
+    "h": 51,
+    "text": "60m dry-treated rope (10.1mm diameter for beginners — more durable and easier to"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5235,
+    "w": 696,
+    "h": 26,
+    "text": "Harness with gear loops — at least four; you'll be racking cams and you need the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5269,
+    "w": 696,
+    "h": 26,
+    "text": "Belay device (tube-style, compatible with your rope diameter) plus one locking c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5302,
+    "w": 696,
+    "h": 51,
+    "text": "Cam rack for trad climbing — standard Valley rack is two sets of cams from 0.5 i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5361,
+    "w": 696,
+    "h": 26,
+    "text": "12 quickdraws for sport routes and intermediate placements on mixed terrain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5395,
+    "w": 696,
+    "h": 51,
+    "text": "Climbing shoes (stiff-soled, half to one full size down from street) — softer sh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5454,
+    "w": 696,
+    "h": 26,
+    "text": "Chalk bag plus loose chalk — refillable, the dry Valley air dries your skin fast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5488,
+    "w": 696,
+    "h": 51,
+    "text": "Helmet (UIAA certified) — rockfall at Yosemite is not a theoretical risk; it is "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5547,
+    "w": 696,
+    "h": 51,
+    "text": "Approach shoes for the walk-in — many Yosemite crags have rocky approaches where"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5606,
+    "w": 696,
+    "h": 51,
+    "text": "Small pack (20–25L) for the crag — water, snacks, rain layer, first aid, guidebo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div > h3.h3-heading.utility-margin-bottom-md",
+    "x": 144,
+    "y": 5801,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5884,
+    "w": 344,
+    "h": 26,
+    "text": "60m dry-treated rope"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5917,
+    "w": 344,
+    "h": 26,
+    "text": "Harness + belay device"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5951,
+    "w": 344,
+    "h": 26,
+    "text": "12 quickdraws"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5985,
+    "w": 344,
+    "h": 26,
+    "text": "Climbing shoes (half size down)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 6018,
+    "w": 344,
+    "h": 26,
+    "text": "Chalk bag + chalk"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 6052,
+    "w": 344,
+    "h": 26,
+    "text": "Helmet (always)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 6085,
+    "w": 344,
+    "h": 26,
+    "text": "SPF 50+ sun protection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > p.pull-quote-body",
+    "x": 564,
+    "y": 5909,
+    "w": 732,
+    "h": 56,
+    "text": "\"Downclimbing four feet to a stance was the most important thing I did on that p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > cite.pull-quote-attribution",
+    "x": 564,
+    "y": 5994,
+    "w": 342,
+    "h": 11,
+    "text": "— Jordan M., Guide Crack, Swan Slab"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 6247,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > a.text-button",
+    "x": 1161,
+    "y": 6265,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 144,
+    "y": 6335,
+    "w": 368,
+    "h": 280,
+    "text": "reading the crack system — yosemite granite demands a differ",
+    "file": "adobestock-241578158"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 536,
+    "y": 6335,
+    "w": 368,
+    "h": 280,
+    "text": "a full rack for the valley — trad protection, nothing clippe",
+    "file": "climber-gear-outdoor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 928,
+    "y": 6335,
+    "w": 368,
+    "h": 280,
+    "text": "low angle view of a climber working a steep mountain face — ",
+    "file": "adobestock-277948178"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-margin-top-lg > img.gallery-img.gallery-img--wide",
+    "x": 144,
+    "y": 6639,
+    "w": 1152,
+    "h": 360,
+    "text": "climbers reaching a high summit together — the logical progr",
+    "file": "alpinists-himalayas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 7127,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 144,
+    "y": 7203,
+    "w": 368,
+    "h": 458,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 145,
+    "y": 7204,
+    "w": 366,
+    "h": 229,
+    "text": "mountain photography",
+    "file": "adobestock-277768563"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 161,
+    "y": 7513,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 536,
+    "y": 7203,
+    "w": 368,
+    "h": 458,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 537,
+    "y": 7204,
+    "w": 366,
+    "h": 229,
+    "text": "ultralight backpacking",
+    "file": "adobestock-257541512"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 553,
+    "y": 7513,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 928,
+    "y": 7203,
+    "w": 368,
+    "h": 458,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 929,
+    "y": 7204,
+    "w": 366,
+    "h": 229,
+    "text": "desert survival guide",
+    "file": "adobestock-185324648"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 945,
+    "y": 7513,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 184,
+    "y": 7795,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 7841,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 440,
+    "y": 7793,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7824,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7863,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7901,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7939,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7978,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 736,
+    "y": 7793,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7824,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7863,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7901,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7939,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7978,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 1032,
+    "y": 7793,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7824,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7863,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7901,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7939,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7978,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 8097,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 1115,
+    "y": 8097,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 103,
+    "controls": 25,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/blog/yosemite-rock-climbing",
+  "at": "2026-11-18T09:12:33.928Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8184,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 144,
+    "y": 21,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-right > p.button-wrapper > a.button.primary",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 496,
+    "text": "a climber hanging on an exposed sea cliff overhang above a c",
+    "file": "media_185293ae5f04976321784b05282836bfe1"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-eyebrow > p",
+    "x": 144,
+    "y": 141,
+    "w": 182,
+    "h": 25,
+    "text": "Climbing · Americas"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-title > h1#first-light-on-the-valley-a-beginners-guide-to-yosemite-climbing",
+    "x": 144,
+    "y": 182,
+    "w": 1152,
+    "h": 185,
+    "level": 1,
+    "text": "first light on the valley: a beginner's guide to yosemite climbing"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.avatar > picture > img",
+    "x": 144,
+    "y": 403,
+    "w": 80,
+    "h": 80,
+    "text": "jordan m.",
+    "file": "media_1f40e3118907b15ffb10dd48d2a0437c7b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-name > p",
+    "x": 236,
+    "y": 418,
+    "w": 163,
+    "h": 26,
+    "text": "Jordan M."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-meta > p",
+    "x": 236,
+    "y": 446,
+    "w": 163,
+    "h": 22,
+    "text": "March 2026 · 6 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 619,
+    "w": 720,
+    "h": 109,
+    "text": "The first time I drove into Yosemite Valley I pulled over at the Tunnel View and"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 744,
+    "w": 720,
+    "h": 82,
+    "text": "I'd been climbing at indoor gyms for eight months before that trip. I thought I "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-valley-and-its-routes",
+    "x": 360,
+    "y": 874,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "the valley and its routes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 974,
+    "w": 720,
+    "h": 136,
+    "text": "Yosemite's climbing history is inseparable from American climbing's history. The"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1126,
+    "w": 720,
+    "h": 109,
+    "text": "The granite here is unlike anything you'll find indoors. It's coarse and unforgi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#beginner-crags-where-to-start",
+    "x": 360,
+    "y": 1282,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "beginner crags: where to start"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h3#swan-slab",
+    "x": 360,
+    "y": 1402,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "swan slab"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1446,
+    "w": 720,
+    "h": 136,
+    "text": "Swan Slab sits near Camp 4 and is where most beginners find their footing. Route"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h3#manure-pile-buttress",
+    "x": 360,
+    "y": 1614,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "manure pile buttress"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1657,
+    "w": 720,
+    "h": 136,
+    "text": "The name does not inspire confidence. The climbing does. Manure Pile sits across"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > blockquote > p",
+    "x": 388,
+    "y": 1825,
+    "w": 692,
+    "h": 27,
+    "text": "\"Yosemite teaches you that rock doesn't care how confident you feel at the trail"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-to-bring",
+    "x": 360,
+    "y": 1900,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what to bring"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1956,
+    "w": 720,
+    "h": 54,
+    "text": "The gear list for Yosemite climbing can spiral quickly if you let it. For single"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2026,
+    "w": 696,
+    "h": 26,
+    "text": "A 60m dry-treated rope — shorter won't get you down on many routes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2060,
+    "w": 696,
+    "h": 26,
+    "text": "Harness fitted properly, belay device, and locking carabiner"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2093,
+    "w": 696,
+    "h": 26,
+    "text": "12 quickdraws for sport routes; a rack of cams for trad (borrow or rent before y"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2127,
+    "w": 696,
+    "h": 26,
+    "text": "Climbing shoes sized half a size down from your street shoes for moderate routes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2161,
+    "w": 696,
+    "h": 26,
+    "text": "Chalk bag — the granite will dry your skin fast, especially in low-humidity mont"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2194,
+    "w": 696,
+    "h": 26,
+    "text": "Helmet — always, no exceptions, no debate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 2228,
+    "w": 696,
+    "h": 26,
+    "text": "High-SPF sun protection — the Valley reflects a lot of light off light-colored g"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#logistics-permits-camping-best-season",
+    "x": 360,
+    "y": 2301,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "logistics: permits, camping, best season"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2401,
+    "w": 720,
+    "h": 109,
+    "text": "Yosemite requires reservation-based entry for day visitors during peak season (r"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2526,
+    "w": 720,
+    "h": 109,
+    "text": "The best seasons for rock climbing are late spring (May–June) and fall (Septembe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#safety-and-ethics",
+    "x": 360,
+    "y": 2683,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "safety and ethics"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2739,
+    "w": 720,
+    "h": 136,
+    "text": "Yosemite's climbing community has its own ethics, and they are observed seriousl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2891,
+    "w": 720,
+    "h": 136,
+    "text": "On safety: take a course before you go. The Yosemite Mountaineering School runs "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3043,
+    "w": 720,
+    "h": 82,
+    "text": "The Valley rewards patience. The walls will not be rushed, the rock will not be "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#my-first-crack-what-the-granite-actually-feels-like",
+    "x": 360,
+    "y": 3172,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "my first crack: what the granite actually feels like"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3316,
+    "w": 720,
+    "h": 136,
+    "text": "I had been to Yosemite twice before I attempted my first trad pitch. Both previo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3468,
+    "w": 720,
+    "h": 190,
+    "text": "The rock at Swan Slab is coarse Yosemite granite — the texture they call \"chicke"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3675,
+    "w": 720,
+    "h": 109,
+    "text": "I downclimbed four feet to a stance, placed a cam, and thought about it. That fo"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 3831,
+    "w": 1440,
+    "h": 520,
+    "text": "rock climbing and bouldering above an alpine lake with mount",
+    "file": "media_137e525a8479336997a84917d2ad521f87"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.blog-figure > figcaption.blog-figure-caption > p",
+    "x": 336,
+    "y": 4351,
+    "w": 768,
+    "h": 34,
+    "text": "The rock doesn't care where you learned. It cares what you learned."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#understanding-yosemite-grades-why-57-isnt-57",
+    "x": 360,
+    "y": 4434,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "understanding yosemite grades: why 5.7 isn't 5.7"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4578,
+    "w": 720,
+    "h": 163,
+    "text": "The Yosemite Decimal System was developed in the Valley, and the grades establis"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4757,
+    "w": 720,
+    "h": 136,
+    "text": "The useful reframe: when you're looking at a route guide for the Valley, subtrac"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4909,
+    "w": 720,
+    "h": 163,
+    "text": "Crack climbing specifically requires technique that gym climbing does not teach "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-we-carried",
+    "x": 360,
+    "y": 5120,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5176,
+    "w": 696,
+    "h": 51,
+    "text": "60m dry-treated rope (10.1mm diameter for beginners — more durable and easier to"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5235,
+    "w": 696,
+    "h": 26,
+    "text": "Harness with gear loops — at least four; you'll be racking cams and you need the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5269,
+    "w": 696,
+    "h": 26,
+    "text": "Belay device (tube-style, compatible with your rope diameter) plus one locking c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5302,
+    "w": 696,
+    "h": 51,
+    "text": "Cam rack for trad climbing — standard Valley rack is two sets of cams from 0.5 i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5361,
+    "w": 696,
+    "h": 26,
+    "text": "12 quickdraws for sport routes and intermediate placements on mixed terrain"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5395,
+    "w": 696,
+    "h": 51,
+    "text": "Climbing shoes (stiff-soled, half to one full size down from street) — softer sh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5454,
+    "w": 696,
+    "h": 26,
+    "text": "Chalk bag plus loose chalk — refillable, the dry Valley air dries your skin fast"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5488,
+    "w": 696,
+    "h": 51,
+    "text": "Helmet (UIAA certified) — rockfall at Yosemite is not a theoretical risk; it is "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5547,
+    "w": 696,
+    "h": 51,
+    "text": "Approach shoes for the walk-in — many Yosemite crags have rocky approaches where"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5606,
+    "w": 696,
+    "h": 51,
+    "text": "Small pack (20–25L) for the crag — water, snacks, rain layer, first aid, guidebo"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.aside-list > h3#what-we-carried-1",
+    "x": 144,
+    "y": 5801,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5884,
+    "w": 344,
+    "h": 26,
+    "text": "60m dry-treated rope"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5917,
+    "w": 344,
+    "h": 26,
+    "text": "Harness + belay device"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5951,
+    "w": 344,
+    "h": 26,
+    "text": "12 quickdraws"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5985,
+    "w": 344,
+    "h": 26,
+    "text": "Climbing shoes (half size down)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 6018,
+    "w": 344,
+    "h": 26,
+    "text": "Chalk bag + chalk"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 6052,
+    "w": 344,
+    "h": 26,
+    "text": "Helmet (always)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 6085,
+    "w": 344,
+    "h": 26,
+    "text": "SPF 50+ sun protection"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-body > p",
+    "x": 564,
+    "y": 5909,
+    "w": 732,
+    "h": 56,
+    "text": "\"Downclimbing four feet to a stance was the most important thing I did on that p"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-attribution > p",
+    "x": 564,
+    "y": 5994,
+    "w": 342,
+    "h": 11,
+    "text": "— Jordan M., Guide Crack, Swan Slab"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading > div.section-heading-title > h2#in-the-field",
+    "x": 144,
+    "y": 6247,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading-link > p > a",
+    "x": 1161,
+    "y": 6265,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 144,
+    "y": 6335,
+    "w": 368,
+    "h": 280,
+    "text": "reading the crack system — yosemite granite demands a differ",
+    "file": "media_18526c1cc7c4f4127e7c88f934614bc041"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 536,
+    "y": 6335,
+    "w": 368,
+    "h": 280,
+    "text": "a full rack for the valley — trad protection, nothing clippe",
+    "file": "media_1c37d8ad0844a03cf8e141ea7efdd4f1c9"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 928,
+    "y": 6335,
+    "w": 368,
+    "h": 280,
+    "text": "low angle view of a climber working a steep mountain face — ",
+    "file": "media_126c56a5938441fc58a41fe615778fc36c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img.gallery-img-wide > picture > img",
+    "x": 144,
+    "y": 6639,
+    "w": 1152,
+    "h": 360,
+    "text": "climbers reaching a high summit together — the logical progr",
+    "file": "media_1c00721942746c743838feb5f3de242d9d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#more-stories",
+    "x": 144,
+    "y": 7127,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 144,
+    "y": 7203,
+    "w": 368,
+    "h": 458,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 145,
+    "y": 7204,
+    "w": 366,
+    "h": 229,
+    "text": "mountain photography",
+    "file": "media_1133e47f59378ddc186f3a3f410745aa74"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#mountain-photography",
+    "x": 161,
+    "y": 7513,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 536,
+    "y": 7203,
+    "w": 368,
+    "h": 458,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 537,
+    "y": 7204,
+    "w": 366,
+    "h": 229,
+    "text": "ultralight backpacking",
+    "file": "media_11542d7349fe7aaf3224ac0eaa71c09bc9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#ultralight-backpacking",
+    "x": 553,
+    "y": 7513,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 928,
+    "y": 7203,
+    "w": 368,
+    "h": 458,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 929,
+    "y": 7204,
+    "w": 366,
+    "h": 229,
+    "text": "desert survival guide",
+    "file": "media_13f721df562523f0924be582404e750aaf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#desert-survival-guide",
+    "x": 945,
+    "y": 7513,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 144,
+    "y": 7793,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 184,
+    "y": 7795,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 144,
+    "y": 7841,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 440,
+    "y": 7793,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7824,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7863,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7901,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7939,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7978,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 736,
+    "y": 7793,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7824,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7863,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7901,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7939,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7978,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 1032,
+    "y": 7793,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7824,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7863,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7901,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7939,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7978,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 144,
+    "y": 8097,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 1115,
+    "y": 8097,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 102,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "first light on the valley: a beginner's guide to yosemite climbing",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "the valley and its routes",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "beginner crags: where to start",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "swan slab",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "manure pile buttress",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "what to bring",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 8,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 8,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "logistics: permits, camping, best season",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "safety and ethics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "my first crack: what the granite actually feels like",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "understanding yosemite grades: why 5.7 isn't 5.7",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 10,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "in the field",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "more stories",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "mountain photography",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "ultralight backpacking",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "desert survival guide",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 40,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 149,
+    "w": 166,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 185,
+    "w": 1141,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 246,
+    "w": 819,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 308,
+    "w": 790,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 421,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 447,
+    "w": 163,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 622,
+    "w": 685,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 650,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 677,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 704,
+    "w": 611,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 747,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 774,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 802,
+    "w": 375,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 877,
+    "w": 574,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 921,
+    "w": 223,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 977,
+    "w": 718,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1004,
+    "w": 696,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1031,
+    "w": 715,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1058,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1085,
+    "w": 563,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1129,
+    "w": 648,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1156,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1183,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1210,
+    "w": 547,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1285,
+    "w": 701,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1329,
+    "w": 251,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1404,
+    "w": 258,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1449,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1476,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1503,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1530,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1557,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1616,
+    "w": 534,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1660,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1687,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1714,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1741,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1768,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 1828,
+    "w": 617,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1903,
+    "w": 428,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1959,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1986,
+    "w": 338,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2028,
+    "w": 509,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2062,
+    "w": 429,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2095,
+    "w": 617,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2129,
+    "w": 589,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2163,
+    "w": 585,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2196,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2230,
+    "w": 598,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2304,
+    "w": 557,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2348,
+    "w": 670,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2404,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2432,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2459,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2486,
+    "w": 478,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2529,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2556,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2584,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2611,
+    "w": 523,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2686,
+    "w": 558,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2742,
+    "w": 662,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2769,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2796,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2823,
+    "w": 715,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2851,
+    "w": 366,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2894,
+    "w": 665,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2921,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2948,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2975,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3003,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3046,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3073,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3100,
+    "w": 409,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3175,
+    "w": 632,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3219,
+    "w": 664,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3263,
+    "w": 317,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3319,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3347,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3374,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3401,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3428,
+    "w": 409,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3471,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3498,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3526,
+    "w": 663,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3553,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3580,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3607,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3634,
+    "w": 613,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3678,
+    "w": 640,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3705,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3732,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3759,
+    "w": 414,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4365,
+    "w": 425,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 4437,
+    "w": 468,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4481,
+    "w": 685,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4525,
+    "w": 306,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4581,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4608,
+    "w": 718,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4635,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4662,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4689,
+    "w": 697,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4717,
+    "w": 540,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4760,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4787,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4814,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4841,
+    "w": 685,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4869,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4912,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4939,
+    "w": 654,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4966,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4993,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5021,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5048,
+    "w": 512,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5123,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 5178,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5204,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5237,
+    "w": 623,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5271,
+    "w": 642,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5304,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5330,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5363,
+    "w": 558,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5397,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5423,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5456,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5490,
+    "w": 645,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5515,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5549,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5575,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5608,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5634,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 5803,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 5839,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 5886,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5919,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5953,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5987,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 6020,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 6054,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 6087,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 5911,
+    "w": 711,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5939,
+    "w": 522,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5994,
+    "w": 342,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 6250,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 6269,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 7130,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 7473,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 7514,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7536,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7581,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7600,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7618,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 7473,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 7514,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7536,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7581,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7600,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7618,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 7473,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 7514,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7536,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7581,
+    "w": 331,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7600,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 7796,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 7810,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7843,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7865,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7888,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7793,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 7834,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7873,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7911,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7949,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7988,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7793,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 7834,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7873,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7911,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7949,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7988,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7793,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 7834,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7873,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7911,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7949,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7988,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 8099,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 8099,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 149,
+    "w": 166,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 185,
+    "w": 1141,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 246,
+    "w": 819,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 308,
+    "w": 790,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 420,
+    "w": 76,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 448,
+    "w": 163,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 622,
+    "w": 685,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 650,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 677,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 704,
+    "w": 611,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 747,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 774,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 802,
+    "w": 375,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 877,
+    "w": 574,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 921,
+    "w": 223,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 977,
+    "w": 718,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1004,
+    "w": 696,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1031,
+    "w": 715,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1058,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1085,
+    "w": 563,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1129,
+    "w": 648,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1156,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1183,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1210,
+    "w": 547,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1285,
+    "w": 701,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1329,
+    "w": 251,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1404,
+    "w": 258,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1449,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1476,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1503,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1530,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1557,
+    "w": 555,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1616,
+    "w": 534,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1660,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1687,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1714,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1741,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1768,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 1828,
+    "w": 617,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1903,
+    "w": 428,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1959,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1986,
+    "w": 338,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2028,
+    "w": 509,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2062,
+    "w": 429,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2095,
+    "w": 617,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2129,
+    "w": 589,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2163,
+    "w": 585,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2196,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 2230,
+    "w": 598,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2304,
+    "w": 557,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2348,
+    "w": 670,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2404,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2432,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2459,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2486,
+    "w": 478,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2529,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2556,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2584,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2611,
+    "w": 523,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2686,
+    "w": 558,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2742,
+    "w": 662,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2769,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2796,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2823,
+    "w": 715,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2851,
+    "w": 366,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2894,
+    "w": 665,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2921,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2948,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2975,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3003,
+    "w": 42,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3046,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3073,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3100,
+    "w": 409,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3175,
+    "w": 632,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3219,
+    "w": 664,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3263,
+    "w": 317,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3319,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3347,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3374,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3401,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3428,
+    "w": 409,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3471,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3498,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3526,
+    "w": 663,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3553,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3580,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3607,
+    "w": 689,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3634,
+    "w": 613,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3678,
+    "w": 640,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3705,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3732,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3759,
+    "w": 414,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4365,
+    "w": 425,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 4437,
+    "w": 468,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4481,
+    "w": 685,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4525,
+    "w": 306,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4581,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4608,
+    "w": 718,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4635,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4662,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4689,
+    "w": 697,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4717,
+    "w": 540,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4760,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4787,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4814,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4841,
+    "w": 685,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4869,
+    "w": 126,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4912,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4939,
+    "w": 654,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4966,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4993,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5021,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5048,
+    "w": 512,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 5123,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 5178,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5204,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5237,
+    "w": 623,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5271,
+    "w": 642,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5304,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5330,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5363,
+    "w": 558,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5397,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5423,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5456,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5490,
+    "w": 645,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5515,
+    "w": 139,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5549,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5575,
+    "w": 208,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5608,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5634,
+    "w": 34,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 5803,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 5839,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 5886,
+    "w": 159,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5919,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5953,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5987,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 6020,
+    "w": 127,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 6054,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 6087,
+    "w": 171,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 5911,
+    "w": 711,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5939,
+    "w": 522,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5994,
+    "w": 342,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 6250,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 6269,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 7130,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 7473,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 7514,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7536,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7581,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7600,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7618,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 7473,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 7514,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7536,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7581,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7600,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7618,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 7473,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 7514,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7536,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7581,
+    "w": 331,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7600,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 7796,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 7810,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7843,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7865,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7888,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7793,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 7834,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7873,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7911,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7949,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7988,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7793,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 7834,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7873,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7911,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7949,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7988,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7793,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 7834,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7873,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7911,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7949,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7988,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 8099,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 8099,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

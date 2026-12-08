@@ -1,0 +1,52 @@
+{
+  "slug": "blog-patagonia-trek-html",
+  "type": "article",
+  "liveUrl": "https://wknd-adventures.com/blog/patagonia-trek.html",
+  "prototype": "stardust/prototypes/blog-patagonia-trek-html-proposed.html",
+  "regime": "prototype",
+  "css": ["stardust/prototypes/canon.css (unchanged)", "stardust/prototypes/blog-patagonia-trek-html.css (new modules, source @28189–@30146 in order)"],
+  "iterations": { "1440": 1, "360": 1 },
+  "gates": {
+    "1440": {
+      "pixel": "0.00%", "heightDelta": 0,
+      "contentDiff": "none — content + roles match (0 red, 0 nothing-lost yellow, 0 advisory)",
+      "visualDiff": "0 flags",
+      "clip": "Clipped: 0",
+      "overflow": "ok (scrollWidth 1440)",
+      "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+      "units": "11 compared, 0 off → PASS",
+      "verdict": "PASS",
+      "evidence": "stardust/replica/gates/blog-patagonia-trek-html-1440/verdict-iter1.json"
+    },
+    "360": {
+      "pixel": "0.00%", "heightDelta": 0,
+      "contentDiff": "none — content + roles match (0 red, 0 nothing-lost yellow, 0 advisory)",
+      "visualDiff": "0 flags",
+      "clip": "Clipped: 0 (advisory horizontal 1: header Subscribe X-cut by .navbar — canon R-01 overflow-x:clip, mirrors live)",
+      "overflow": "ok (scrollWidth 360)",
+      "chromeParity": "within tolerance; crop header 0.00%, footer 0.00%",
+      "units": "11 compared, 0 off → PASS",
+      "verdict": "PASS",
+      "evidence": "stardust/replica/gates/blog-patagonia-trek-html-360/verdict-iter1.json"
+    }
+  },
+  "capProbe": "cap-probe: PASS at 2560 — 0 of 6 rows failed (evidence stardust/replica/gates/blog-patagonia-trek-html-2560/cap-iter.json)",
+  "motion": {
+    "observed": [
+      "hover .article-card (background, box-shadow; 150ms)", "hover .button (box-shadow, transform; 150ms)",
+      "hover .text-button (opacity 150ms)", "hover .footer-link (color 150ms)",
+      "mega menu hover > 1024 → .mega-open", "360: #nav-toggle / .nav-megamenu-trigger → .is-open (2×)"
+    ],
+    "implemented": ["all via canon.css + canon.js (unchanged) — no page-specific motion"],
+    "dead": ["hover .nav-megamenu-item, .nav-megamenu-link, .gallery-img, .pull-quote", "360 widget frame-sampling for #nav-toggle / .nav-megamenu-trigger"],
+    "compare": "1440: 14 parity, 0 missing, 0 extra; 360: 2 parity, 0 missing, 0 extra (stardust/replica/motion/blog-patagonia-trek-html-compare-{1440,360}.json)"
+  },
+  "residuals": [],
+  "notes": [
+    "Chrome = canon header/footer with captured hrefs verbatim (../ prefix as on /blog/); asset paths local (assets/media/...).",
+    "Meta description kept verbatim as captured (live value truncated at 'doesn').",
+    "Media added: assets/media/activities/{camp-summer-night,hiking-campaign}.jpg, magazine/{alaskan-landscape-01,dorado-fish-03,milkyway-amazon}.jpg, adventures/adobestock-238491803.jpeg",
+    "No canon override needed; no pixel re-run after motion since no code changed."
+  ],
+  "units": ["gallery-img (page added)", "recent-report-card (page added, More Stories)", "blog-gear-item (new)", "blog-figure (new)"]
+}

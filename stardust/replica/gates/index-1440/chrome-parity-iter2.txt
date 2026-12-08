@@ -1,0 +1,11 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://wknd-adventures.com/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-11-18T05:11:45.668Z — delete the file to re-probe)
+  build: http://localhost:8791/index-proposed.html
+
+■ header: ✓ parity — 5 paired of 5/5 texts, 1/1 icons
+  (live has no <header>: auto-detected div.navbar — pass --region header=<liveSel>|<buildSel> to override)
+  (build has no <header>: auto-detected div.navbar — pass --region header=<liveSel>|<buildSel> to override)
+
+■ footer: ✓ parity — 22 paired of 22/22 texts, 1/1 icons
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

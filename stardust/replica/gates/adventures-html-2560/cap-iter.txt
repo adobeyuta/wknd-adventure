@@ -1,0 +1,20 @@
+cap-probe  base 1440 → probe 2560 (from DESIGN.json)
+live   https://wknd-adventures.com/adventures.html
+  other    1 capped box(es) outside the section tier (in the JSON) — e.g. 1200px body > div.navbar > div.container
+  modules  8 sections: capped 1200 ×5, 768 ×3 · full-bleed ×0
+  contentMaxWidth 1200px (module) · shellMaxWidth fluid · root #main-content
+build  http://localhost:8791/adventures-html-proposed.html
+  other    1 capped box(es) outside the section tier (in the JSON) — e.g. 1200px body > div.navbar > div.container
+  modules  8 sections: capped 1200 ×5, 768 ×3 · full-bleed ×0
+  contentMaxWidth 1200px (module) · shellMaxWidth fluid · root #main-content
+rows
+  ✓ content cap: live 1200px = build 1200px (±20, shared module cap)
+  ✓ module 1/8: 1200px = 1200px
+  ✓ module 2/8: 768px = 768px
+  ✓ module 3/8: 1200px = 1200px
+  ✓ module 4/8: 1200px = 1200px
+  ✓ module 5/8: 768px = 768px
+  ✓ module 6/8: 1200px = 1200px
+  ✓ module 7/8: 768px = 768px
+  ✓ module 8/8: 1200px = 1200px
+cap-probe: PASS at 2560 — 0 of 9 rows failed (evidence stardust/replica/gates/adventures-html-2560/cap-iter.json)

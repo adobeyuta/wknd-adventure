@@ -1,0 +1,131 @@
+{
+  "slug": "blog-desert-survival-guide-html",
+  "type": "article",
+  "renderBranch": "A'",
+  "template": "blog-patagonia-trek-html",
+  "modules": [
+    "article-hero",
+    "article-body",
+    "article-aside",
+    "gallery-grid",
+    "article-cards",
+    "header",
+    "footer"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": "6733585066ec",
+    "css": "d1dc78b3dd45"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "48 Hours in the Sonoran: A Field Guide — WKND Adventures",
+    "description": "A field guide to 48 hours in the Sonoran Desert — water, heat management, navigation, wildlife, and the night desert.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "48 Hours in the Sonoran: A Field Guide — WKND Adventures",
+    "description": "A field guide to 48 hours in the Sonoran Desert — water, heat management, navigation, wildlife, and the night desert.",
+    "mainEntityOfPage": "https://wknd-adventures.com/blog/desert-survival-guide.html"
+  },
+  "migratedAt": "2026-11-18T07:20:02Z",
+  "designMdSha": "93385d49f594",
+  "designJsonSha": "3bfd9ecd7ba1",
+  "sourceCurrentSha": "026ec957dda4",
+  "sourceProposedSha": "ea823647022c",
+  "fidelityTier": "sibling",
+  "archetypeSource": "blog-patagonia-trek-html",
+  "archetypeSha": "939d0fcdf4ed",
+  "variants": [],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity",
+    "delivery-lint",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance 1440 exit 2: content-driven heights/counts only (title wrap, body length, figure/gear/wide counts); no computed-style delta → no variant class (stardust/.work/rollout/cluster-article/variance-1440.json)",
+    "content-count": "content-diff capture vs migrated (generic, main + chrome): looks-same 0 · nothing-lost 0 (cluster-article-cdiff.log)",
+    "content-fidelity": "main cloned verbatim from the hydrated capture; only image paths rewritten; title/description verbatim from capture head",
+    "delivery-lint": "delivery-lint content/blog/desert-survival-guide.html: 0 P0 · 0 P1 · 0 P2",
+    "media-reconcile": "media-reconcile: all hosted, every content.da.live URL in stardust/deploy/media-ledger.json; .plain.html img count = authored, 0 about:error"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 15,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "../expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../community.html",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "blog/desert-survival-guide.html",
+  "outputPathDefault": null,
+  "sidecar": "blog/desert-survival-guide._meta.json",
+  "driverVersion": "1"
+}

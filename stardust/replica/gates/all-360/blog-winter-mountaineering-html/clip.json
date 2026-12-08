@@ -1,0 +1,47 @@
+{
+ "url": "https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering",
+ "at": "2026-11-18T09:56:03.551Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 1,
+  "offPage": 0,
+  "textNodes": 100,
+  "controls": 21,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-section",
+   "path": "div.hero-content > div.container > div.hero-title > h1#why-cold-routes-demand-warm-minds-a-winter-mountaineering-primer",
+   "text": "why cold routes demand warm minds: a winter mountaineering p",
+   "cutMin": 49,
+   "cutMax": 49
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 0,
+   "textNodes": 102,
+   "controls": 23,
+   "total": 0
+  }
+ }
+}

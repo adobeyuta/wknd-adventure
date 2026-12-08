@@ -1,0 +1,178 @@
+{
+  "url": "https://wknd-adventures.com/about.html",
+  "width": 360,
+  "headerTimeline": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "widgetSamples": [
+    {
+      "sel": "#nav-toggle",
+      "frames": [
+        {
+          "t": 19041.100000000093,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 19247.19999999972,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 19454.600000000093,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        },
+        {
+          "t": 19660.69999999972,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": null,
+          "boxTransform": null,
+          "dots": []
+        }
+      ]
+    },
+    {
+      "sel": ".tab-menu-link[data-tab=\"tab-alex\"]",
+      "frames": [
+        {
+          "t": 20677.19999999972,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 20882.899999999907,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 21088.399999999907,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 21294,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "color",
+        "el": "main > section.section > div.container > div.tab-menu > button.tab-menu-link.is-active",
+        "y": 2751,
+        "dur": "0.15s, 0.15s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "main > section.section > div.container > div.tab-menu > button.tab-menu-link.is-active",
+        "y": 2751,
+        "dur": "0.15s, 0.15s"
+      },
+      {
+        "prop": "color",
+        "el": "main > section.section > div.container > div.tab-menu > button.tab-menu-link",
+        "y": 2751,
+        "dur": "0.15s, 0.15s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "main > section.section > div.container > div.tab-menu > button.tab-menu-link",
+        "y": 2751,
+        "dur": "0.15s, 0.15s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "is-open"
+        ],
+        "el": "body > div.navbar > div.container > div.nav-inner > nav.nav-menu.is-open",
+        "y": 0
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "main > section.section > div.container > div.tab-menu > button.tab-menu-link.is-active",
+        "y": 2751
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "body > main > section.section > div.container > div.tab-pane.tab-pane--padded.is-active",
+        "y": 2751
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "main > section.section > div.container > div.tab-menu > button.tab-menu-link.is-active",
+        "y": 2751
+      },
+      {
+        "added": [
+          "is-active"
+        ],
+        "el": "body > main > section.section > div.container > div.tab-pane.tab-pane--padded.is-active",
+        "y": 2751
+      }
+    ]
+  }
+}

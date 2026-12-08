@@ -1,0 +1,1225 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-18T09:54:01.440Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/blog/patagonia-trek.html",
+  "at": "2026-11-18T05:33:44.426Z",
+  "docH": 13417
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek",
+  "at": "2026-11-18T09:54:01.322Z",
+  "docH": 13420
+ },
+ "results": [
+  {
+   "sel": ".grid-images .gallery-img=.grid-images .gallery-img",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.gallery-rows > div.grid-layout.grid-images > div.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 9390,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "a group of hikers moving together on a mountain trail — the ",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 9390,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:a group of hikers moving together on a m"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 9386,
+       "w": 328,
+       "h": 280
+      },
+      "eds": {
+       "x": 16,
+       "y": 9390,
+       "w": 328,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.gallery-rows > div.grid-layout.grid-images > div.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 9694,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "golden dorado caught on a fly-fishing expedition — patagonia",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 9694,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:golden dorado caught on a fly-fishing ex"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 9690,
+       "w": 328,
+       "h": 280
+      },
+      "eds": {
+       "x": 16,
+       "y": 9694,
+       "w": 328,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img"
+     },
+     "eds": {
+      "path": "div.gallery-rows > div.grid-layout.grid-images > div.gallery-img"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 9998,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      },
+      {
+       "role": "image",
+       "tag": "img",
+       "sel": "img",
+       "text": "the milky way blazing over dark still water — on the one cle",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 328,
+       "h": 280,
+       "absY": 9998,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(255, 255, 255)",
+       "bg": null,
+       "position": "static",
+       "key": "image:the milky way blazing over dark still wa"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 9994,
+       "w": 328,
+       "h": 280
+      },
+      "eds": {
+       "x": 16,
+       "y": 9998,
+       "w": 328,
+       "h": 280
+      },
+      "dx": 0,
+      "dy": 4,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 2,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grid-layout.grid-gap-lg > .article-card=.grid-layout.grid-gap-lg > .article-card",
+   "family": null,
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:mountain photography",
+       "role": "image",
+       "text": "mountain photography",
+       "edsText": "mountain photography",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:essay",
+       "role": "text",
+       "text": "essay",
+       "edsText": "essay",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 66,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 66,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:mountain photography",
+       "role": "heading",
+       "text": "mountain photography",
+       "edsText": "mountain photography",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44,
+        "sel": "h3#mountain-photography",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:the camera as creative tool and physical",
+       "role": "text",
+       "text": "the camera as creative tool and physical burden. alex r.'s l",
+       "edsText": "the camera as creative tool and physical burden. alex r.'s l",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 55
+       },
+       "eds": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 55,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 10789,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 10785,
+       "w": 328,
+       "h": 433
+      },
+      "eds": {
+       "x": 16,
+       "y": 10788,
+       "w": 328,
+       "h": 433
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:ultralight backpacking",
+       "role": "image",
+       "text": "ultralight backpacking",
+       "edsText": "ultralight backpacking",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:gear guide",
+       "role": "text",
+       "text": "gear guide",
+       "edsText": "gear guide",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 108,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 108,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:ultralight backpacking",
+       "role": "heading",
+       "text": "ultralight backpacking",
+       "edsText": "ultralight backpacking",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44,
+        "sel": "h3#ultralight-backpacking",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:what to cut, what to keep, and what the ",
+       "role": "text",
+       "text": "what to cut, what to keep, and what the ultralight obsession",
+       "edsText": "what to cut, what to keep, and what the ultralight obsession",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 55
+       },
+       "eds": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 55,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 11246,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 11242,
+       "w": 328,
+       "h": 433
+      },
+      "eds": {
+       "x": 16,
+       "y": 11245,
+       "w": 328,
+       "h": 433
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:desert survival guide",
+       "role": "image",
+       "text": "desert survival guide",
+       "edsText": "desert survival guide",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:desert",
+       "role": "text",
+       "text": "desert",
+       "edsText": "desert",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 74,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 74,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:desert survival guide",
+       "role": "heading",
+       "text": "desert survival guide",
+       "edsText": "desert survival guide",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44,
+        "sel": "h3#desert-survival-guide",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:from taylor b., after three weeks in the",
+       "role": "text",
+       "text": "from taylor b., after three weeks in the sonoran: the real l",
+       "edsText": "from taylor b., after three weeks in the sonoran: the real l",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 55
+       },
+       "eds": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 55,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 11703,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 11699,
+       "w": 328,
+       "h": 433
+      },
+      "eds": {
+       "x": 16,
+       "y": 11702,
+       "w": 328,
+       "h": 433
+      },
+      "dx": 0,
+      "dy": 3,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".blog-content .blog-gear-list > li=.blog-content ul > li",
+   "family": null,
+   "required": true,
+   "originMatches": 10,
+   "edsMatches": 10,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li"
+     },
+     "eds": {
+      "path": "div.blog-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7746,
+       "w": 304,
+       "h": 102
+      },
+      "eds": {
+       "x": 40,
+       "y": 7746,
+       "w": 304,
+       "h": 102
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li"
+     },
+     "eds": {
+      "path": "div.blog-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7857,
+       "w": 304,
+       "h": 77
+      },
+      "eds": {
+       "x": 40,
+       "y": 7857,
+       "w": 304,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li"
+     },
+     "eds": {
+      "path": "div.blog-content > ul > li"
+     },
+     "rows": [],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 40,
+       "y": 7942,
+       "w": 304,
+       "h": 77
+      },
+      "eds": {
+       "x": 40,
+       "y": 7942,
+       "w": 304,
+       "h": 77
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 0,
+      "within": 0,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".blog-content figure=.blog-content figure",
+   "family": null,
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.blog-article-container > div.blog-content.blog-content-body > figure"
+     },
+     "eds": {
+      "path": "div.article-body.block > div.blog-content > figure.blog-figure"
+     },
+     "rows": [
+      {
+       "key": "image:a tent under the milky way with mountain",
+       "role": "image",
+       "text": "a tent under the milky way with mountain scenery — one clear",
+       "edsText": "a tent under the milky way with mountain scenery — one clear",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 260
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 260,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:one clear night in nine days. the patago",
+       "role": "text",
+       "text": "one clear night in nine days. the patagonian sky has its own",
+       "edsText": "one clear night in nine days. the patagonian sky has its own",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 260,
+        "w": 360,
+        "h": 57
+       },
+       "eds": {
+        "x": 0,
+        "y": 260,
+        "w": 360,
+        "h": 57,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/400",
+        "eds": "14/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 260,
+       "absY": 5597,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 5597,
+       "w": 360,
+       "h": 317
+      },
+      "eds": {
+       "x": 0,
+       "y": 5597,
+       "w": 360,
+       "h": 317
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.blog-article-container > div.blog-content.blog-content-body > figure"
+     },
+     "eds": {
+      "path": "div.article-body.block > div.blog-content > figure.blog-figure"
+     },
+     "rows": [
+      {
+       "key": "image:vast mountain landscape with boreal fore",
+       "role": "image",
+       "text": "vast mountain landscape with boreal forest and tundra stretc",
+       "edsText": "vast mountain landscape with boreal forest and tundra stretc",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 260
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 360,
+        "h": 260,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/27/400"
+       }
+      },
+      {
+       "key": "text:the park is vast enough to swallow eight",
+       "role": "text",
+       "text": "the park is vast enough to swallow eighty thousand visitors ",
+       "edsText": "the park is vast enough to swallow eighty thousand visitors ",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 260,
+        "w": 360,
+        "h": 79
+       },
+       "eds": {
+        "x": 0,
+        "y": 260,
+        "w": 360,
+        "h": 79,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/22/400",
+        "eds": "14/22/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 0,
+       "y": 0,
+       "w": 360,
+       "h": 260,
+       "absY": 7286,
+       "hidden": false,
+       "fs": 16,
+       "lh": 27,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 0,
+       "y": 7286,
+       "w": 360,
+       "h": 339
+      },
+      "eds": {
+       "x": 0,
+       "y": 7286,
+       "w": 360,
+       "h": 339
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 2,
+      "within": 2,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 16,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

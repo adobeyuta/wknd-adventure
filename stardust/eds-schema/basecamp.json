@@ -1,0 +1,332 @@
+{
+ "source": "file:///workspace/c30aaaf6/stardust/prototypes/basecamp-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero-section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Start Here"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Your Basecamp."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "New to WKND Adventures? Pick an activity, find a route, and get moving. No prior experience required — just curiosity and decent footwear."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Browse Adventures",
+     "href": "adventures.html"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Read Field Notes",
+     "href": "field-notes.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Browse by Activity"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Climbing"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Water"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Cycling"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Hiking"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Winter"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "Why Cold Routes Demand Warm Minds"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Winter mountaineering primer"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Expedition"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "W Circuit, Patagonia"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "9 days, 115 km in Torres del Paine"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Climbing"
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "First Light on the Valley"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Yosemite beginner guide"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Water"
+    },
+    {
+     "role": "heading",
+     "order": 15,
+     "text": "Reading a River"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Wild swimming guide"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Surf"
+    },
+    {
+     "role": "heading",
+     "order": 18,
+     "text": "Lofoten Islands"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Arctic surf expedition, Norway"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Surf"
+    },
+    {
+     "role": "heading",
+     "order": 21,
+     "text": "Pavones & Playa Negra"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Costa Rica break guide"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Cycling"
+    },
+    {
+     "role": "heading",
+     "order": 24,
+     "text": "Galibier, Izoard, Telegraphe"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Six days through the High Alps by bike"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Essay"
+    },
+    {
+     "role": "heading",
+     "order": 27,
+     "text": "The Camera on Your Back"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Mountain photography guide"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Gear"
+    },
+    {
+     "role": "heading",
+     "order": 30,
+     "text": "Sub-10 lb: What to Cut"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Ultralight backpacking guide"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Expedition"
+    },
+    {
+     "role": "heading",
+     "order": 33,
+     "text": "W Circuit, Patagonia"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "9 days, 115 km"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Gear"
+    },
+    {
+     "role": "heading",
+     "order": 36,
+     "text": "Sub-10 lb: What to Cut"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "Ultralight backpacking guide"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Desert"
+    },
+    {
+     "role": "heading",
+     "order": 39,
+     "text": "48 Hours in the Sonoran"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "A field guide to desert survival"
+    }
+   ],
+   "imgCount": 12,
+   "editableTexts": 25,
+   "repeats": [
+    {
+     "unitSelector": "DIV.tab-pane",
+     "count": 4,
+     "unit": {
+      "headings": 3,
+      "ctas": 0,
+      "imgs": 3,
+      "textRuns": 9
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Common Questions"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "What skill level do I need?"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Most routes on WKND Adventures are graded for difficulty and include honest assessments of fitness requirements. Some are weekend walks. Some are serious alpine undertakings. Every route page tells you exactly what you're getting into — elevation gain, technical sections, gear requirements, and the fitness baseline we'd recommend. Start with anything tagged Beginner or Moderate and work from there."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "How do I pick my first route?"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Start with the Destinations section — it's organised by region, and every destination page links to every relevant route, gear guide, and field note we've published for that area. If you already know the activity you want, use the tabs above to browse by type. Read at least one full trip report before you commit. The conditions section alone will save you a bad weekend."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "What gear is essential for getting started?"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "That depends entirely on the activity. Our Gear section breaks it down by discipline — but the universal essentials are: proper footwear fitted to your activity, weather-appropriate layers, navigation (map, compass, or GPS), water, food, and a first aid kit. Don't overbuy. Rent or borrow before you invest. The gear guides include budget alternatives for everything."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Can I go solo?"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Yes, with caveats. Many of our routes are solo-friendly — well-marked trails, established campsites, reliable cell coverage. Others are emphatically not. Every route page includes a solo suitability note. If you're new to solo travel, start with popular routes in well-trafficked areas and leave a detailed itinerary with someone who'll notice if you don't check in."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq-item",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

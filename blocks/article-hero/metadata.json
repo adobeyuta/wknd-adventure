@@ -1,0 +1,20 @@
+{
+  "variantName": "article-hero",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Full-bleed photo lead of a blog story with eyebrow tag, title and author byline"
+  },
+  "contentPattern": {
+    "structure": "cover picture, optional eyebrow paragraph, story heading, author avatar, author name, date · read time"
+  },
+  "options": [
+    {
+      "class": "full",
+      "label": "Full height"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Full-bleed photo lead of a blog story with eyebrow tag, title and author byline.",
+  "reuseGuidance": "Reuse article-hero for source sections that match: full-bleed photo lead of a blog story with eyebrow tag, title and author byline."
+}

@@ -1,0 +1,77 @@
+unit-geometry @ 360px, tol 4px — https://wknd-adventures.com/adventures.html vs http://localhost:8791/adventures-html-proposed.html
+unit 1 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 16,2110 328×371 vs served 16,2110 328×371 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "winter mountaineering on steep snow " | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "winter" | 17,237 73×25 | 17,237 73×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "why cold routes demand warm minds" | 17,273 294×31 | 17,273 294×31 | 0 | 0 | 0 | 0 | ✓ |
+| text "winter mountaineering primer" | 17,328 294×18 | 17,328 294×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 16,2497 328×356 vs served 16,2497 328×356 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "w circuit patagonia" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "expedition" | 17,237 107×25 | 17,237 107×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "w circuit, patagonia" | 17,273 294×15 | 17,273 294×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "9 days, 115 km in torres del paine" | 17,313 294×18 | 17,313 294×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of article-card (required) .tab-pane.is-active .article-card=.tab-pane.is-active .article-card: origin 16,2869 328×356 vs served 16,2869 328×356 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "yosemite rock climbing" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "climbing" | 17,237 91×25 | 17,237 91×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "first light on the valley" | 17,273 294×15 | 17,273 294×15 | 0 | 0 | 0 | 0 | ✓ |
+| text "yosemite beginner guide" | 17,313 294×18 | 17,313 294×18 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 16,7193 328×491 vs served 16,7193 328×491 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "01" | 0,33 48×40 | 0,33 48×40 | 0 | 0 | 0 | 0 | ✓ |
+| heading "first ventures" | 72,33 256×53 | 72,33 256×53 | 0 | 0 | 0 | 0 | ✓ |
+| text "day hikes on waymarked trails, begin" | 72,98 256×346 | 72,98 256×346 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 16,7684 328×520 vs served 16,7684 328×520 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "02" | 0,33 48×40 | 0,33 48×40 | 0 | 0 | 0 | 0 | ✓ |
+| heading "building confidence" | 72,33 256×53 | 72,33 256×53 | 0 | 0 | 0 | 0 | ✓ |
+| text "multi-day routes with hut or wild ca" | 72,98 256×374 | 72,98 256×374 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of editorial-index-item (required) .editorial-index-item=.editorial-index-item: origin 16,8204 328×521 vs served 16,8204 328×521 → Δx 0 Δy 0 Δw 0 Δh 0; 3 elements: 3 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "03" | 0,33 48×40 | 0,33 48×40 | 0 | 0 | 0 | 0 | ✓ |
+| heading "technical terrain" | 72,33 256×53 | 72,33 256×53 | 0 | 0 | 0 | 0 | ✓ |
+| text "alpine ridge routes with mixed scram" | 72,98 256×374 | 72,98 256×374 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of recent-report-card (required) .grid-layout.grid-gap-lg > .article-card=.grid-layout.grid-gap-lg > .article-card: origin 16,5572 328×469 vs served 16,5572 328×469 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "torres del paine massif under dramat" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "americas" | 17,237 94×25 | 17,237 94×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "w circuit: 9 days, 115 km" | 17,285 294×44 | 17,285 294×44 | 0 | 0 | 0 | 0 | ✓ |
+| text "a full account of the w circuit in t" | 17,353 294×91 | 17,353 294×91 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of recent-report-card (required) .grid-layout.grid-gap-lg > .article-card=.grid-layout.grid-gap-lg > .article-card: origin 16,6065 328×473 vs served 16,6065 328×473 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "cold atlantic swell, lofoten islands" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "europe" | 17,237 77×25 | 17,237 77×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "lofoten islands: arctic surfing and " | 17,285 294×66 | 17,285 294×66 | 0 | 0 | 0 | 0 | ✓ |
+| text "seven days surfing between the lofot" | 17,375 294×73 | 17,375 294×73 | 0 | 0 | 0 | 0 | ✓ |
+unit 3 of recent-report-card (required) .grid-layout.grid-gap-lg > .article-card=.grid-layout.grid-gap-lg > .article-card: origin 16,6562 328×473 vs served 16,6562 328×473 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| image "alpine cycling through the high pass" | 1,1 326×204 | 1,1 326×204 | 0 | 0 | 0 | 0 | ✓ |
+| text "europe" | 17,237 77×25 | 17,237 77×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "six days through the high alps by bi" | 17,285 294×66 | 17,285 294×66 | 0 | 0 | 0 | 0 | ✓ |
+| text "stelvio, gavia, mortirolo, gavia aga" | 17,375 294×73 | 17,375 294×73 | 0 | 0 | 0 | 0 | ✓ |
+unit 1 of hub-card (required) .grid-layout--2col > .card=.grid-layout--2col > .card: origin 16,8853 328×336 vs served 16,8853 328×336 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "going further?" | 25,25 144×25 | 25,25 144×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "expeditions" | 25,78 278×24 | 25,78 278×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "our signature multi-day journeys. pa" | 25,126 278×115 | 25,126 278×115 | 0 | 0 | 0 | 0 | ✓ |
+| link "explore expeditions" | 25,269 278×42 | 25,269 278×42 | 0 | 0 | 0 | 0 | ✓ |
+unit 2 of hub-card (required) .grid-layout--2col > .card=.grid-layout--2col > .card: origin 16,9213 328×336 vs served 16,9213 328×336 → Δx 0 Δy 0 Δw 0 Δh 0; 4 elements: 4 within 4px, 0 off, 0 hidden, 0 missing, 0 extra
+| element | origin x,y w×h | served x,y w×h | Δx | Δy | Δw | Δh | |
+|---|---|---|---|---|---|---|---|
+| text "essays from the field" | 25,25 207×25 | 25,25 207×25 | 0 | 0 | 0 | 0 | ✓ |
+| heading "field notes" | 25,78 278×24 | 25,78 278×24 | 0 | 0 | 0 | 0 | ✓ |
+| text "slower stories. photography, essays," | 25,126 278×115 | 25,126 278×115 | 0 | 0 | 0 | 0 | ✓ |
+| link "read field notes" | 25,269 278×42 | 25,269 278×42 | 0 | 0 | 0 | 0 | ✓ |
+Units: 11 compared; elements within 41, off 0, hidden 0, missing 0 → PASS
+json → stardust/replica/gates/adventures-html-360/units-iter1.json

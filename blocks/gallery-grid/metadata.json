@@ -1,0 +1,24 @@
+{
+  "variantName": "gallery-grid",
+  "baseBlock": "custom",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "purpose": "Photo gallery: optional heading and more link, three-up image rows and full-width wide images"
+  },
+  "contentPattern": {
+    "structure": "optional heading row (heading, optional link), then image rows: two or more pictures = grid row, one picture = wide image"
+  },
+  "options": [
+    {
+      "class": "two",
+      "label": "Two columns"
+    },
+    {
+      "class": "four",
+      "label": "Four columns"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Photo gallery: optional heading and more link, three-up image rows and full-width wide images.",
+  "reuseGuidance": "Reuse gallery-grid for source sections that match: photo gallery: optional heading and more link, three-up image rows and full-width wide images."
+}

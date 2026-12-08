@@ -1,0 +1,6 @@
+/* adventures-html (listing / section hub) archetype — page-scoped rules only.
+   Every module on this page (full hero, accent intro band, featured article,
+   activity tabs + article cards, narrow long-form copy, recent-report cards,
+   editorial index + 2-col cards, inverse CTA band) is a canon module.
+   `.tab-container--wide` and `.button-label` carry no rules in the source CSS.
+   No page-only rules needed. */

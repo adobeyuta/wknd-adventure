@@ -1,0 +1,336 @@
+{
+  "source": "file:///workspace/c30aaaf6/stardust/prototypes/about-html-proposed.html",
+  "width": 1280,
+  "profile": "eds",
+  "sections": [
+    {
+      "section": "hero",
+      "items": [
+        {
+          "role": "body",
+          "order": 0,
+          "text": "About"
+        },
+        {
+          "role": "heading",
+          "order": 1,
+          "text": "About WKND"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "We are a small editorial team that goes to wild places and writes honestly about what we find."
+        },
+        {
+          "role": "cta",
+          "order": 3,
+          "text": "Our Work",
+          "href": "#work"
+        }
+      ],
+      "imgCount": 1,
+      "editableTexts": 3,
+      "repeats": [],
+      "protoSection": "hero-section"
+    },
+    {
+      "section": "story-split",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "How it started"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "WKND Adventures started as a weekly email from the trail in 2019 — Jordan writing field dispatches to forty friends who'd asked to stay in the loop. No website, no brand, no plan. Just honest writing from wherever Jordan happened to be that week. As more contributors joined — Alex for photography, Morgan for water routes, Taylor for gear deep-dives — the email became a proper publication. More voices, better photography, deeper coverage. The format changed; the editorial principle didn't. We are still independently run, still editor-owned, still answerable only to the people who read us. No brand deals, no affiliate links, no algorithmic content strategy. What you read here is what we actually think."
+        }
+      ],
+      "imgCount": 1,
+      "editableTexts": 2,
+      "repeats": [],
+      "protoSection": "section"
+    },
+    {
+      "section": "value-cards",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "What we believe"
+        },
+        {
+          "role": "heading",
+          "order": 1,
+          "text": "Authenticity"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "We publish the hard days, not just the summits. The bad weather, the route that didn't go, the gear that failed. Adventure is honest or it isn't adventure."
+        },
+        {
+          "role": "heading",
+          "order": 3,
+          "text": "Access"
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Adventure should be for everyone, not just the equipped. We write for beginners and veterans alike, and we fight for the kind of public access that makes it possible to get out at all."
+        },
+        {
+          "role": "heading",
+          "order": 5,
+          "text": "Accountability"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "We follow our own wild ethics on every trip, no exceptions. If we write about a place, we are responsible for how we left it."
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 7,
+      "repeats": [
+        {
+          "unitSelector": "DIV.card",
+          "count": 3,
+          "unit": {
+            "headings": 1,
+            "ctas": 0,
+            "imgs": 0,
+            "textRuns": 2
+          },
+          "uniform": true
+        }
+      ],
+      "protoSection": "section"
+    },
+    {
+      "section": "team-tabs",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "The team"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Jordan"
+        },
+        {
+          "role": "body",
+          "order": 2,
+          "text": "Alex"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "Morgan"
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Taylor"
+        },
+        {
+          "role": "body",
+          "order": 5,
+          "text": "Jordan M."
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "Jordan is the founder and editor of WKND Adventures. A climber for twenty years, Jordan has been guiding in Yosemite since 2015 and has completed routes on every major face in the valley. The Patagonia piece was Jordan's most personal article to date — a two-year ambition, finally realised in the shoulder season. Day-to-day, Jordan runs route research, commissions stories, and writes the weekly dispatch that goes to subscribers every Friday from wherever the trail leads."
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "Jordan still reads most reader pitches, fusses over safety wording in anything technical, and won't let a route go live until someone on the team has actually touched the trail or the rock. Off the clock you'll find Jordan on low-key valley circuits, insisting they count as recovery."
+        },
+        {
+          "role": "body",
+          "order": 8,
+          "text": "Alex R."
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "Photographer & Cyclist"
+        },
+        {
+          "role": "body",
+          "order": 10,
+          "text": "Alex is the lead photographer and cycling correspondent for WKND Adventures. He has shot three major expeditions for the publication — Patagonia, Lofoten, and the Alps — and has a philosophy about camera gear that is either brilliant or maddening, depending on who you ask. Alpine Cycling was Alex's idea: a route he'd been planning for four years before finally committing. The resulting article is one of our most-read pieces, and the photographs are why."
+        },
+        {
+          "role": "body",
+          "order": 11,
+          "text": "In the field he packs like a one-person production crew — lenses where others store socks, a tripod in the pack, batteries everywhere. He has been known to hike an extra three kilometres to catch light on a particular col. We've stopped asking if it's worth it, because his answer is always yes, and the photographs always prove him right."
+        },
+        {
+          "role": "body",
+          "order": 12,
+          "text": "Morgan L."
+        },
+        {
+          "role": "body",
+          "order": 13,
+          "text": "Water Editor"
+        },
+        {
+          "role": "body",
+          "order": 14,
+          "text": "Morgan is the water editor at WKND Adventures: cold-water surfer, wild swim advocate, expedition kayaker, and the first person we call when a route involves a shoreline. She has written the most detailed water-access pieces in the archive — permission frameworks, tide calculations, hazard assessments — because she believes that good information about cold water saves lives."
+        },
+        {
+          "role": "body",
+          "order": 15,
+          "text": "When a shoreline is technically public but practically hostile, Morgan is the one who figures out how to make it actually accessible. She has mapped access routes for every major UK wild swimming destination, consulted on water safety for three guided expeditions, and has the rare distinction of having attempted three different M-classified rock routes before breakfast and somehow made all of them."
+        },
+        {
+          "role": "body",
+          "order": 16,
+          "text": "Taylor B."
+        },
+        {
+          "role": "body",
+          "order": 17,
+          "text": "Gear Editor"
+        },
+        {
+          "role": "body",
+          "order": 18,
+          "text": "Taylor is the gear editor — an ultralight obsessive, desert rat, and the only person on the team who has submitted serious rock in February. Taylor's gear reviews are legendary for their specificity: weight counts, failure modes matter, and the question \"would you take it on a real trip?\" is the only one that matters. Serious kit reviews here are built on failures as much as wins — if it didn't misfire in the actual conditions described in the article, the review doesn't run."
+        },
+        {
+          "role": "body",
+          "order": 19,
+          "text": "Taylor has completed the most desert expeditions of anyone on the team, which is why desert routes get the deepest coverage. In the high mountains, Taylor's ultralight philosophy meets its match, which is exactly why the contradiction exists in the archive: sometimes weight matters more than comfort. Taylor's job is to describe exactly when and why, and to test enough that those assertions are bulletproof."
+        }
+      ],
+      "imgCount": 4,
+      "editableTexts": 16,
+      "repeats": [
+        {
+          "unitSelector": "DIV.tab-pane",
+          "count": 4,
+          "unit": {
+            "headings": 0,
+            "ctas": 0,
+            "imgs": 1,
+            "textRuns": 3
+          },
+          "uniform": false
+        }
+      ],
+      "protoSection": "section"
+    },
+    {
+      "section": "article-cards",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "From Our Editors"
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "Essay"
+        },
+        {
+          "role": "heading",
+          "order": 2,
+          "text": "Mountain Photography"
+        },
+        {
+          "role": "body",
+          "order": 3,
+          "text": "The camera as creative tool and physical burden. Alex R.'s landmark essay on shooting in the high mountains."
+        },
+        {
+          "role": "body",
+          "order": 4,
+          "text": "Gear Guide"
+        },
+        {
+          "role": "heading",
+          "order": 5,
+          "text": "Ultralight Backpacking"
+        },
+        {
+          "role": "body",
+          "order": 6,
+          "text": "What to cut, what to keep, and what the ultralight obsession reveals about how we think about wilderness."
+        },
+        {
+          "role": "body",
+          "order": 7,
+          "text": "Desert"
+        },
+        {
+          "role": "heading",
+          "order": 8,
+          "text": "Desert Survival Guide"
+        },
+        {
+          "role": "body",
+          "order": 9,
+          "text": "From Taylor B., after three weeks in the Sonoran: the real lessons from moving through extreme heat."
+        }
+      ],
+      "imgCount": 3,
+      "editableTexts": 7,
+      "repeats": [
+        {
+          "unitSelector": "A.article-card",
+          "count": 3,
+          "unit": {
+            "headings": 1,
+            "ctas": 0,
+            "imgs": 1,
+            "textRuns": 3
+          },
+          "uniform": true
+        }
+      ],
+      "protoSection": "section"
+    },
+    {
+      "section": "cta-band",
+      "items": [
+        {
+          "role": "heading",
+          "order": 0,
+          "text": "Your adventure belongs here too."
+        },
+        {
+          "role": "body",
+          "order": 1,
+          "text": "WKND Adventures publishes one reader story per month."
+        },
+        {
+          "role": "cta",
+          "order": 2,
+          "text": "Community",
+          "href": "community.html"
+        },
+        {
+          "role": "cta",
+          "order": 3,
+          "text": "Submit a Story",
+          "href": "community.html"
+        }
+      ],
+      "imgCount": 0,
+      "editableTexts": 2,
+      "repeats": [],
+      "protoSection": "section"
+    }
+  ],
+  "note": "block-bearing sections only (qa-gate matches schema sections to page blocks by order)"
+}

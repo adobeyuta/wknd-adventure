@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://wknd-adventures.com/expeditions.html",
+  "width": 360,
+  "vh": 900,
+  "height": 13590,
+  "chunks": 16,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-18T09:41:53.361Z"
+}

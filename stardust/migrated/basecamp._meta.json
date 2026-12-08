@@ -1,0 +1,78 @@
+{
+  "slug": "basecamp-html",
+  "type": "listing",
+  "renderBranch": "A'",
+  "template": "adventures-html",
+  "modules": [
+    "hero",
+    "ticker",
+    "activity-tabs",
+    "faq",
+    "header",
+    "footer"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-section",
+    "ticker-strip",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": "cb928705f37b",
+    "css": "d1dc78b3dd45"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Basecamp — WKND Adventures",
+    "description": "Your starting point for WKND Adventures. Pick an activity, find a route, and get moving — no prior experience required.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Basecamp — WKND Adventures",
+    "description": "Your starting point for WKND Adventures. Pick an activity, find a route, and get moving — no prior experience required.",
+    "url": "https://wknd-adventures.com/basecamp.html"
+  },
+  "migratedAt": "2026-11-18T07:24:21Z",
+  "designMdSha": "93385d49f594",
+  "designJsonSha": "3bfd9ecd7ba1",
+  "sourceCurrentSha": "0db158a283ee",
+  "sourceProposedSha": "ffa86cadc98a",
+  "fidelityTier": "sibling",
+  "archetypeSource": "adventures-html",
+  "archetypeSha": "5d4e41c6a053",
+  "variants": [
+    "hero-full faq-narrow"
+  ],
+  "gatesPassed": [
+    "variance-probe",
+    "content-count",
+    "content-fidelity",
+    "pixel-gate-1440",
+    "pixel-gate-360",
+    "delivery-lint",
+    "media-reconcile"
+  ],
+  "gateEvidence": {
+    "variance-probe": "sibling-variance 1440 vs adventures.html, 9 archetype probes; deltas budgeted as block variant classes (stardust/.work/rollout/cluster-listing/variance-1440.json)",
+    "content-count": "content-diff file capture vs migrated: looks-same 0 / nothing-lost 0 (.work/rollout/cluster-listing/cdiff-basecamp.txt)",
+    "content-fidelity": "structural clone of capture <main>, strings verbatim; content-diff 0/0",
+    "pixel-gate-1440": "gate-all --only published preview: 0.27 Δh 0, clip 0, presence 0 (row FAIL (fonts) only — queued fallback-face request) (cl-gate1440b.log)",
+    "pixel-gate-360": "gate-all --only published preview: 0.19 Δh 0, clip 0, presence 0 (row FAIL (fonts) only) (cl-gate360.log)",
+    "delivery-lint": "delivery-lint 0 P0 / 0 P1 (content/basecamp.html)",
+    "media-reconcile": "media-reconcile: all hosted, in media ledger; plain.html 0 about:error"
+  },
+  "contentDeviations": [],
+  "assetsBundled": 15,
+  "missingAssets": [],
+  "brokenInternalLinks": [],
+  "outputPath": "basecamp.html",
+  "outputPathDefault": null,
+  "sidecar": "basecamp._meta.json",
+  "driverVersion": "1"
+}

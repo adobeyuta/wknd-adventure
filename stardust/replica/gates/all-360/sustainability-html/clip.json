@@ -1,0 +1,47 @@
+{
+ "url": "https://main--c30aaaf6--aemcoder.aem.page/sustainability",
+ "at": "2026-11-18T09:51:50.066Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 1,
+  "offPage": 0,
+  "textNodes": 69,
+  "controls": 24,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": null,
+   "path": "div.cta-band.block > div.button-group.button-group-centered > p.button-wrapper > a.button.primary",
+   "text": "download our wild ethics field card",
+   "cutMin": 38,
+   "cutMax": 38
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 0,
+   "textNodes": 71,
+   "controls": 26,
+   "total": 0
+  }
+ }
+}

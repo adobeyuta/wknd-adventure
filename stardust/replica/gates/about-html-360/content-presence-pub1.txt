@@ -1,0 +1,28 @@
+content-presence @ 360px (chrome) — origin https://wknd-adventures.com/about.html (docH 11394, 76 items, HTTP 200) vs served https://main--c30aaaf6--aemcoder.aem.page/about (docH 11394, 74 items, HTTP 200)
+scope: main#main-content vs main (header/footer left to the chrome crop gate; --chrome to include)
+| band | heading | links O/E (+hidden) | buttons O/E (+hidden) | text O/E | images O/E | findings |
+|---|---|---|---|---|---|---|
+| 0 | (top) | 0/0 | 0/0 | 1/1 | 1/1 | - |
+| 1 | about wknd | 1/1 | 0/0 | 1/1 | 0/0 | - |
+| 2 | no brand deals. no desk research. no sho | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 3 | how it started | 0/0 | 0/0 | 1/1 | 1/1 | - |
+| 4 | what we believe | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 5 | authenticity | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 6 | access | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 7 | accountability | 0/0 | 0/0 | 1/1 | 0/0 | - |
+| 8 | the team | 0/0 | 4/0 | 3/3 | 1/1 | MISSING BUTTON |
+| 9 | the editorial standard | 0/0 | 0/0 | 5/5 | 1/1 | - |
+| 10 | how we fund our work | 0/0 | 0/0 | 3/3 | 0/0 | - |
+| 11 | from our editors | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 12 | mountain photography | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 13 | ultralight backpacking | 1/1 | 0/0 | 0/0 | 1/1 | - |
+| 14 | desert survival guide | 0/0 | 0/0 | 0/0 | 0/0 | - |
+| 15 | your adventure belongs here too. | 2/2 | 0/0 | 1/1 | 0/0 | - |
+  🟠 MISSING BUTTON: "jordan" in band "the team" (origin y 3181) not on the served page
+  🟠 MISSING BUTTON: "alex" in band "the team" (origin y 3181) not on the served page
+  🟠 MISSING BUTTON: "morgan" in band "the team" (origin y 3181) not on the served page
+  🟠 MISSING BUTTON: "taylor" in band "the team" (origin y 3181) not on the served page
+Content: MISSING 0 (headings 0, links 0) / HIDDEN 0 (headings 0, links 0) / control-state 0 / buttons missing 4 hidden 0 / moved 0 extra 0 / count deltas 0
+Findings: 4 (0 structural 🔴)
+Clipped (served side): 0 — origin side 0
+json → stardust/replica/gates/about-html-360/content-presence-pub1.json

@@ -1,0 +1,607 @@
+{
+  "_provenance": {
+    "writtenBy": "gate-all.mjs",
+    "writtenAt": "2026-11-18T07:45:46.387Z",
+    "stage": "published",
+    "breakpoint": 360,
+    "threshold": 10,
+    "heightTolerance": 0.05,
+    "clipMax": 0,
+    "unitTol": 4,
+    "criteria": {
+      "pixel": true,
+      "height": true,
+      "clip": true,
+      "content": true
+    },
+    "verdict": "overlap pixel % ≤ 10 AND |Δh| ≤ 5% of origin height AND clipped ≤ 0 (+ documented allowance) AND content MISSING + HIDDEN links/headings = 0",
+    "origin": "https://wknd-adventures.com",
+    "eds": "https://main--c30aaaf6--aemcoder.aem.page",
+    "edsHostOverride": "https://main--c30aaaf6--aemcoder.aem.page",
+    "only": [
+      "blog-kayaking-norway-html",
+      "blog-alpine-cycling-html",
+      "blog-mountain-photography-html",
+      "blog-ultralight-backpacking-html",
+      "blog-winter-mountaineering-html",
+      "blog-yosemite-rock-climbing-html",
+      "blog-wild-swimming-guide-html",
+      "blog-surfing-costa-rica-html",
+      "blog-desert-survival-guide-html"
+    ]
+  },
+  "totals": {
+    "pages": 9,
+    "pass": 0,
+    "pixelOnlyPass": 9,
+    "overridePass": 0,
+    "fail": 9,
+    "error": 0,
+    "failPixel": 0,
+    "failHeight": 0,
+    "failClip": 0,
+    "failContent": 0,
+    "failUnits": 0,
+    "fontsNotLoaded": 9,
+    "fontChecksSkipped": 0,
+    "contentNA": 0,
+    "asymmetricOrigins": 0,
+    "degradedTier": 0,
+    "passWithOverrides": 0
+  },
+  "rows": [
+    {
+      "slug": "blog-kayaking-norway-html",
+      "path": "/blog/kayaking-norway",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.33,
+      "textPct": 1.11,
+      "heightDelta": -3,
+      "originH": 14926,
+      "edsH": 14929,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [
+        "11500-12000:16.2%",
+        "12000-12500:15.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blog-alpine-cycling-html",
+      "path": "/blog/alpine-cycling",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.72,
+      "textPct": 1.65,
+      "heightDelta": -3,
+      "originH": 12001,
+      "edsH": 12004,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [
+        "8000-8500:23.8%",
+        "9000-9500:20.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blog-mountain-photography-html",
+      "path": "/blog/mountain-photography",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 4.06,
+      "textPct": 1.78,
+      "heightDelta": -3,
+      "originH": 12627,
+      "edsH": 12630,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [
+        "8500-9000:25.6%",
+        "9000-9500:26.1%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blog-ultralight-backpacking-html",
+      "path": "/blog/ultralight-backpacking",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.9,
+      "textPct": 1.67,
+      "heightDelta": -3,
+      "originH": 13136,
+      "edsH": 13139,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [
+        "9000-9500:26.5%",
+        "9500-10000:25.7%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blog-winter-mountaineering-html",
+      "path": "/blog/winter-mountaineering",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 2.36,
+      "textPct": 1.36,
+      "heightDelta": -3,
+      "originH": 15210,
+      "edsH": 15213,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [],
+      "error": null
+    },
+    {
+      "slug": "blog-yosemite-rock-climbing-html",
+      "path": "/blog/yosemite-rock-climbing",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.35,
+      "textPct": 1.28,
+      "heightDelta": -3,
+      "originH": 13626,
+      "edsH": 13629,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [
+        "9500-10000:26.3%",
+        "10000-10500:17.5%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blog-wild-swimming-guide-html",
+      "path": "/blog/wild-swimming-guide",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.46,
+      "textPct": 1.78,
+      "heightDelta": -3,
+      "originH": 12742,
+      "edsH": 12745,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [
+        "9000-9500:22.9%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blog-surfing-costa-rica-html",
+      "path": "/blog/surfing-costa-rica",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.66,
+      "textPct": 1.39,
+      "heightDelta": -3,
+      "originH": 12583,
+      "edsH": 12586,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [
+        "9500-10000:30%"
+      ],
+      "error": null
+    },
+    {
+      "slug": "blog-desert-survival-guide-html",
+      "path": "/blog/desert-survival-guide",
+      "origin": "stitch-live",
+      "originAsymmetric": false,
+      "eds": "stitch-live",
+      "pct": 3.7,
+      "textPct": 1.66,
+      "heightDelta": -3,
+      "originH": 13471,
+      "edsH": 13474,
+      "pixelPass": true,
+      "heightPass": true,
+      "clipped": 0,
+      "clipPass": true,
+      "clipAllowance": 0,
+      "contentPass": true,
+      "contentNA": null,
+      "unitPass": null,
+      "pixelOnlyPass": true,
+      "pass": false,
+      "failing": [
+        "fonts"
+      ],
+      "unwaived": [
+        "fonts"
+      ],
+      "passWithOverride": false,
+      "fontsNotLoaded": [
+        "instrument-sans-fallback",
+        "syncopate-fallback"
+      ],
+      "fontChecksSkipped": [],
+      "reasons": [
+        "font-not-loaded:instrument-sans-fallback",
+        "font-not-loaded:syncopate-fallback"
+      ],
+      "clipGroups": [],
+      "clipAllowReason": null,
+      "content": {
+        "missing": 0,
+        "hidden": 0,
+        "controlState": 0,
+        "missingButtons": 0,
+        "hiddenButtons": 0,
+        "findings": 0,
+        "variable": []
+      },
+      "units": null,
+      "unitsRequired": false,
+      "unitsError": null,
+      "browser": "chrome",
+      "override": null,
+      "masked": false,
+      "maskedRows": 0,
+      "maskReason": null,
+      "hotBands": [
+        "9500-10000:17.5%",
+        "10000-10500:24.6%"
+      ],
+      "error": null
+    }
+  ]
+}

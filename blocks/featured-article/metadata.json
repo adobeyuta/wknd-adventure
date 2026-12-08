@@ -1,0 +1,15 @@
+{
+  "variantName": "featured-article",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Image beside a tagged lead story with a footer CTA button"
+  },
+  "contentPattern": {
+    "structure": "one picture (optionally linked), optional tag paragraph, heading, copy paragraphs, CTA links"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Image beside a tagged lead story with a footer CTA button.",
+  "reuseGuidance": "Reuse featured-article for source sections that match: image beside a tagged lead story with a footer cta button."
+}

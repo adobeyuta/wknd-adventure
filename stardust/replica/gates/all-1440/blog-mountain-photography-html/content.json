@@ -1,0 +1,5296 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T09:11:14.646Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/blog/mountain-photography.html",
+  "at": "2026-11-18T09:10:52.345Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7548,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 24,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 496,
+    "text": "a figure on a mountain summit at golden hour, arms open to t",
+    "file": "adobestock-277768563"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > span.tag",
+    "x": 144,
+    "y": 141,
+    "w": 177,
+    "h": 25,
+    "text": "Essay · Field Notes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 144,
+    "y": 182,
+    "w": 1152,
+    "h": 185,
+    "level": 1,
+    "text": "the camera on your back: a practical and philosophical guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div.avatar > img",
+    "x": 144,
+    "y": 403,
+    "w": 80,
+    "h": 80,
+    "text": "alex r.",
+    "file": "ian-provo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-name",
+    "x": 236,
+    "y": 419,
+    "w": 196,
+    "h": 26,
+    "text": "Alex R."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-meta",
+    "x": 236,
+    "y": 445,
+    "w": 196,
+    "h": 22,
+    "text": "September 2025 · 8 min read"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 667,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "why i almost left the camera"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 767,
+    "w": 720,
+    "h": 136,
+    "text": "The day I nearly left the camera behind was on the Col du Galibier, day two of t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 919,
+    "w": 720,
+    "h": 136,
+    "text": "I took it. I have never once, at the end of a trip, regretted bringing the camer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 1103,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what i carry and why"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1159,
+    "w": 720,
+    "h": 82,
+    "text": "The system I've settled on after six years of iteration: a Sony A7C II with the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1257,
+    "w": 720,
+    "h": 163,
+    "text": "The argument for a versatile zoom (24-105mm, say) is range and flexibility. You "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1436,
+    "w": 720,
+    "h": 109,
+    "text": "The Peak Design clip system attaches to a pack strap and keeps the camera body a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 1593,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "the patient hour"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1649,
+    "w": 720,
+    "h": 163,
+    "text": "I learned about light patience from a landscape photographer I met in the Lofote"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1828,
+    "w": 720,
+    "h": 54,
+    "text": "He got his shot on the third evening. I know because I was nearby, and the light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > blockquote > p",
+    "x": 388,
+    "y": 1914,
+    "w": 692,
+    "h": 27,
+    "text": "\"A photograph taken at the cost of the experience is a bad trade. Most of the ti"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1973,
+    "w": 720,
+    "h": 109,
+    "text": "The discipline of doing nothing — of waiting for light, sitting with a compositi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2130,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "what the photograph costs you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2230,
+    "w": 720,
+    "h": 136,
+    "text": "The trade-off is real. The moment you raise a camera, you step slightly outside "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2382,
+    "w": 720,
+    "h": 136,
+    "text": "The formula I use now, imperfectly: if the experience is primarily visual and st"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2566,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "technical failures you will have in the field"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2666,
+    "w": 720,
+    "h": 163,
+    "text": "Cameras fail in cold, in wet, and when you need them most. I've experienced all "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2845,
+    "w": 720,
+    "h": 190,
+    "text": "The protocol that now prevents this: keep the camera in the bag when moving betw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3051,
+    "w": 720,
+    "h": 109,
+    "text": "Lens condensation on the front element is the other common failure. The fix is a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > img.gallery-img--wide",
+    "x": 0,
+    "y": 3208,
+    "w": 1440,
+    "h": 520,
+    "text": "alpine mountain landscape at sunset in the coast mountains, ",
+    "file": "adobestock-257501643"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > figcaption",
+    "x": 336,
+    "y": 3728,
+    "w": 768,
+    "h": 34,
+    "text": "The eleven-minute window. You wait three evenings for it and it goes faster than"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 3811,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "post-processing as part of the field system"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3955,
+    "w": 720,
+    "h": 136,
+    "text": "Editing in the field is not a luxury. It is information. Reviewing images in the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4107,
+    "w": 720,
+    "h": 163,
+    "text": "I shoot RAW exclusively in the field because I have made the mistake of shooting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4286,
+    "w": 720,
+    "h": 136,
+    "text": "Backup in the field is one more piece the gear lists rarely include: copy your m"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 4470,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4526,
+    "w": 696,
+    "h": 51,
+    "text": "Full-frame mirrorless body (compact form factor) — weather-sealed but not waterp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4585,
+    "w": 696,
+    "h": 51,
+    "text": "20mm f/1.8 prime lens — primary lens for landscape, low-light, and wide environm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4644,
+    "w": 696,
+    "h": 51,
+    "text": "85mm f/1.8 prime — wildlife, compressed landscapes, people in terrain; deployed "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4703,
+    "w": 696,
+    "h": 51,
+    "text": "Camera clip system mounted to pack strap — body accessible in under three second"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4762,
+    "w": 696,
+    "h": 26,
+    "text": "Three batteries per body — one in camera, one in jacket pocket, one charging in "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4796,
+    "w": 696,
+    "h": 26,
+    "text": "128GB memory cards × 3 — one active, two backup in waterproof card case"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4830,
+    "w": 696,
+    "h": 26,
+    "text": "Portable SSD (500GB, bus-powered) — nightly card backup, 160g including cable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4863,
+    "w": 696,
+    "h": 26,
+    "text": "Microfibre cloths × 3 in sealed ziplock bags — never leave camp without one acce"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4897,
+    "w": 696,
+    "h": 51,
+    "text": "Compact flexible tripod — for long exposures and self-portraits; heavier ball-he"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4956,
+    "w": 696,
+    "h": 26,
+    "text": "UV filter for each lens — protects front element, easy to wipe and replace"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div > h3.h3-heading.utility-margin-bottom-md",
+    "x": 144,
+    "y": 5126,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5208,
+    "w": 344,
+    "h": 26,
+    "text": "Sony A7C II + 20mm f/1.8 prime"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5242,
+    "w": 344,
+    "h": 26,
+    "text": "85mm f/1.8 portrait lens"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5275,
+    "w": 344,
+    "h": 26,
+    "text": "Peak Design clip system"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5309,
+    "w": 344,
+    "h": 26,
+    "text": "2× batteries + compact charger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5342,
+    "w": 344,
+    "h": 26,
+    "text": "Memory cards × 4 (redundancy)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5376,
+    "w": 344,
+    "h": 26,
+    "text": "Microfibre cloth"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5409,
+    "w": 344,
+    "h": 26,
+    "text": "Small Joby GorillaPod"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > p.pull-quote-body",
+    "x": 564,
+    "y": 5233,
+    "w": 732,
+    "h": 56,
+    "text": "\"The camera fogged over and the light went. That twenty-minute window taught me "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > cite.pull-quote-attribution",
+    "x": 564,
+    "y": 5318,
+    "w": 250,
+    "h": 11,
+    "text": "— Alex R., Lofoten Islands"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 5571,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > a.text-button",
+    "x": 1161,
+    "y": 5589,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 144,
+    "y": 5659,
+    "w": 368,
+    "h": 280,
+    "text": "mont blanc and its glaciers from chamonix — the mountain tha",
+    "file": "adobestock-75620750"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 536,
+    "y": 5659,
+    "w": 368,
+    "h": 280,
+    "text": "concepcion volcano, nicaragua, from the air — aerial geology",
+    "file": "adobestock-113485796"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 928,
+    "y": 5659,
+    "w": 368,
+    "h": 280,
+    "text": "an athletic couple climbs rocky terrain to the base of a wat",
+    "file": "adobestock-166394648"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-margin-top-lg > img.gallery-img.gallery-img--wide",
+    "x": 144,
+    "y": 5963,
+    "w": 1152,
+    "h": 360,
+    "text": "alpinist ascending mont blanc — the kind of frame you wait h",
+    "file": "adobestock-291339093"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 6451,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 144,
+    "y": 6527,
+    "w": 368,
+    "h": 498,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 145,
+    "y": 6528,
+    "w": 366,
+    "h": 229,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "adobestock-231698835"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 161,
+    "y": 6837,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 536,
+    "y": 6527,
+    "w": 368,
+    "h": 498,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 537,
+    "y": 6528,
+    "w": 366,
+    "h": 229,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "surfer-wave-02"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 553,
+    "y": 6837,
+    "w": 334,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 928,
+    "y": 6527,
+    "w": 368,
+    "h": 498,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 929,
+    "y": 6528,
+    "w": 366,
+    "h": 229,
+    "text": "alpine cycling through the high passes",
+    "file": "adobestock-261097343"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 945,
+    "y": 6837,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 184,
+    "y": 7159,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 7205,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 440,
+    "y": 7157,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7189,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7227,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7265,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7304,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7342,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 736,
+    "y": 7157,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7189,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7227,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7265,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7304,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7342,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 1032,
+    "y": 7157,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7189,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7227,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7265,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7304,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7342,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 7462,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 1115,
+    "y": 7462,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 91,
+    "controls": 25,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/blog/mountain-photography",
+  "at": "2026-11-18T09:11:14.520Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7548,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 144,
+    "y": 21,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-right > p.button-wrapper > a.button.primary",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 496,
+    "text": "a figure on a mountain summit at golden hour, arms open to t",
+    "file": "media_1133e47f59378ddc186f3a3f410745aa74"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-eyebrow > p",
+    "x": 144,
+    "y": 141,
+    "w": 177,
+    "h": 25,
+    "text": "Essay · Field Notes"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-title > h1#the-camera-on-your-back-a-practical-and-philosophical-guide",
+    "x": 144,
+    "y": 182,
+    "w": 1152,
+    "h": 185,
+    "level": 1,
+    "text": "the camera on your back: a practical and philosophical guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.avatar > picture > img",
+    "x": 144,
+    "y": 403,
+    "w": 80,
+    "h": 80,
+    "text": "alex r.",
+    "file": "media_182c0eb8bb070bf369598d7d8732c8c48b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-name > p",
+    "x": 236,
+    "y": 418,
+    "w": 196,
+    "h": 26,
+    "text": "Alex R."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-meta > p",
+    "x": 236,
+    "y": 446,
+    "w": 196,
+    "h": 22,
+    "text": "September 2025 · 8 min read"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#why-i-almost-left-the-camera",
+    "x": 360,
+    "y": 667,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "why i almost left the camera"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 767,
+    "w": 720,
+    "h": 136,
+    "text": "The day I nearly left the camera behind was on the Col du Galibier, day two of t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 919,
+    "w": 720,
+    "h": 136,
+    "text": "I took it. I have never once, at the end of a trip, regretted bringing the camer"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-i-carry-and-why",
+    "x": 360,
+    "y": 1103,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what i carry and why"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1159,
+    "w": 720,
+    "h": 82,
+    "text": "The system I've settled on after six years of iteration: a Sony A7C II with the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1257,
+    "w": 720,
+    "h": 163,
+    "text": "The argument for a versatile zoom (24-105mm, say) is range and flexibility. You "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1436,
+    "w": 720,
+    "h": 109,
+    "text": "The Peak Design clip system attaches to a pack strap and keeps the camera body a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-patient-hour",
+    "x": 360,
+    "y": 1593,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "the patient hour"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1649,
+    "w": 720,
+    "h": 163,
+    "text": "I learned about light patience from a landscape photographer I met in the Lofote"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1828,
+    "w": 720,
+    "h": 54,
+    "text": "He got his shot on the third evening. I know because I was nearby, and the light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > blockquote > p",
+    "x": 388,
+    "y": 1914,
+    "w": 692,
+    "h": 27,
+    "text": "\"A photograph taken at the cost of the experience is a bad trade. Most of the ti"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1973,
+    "w": 720,
+    "h": 109,
+    "text": "The discipline of doing nothing — of waiting for light, sitting with a compositi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-the-photograph-costs-you",
+    "x": 360,
+    "y": 2130,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "what the photograph costs you"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2230,
+    "w": 720,
+    "h": 136,
+    "text": "The trade-off is real. The moment you raise a camera, you step slightly outside "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2382,
+    "w": 720,
+    "h": 136,
+    "text": "The formula I use now, imperfectly: if the experience is primarily visual and st"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#technical-failures-you-will-have-in-the-field",
+    "x": 360,
+    "y": 2566,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "technical failures you will have in the field"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2666,
+    "w": 720,
+    "h": 163,
+    "text": "Cameras fail in cold, in wet, and when you need them most. I've experienced all "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2845,
+    "w": 720,
+    "h": 190,
+    "text": "The protocol that now prevents this: keep the camera in the bag when moving betw"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3051,
+    "w": 720,
+    "h": 109,
+    "text": "Lens condensation on the front element is the other common failure. The fix is a"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 3208,
+    "w": 1440,
+    "h": 520,
+    "text": "alpine mountain landscape at sunset in the coast mountains, ",
+    "file": "media_188304dfd7e2d2968f06ad3116926c5e31"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.blog-figure > figcaption.blog-figure-caption > p",
+    "x": 336,
+    "y": 3728,
+    "w": 768,
+    "h": 34,
+    "text": "The eleven-minute window. You wait three evenings for it and it goes faster than"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#post-processing-as-part-of-the-field-system",
+    "x": 360,
+    "y": 3811,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "post-processing as part of the field system"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3955,
+    "w": 720,
+    "h": 136,
+    "text": "Editing in the field is not a luxury. It is information. Reviewing images in the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4107,
+    "w": 720,
+    "h": 163,
+    "text": "I shoot RAW exclusively in the field because I have made the mistake of shooting"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4286,
+    "w": 720,
+    "h": 136,
+    "text": "Backup in the field is one more piece the gear lists rarely include: copy your m"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-we-carried",
+    "x": 360,
+    "y": 4470,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4526,
+    "w": 696,
+    "h": 51,
+    "text": "Full-frame mirrorless body (compact form factor) — weather-sealed but not waterp"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4585,
+    "w": 696,
+    "h": 51,
+    "text": "20mm f/1.8 prime lens — primary lens for landscape, low-light, and wide environm"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4644,
+    "w": 696,
+    "h": 51,
+    "text": "85mm f/1.8 prime — wildlife, compressed landscapes, people in terrain; deployed "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4703,
+    "w": 696,
+    "h": 51,
+    "text": "Camera clip system mounted to pack strap — body accessible in under three second"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4762,
+    "w": 696,
+    "h": 26,
+    "text": "Three batteries per body — one in camera, one in jacket pocket, one charging in "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4796,
+    "w": 696,
+    "h": 26,
+    "text": "128GB memory cards × 3 — one active, two backup in waterproof card case"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4830,
+    "w": 696,
+    "h": 26,
+    "text": "Portable SSD (500GB, bus-powered) — nightly card backup, 160g including cable"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4863,
+    "w": 696,
+    "h": 26,
+    "text": "Microfibre cloths × 3 in sealed ziplock bags — never leave camp without one acce"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4897,
+    "w": 696,
+    "h": 51,
+    "text": "Compact flexible tripod — for long exposures and self-portraits; heavier ball-he"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4956,
+    "w": 696,
+    "h": 26,
+    "text": "UV filter for each lens — protects front element, easy to wipe and replace"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.aside-list > h3#what-we-carried-1",
+    "x": 144,
+    "y": 5126,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5208,
+    "w": 344,
+    "h": 26,
+    "text": "Sony A7C II + 20mm f/1.8 prime"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5242,
+    "w": 344,
+    "h": 26,
+    "text": "85mm f/1.8 portrait lens"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5275,
+    "w": 344,
+    "h": 26,
+    "text": "Peak Design clip system"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5309,
+    "w": 344,
+    "h": 26,
+    "text": "2× batteries + compact charger"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5342,
+    "w": 344,
+    "h": 26,
+    "text": "Memory cards × 4 (redundancy)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5376,
+    "w": 344,
+    "h": 26,
+    "text": "Microfibre cloth"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5409,
+    "w": 344,
+    "h": 26,
+    "text": "Small Joby GorillaPod"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-body > p",
+    "x": 564,
+    "y": 5233,
+    "w": 732,
+    "h": 56,
+    "text": "\"The camera fogged over and the light went. That twenty-minute window taught me "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-attribution > p",
+    "x": 564,
+    "y": 5318,
+    "w": 250,
+    "h": 11,
+    "text": "— Alex R., Lofoten Islands"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading > div.section-heading-title > h2#in-the-field",
+    "x": 144,
+    "y": 5571,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading-link > p > a",
+    "x": 1161,
+    "y": 5589,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 144,
+    "y": 5659,
+    "w": 368,
+    "h": 280,
+    "text": "mont blanc and its glaciers from chamonix — the mountain tha",
+    "file": "media_12413b71bb2ff9744d291ff273b554a0cf"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 536,
+    "y": 5659,
+    "w": 368,
+    "h": 280,
+    "text": "concepcion volcano, nicaragua, from the air — aerial geology",
+    "file": "media_19ca17605a7bb3a2c28b6bd0aa75b1887b"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 928,
+    "y": 5659,
+    "w": 368,
+    "h": 280,
+    "text": "an athletic couple climbs rocky terrain to the base of a wat",
+    "file": "media_1a339354d94cb379364996acd434c35e8c"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img.gallery-img-wide > picture > img",
+    "x": 144,
+    "y": 5963,
+    "w": 1152,
+    "h": 360,
+    "text": "alpinist ascending mont blanc — the kind of frame you wait h",
+    "file": "media_1c5b87c3cf8e4d6a6e7c7bf7bd4d0ff0f7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#more-stories",
+    "x": 144,
+    "y": 6451,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 144,
+    "y": 6527,
+    "w": 368,
+    "h": 498,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 145,
+    "y": 6528,
+    "w": 366,
+    "h": 229,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "media_1e4b49be43a70d306b1c312d0d78dd369b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#w-circuit-9-days-115-km",
+    "x": 161,
+    "y": 6837,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 536,
+    "y": 6527,
+    "w": 368,
+    "h": 498,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 537,
+    "y": 6528,
+    "w": 366,
+    "h": 229,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "media_1bd10685af4f3d38127de55d4da60d4ef8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#lofoten-islands-arctic-surfing-and-swell",
+    "x": 553,
+    "y": 6837,
+    "w": 334,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 928,
+    "y": 6527,
+    "w": 368,
+    "h": 498,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 929,
+    "y": 6528,
+    "w": 366,
+    "h": 229,
+    "text": "alpine cycling through the high passes",
+    "file": "media_1e56ff87aeb7dc7d3d4eb4acd41d468f58"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#six-days-through-the-high-alps-by-bike",
+    "x": 945,
+    "y": 6837,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 144,
+    "y": 7157,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 184,
+    "y": 7159,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 144,
+    "y": 7205,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 440,
+    "y": 7157,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7189,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7227,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7265,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7304,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7342,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 736,
+    "y": 7157,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7189,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7227,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7265,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7304,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7342,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 1032,
+    "y": 7157,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7189,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7227,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7265,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7304,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7342,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 144,
+    "y": 7462,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 1115,
+    "y": 7462,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 90,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "the camera on your back: a practical and philosophical guide",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "why i almost left the camera",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "what i carry and why",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "the patient hour",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "what the photograph costs you",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "technical failures you will have in the field",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "post-processing as part of the field system",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 10,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "in the field",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "more stories",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "w circuit: 9 days, 115 km",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "lofoten islands: arctic surfing and swell",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "six days through the high alps by bike",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 40,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 149,
+    "w": 161,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 185,
+    "w": 1092,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 246,
+    "w": 655,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 308,
+    "w": 863,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 421,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 447,
+    "w": 196,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 670,
+    "w": 690,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 714,
+    "w": 237,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 770,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 798,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 825,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 852,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 879,
+    "w": 340,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 922,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 950,
+    "w": 650,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 977,
+    "w": 672,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1004,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1031,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1106,
+    "w": 665,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1162,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1189,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1217,
+    "w": 404,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1260,
+    "w": 644,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1287,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1314,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1341,
+    "w": 676,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1369,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1396,
+    "w": 456,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1439,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1466,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1493,
+    "w": 666,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1521,
+    "w": 515,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1596,
+    "w": 526,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1652,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1679,
+    "w": 652,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1706,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1733,
+    "w": 713,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1760,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1788,
+    "w": 647,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1831,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1858,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 1917,
+    "w": 596,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1976,
+    "w": 715,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2004,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2031,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2058,
+    "w": 652,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2133,
+    "w": 680,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2177,
+    "w": 308,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2233,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2260,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2288,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2315,
+    "w": 656,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2342,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2385,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2412,
+    "w": 693,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2439,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2467,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2494,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2569,
+    "w": 719,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2613,
+    "w": 674,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2669,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2696,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2723,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2751,
+    "w": 702,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2778,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2805,
+    "w": 361,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2848,
+    "w": 634,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2875,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2903,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2930,
+    "w": 608,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2957,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2984,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3011,
+    "w": 394,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3054,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3082,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3109,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3136,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3742,
+    "w": 614,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 3814,
+    "w": 596,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3858,
+    "w": 526,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3902,
+    "w": 234,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3958,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3985,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4012,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4039,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4066,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4110,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4137,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4164,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4191,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4218,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4246,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4289,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4316,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4343,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4370,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4397,
+    "w": 450,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4473,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 4528,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4553,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4587,
+    "w": 629,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4612,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4646,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4672,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4705,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4731,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4764,
+    "w": 621,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4798,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4832,
+    "w": 593,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4865,
+    "w": 628,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4899,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4924,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4958,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 5128,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 5163,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 5210,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5244,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5277,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5311,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5344,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5378,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5411,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 5235,
+    "w": 668,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5263,
+    "w": 690,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5318,
+    "w": 250,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 5574,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 5593,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 6454,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 6797,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 6838,
+    "w": 299,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 6860,
+    "w": 47,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 6905,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 6924,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 6942,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 6960,
+    "w": 199,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 6797,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 6838,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 6860,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 6882,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 6927,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 6946,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 6964,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 6982,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 6797,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 6838,
+    "w": 329,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 6860,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 6905,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 6924,
+    "w": 332,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 6942,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 6960,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 7160,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 7174,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7207,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7230,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7252,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7157,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 7199,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7237,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7275,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7314,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7352,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7157,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 7199,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7237,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7275,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7314,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7352,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7157,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 7199,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7237,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7275,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7314,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7352,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7464,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 7464,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 149,
+    "w": 161,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 185,
+    "w": 1092,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 246,
+    "w": 655,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 308,
+    "w": 863,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 420,
+    "w": 54,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 448,
+    "w": 196,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 670,
+    "w": 690,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 714,
+    "w": 237,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 770,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 798,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 825,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 852,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 879,
+    "w": 340,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 922,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 950,
+    "w": 650,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 977,
+    "w": 672,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1004,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1031,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1106,
+    "w": 665,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1162,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1189,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1217,
+    "w": 404,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1260,
+    "w": 644,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1287,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1314,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1341,
+    "w": 676,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1369,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1396,
+    "w": 456,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1439,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1466,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1493,
+    "w": 666,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1521,
+    "w": 515,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1596,
+    "w": 526,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1652,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1679,
+    "w": 652,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1706,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1733,
+    "w": 713,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1760,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1788,
+    "w": 647,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1831,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1858,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 1917,
+    "w": 596,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1976,
+    "w": 715,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2004,
+    "w": 675,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2031,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2058,
+    "w": 652,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2133,
+    "w": 680,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2177,
+    "w": 308,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2233,
+    "w": 712,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2260,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2288,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2315,
+    "w": 656,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2342,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2385,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2412,
+    "w": 693,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2439,
+    "w": 703,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2467,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2494,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2569,
+    "w": 719,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2613,
+    "w": 674,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2669,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2696,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2723,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2751,
+    "w": 702,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2778,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2805,
+    "w": 361,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2848,
+    "w": 634,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2875,
+    "w": 719,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2903,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2930,
+    "w": 608,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2957,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2984,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3011,
+    "w": 394,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3054,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3082,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3109,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3136,
+    "w": 75,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3742,
+    "w": 614,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 3814,
+    "w": 596,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3858,
+    "w": 526,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3902,
+    "w": 234,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3958,
+    "w": 714,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3985,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4012,
+    "w": 677,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4039,
+    "w": 716,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4066,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4110,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4137,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4164,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4191,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4218,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4246,
+    "w": 82,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4289,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4316,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4343,
+    "w": 669,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4370,
+    "w": 684,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4397,
+    "w": 450,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4473,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 4528,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4553,
+    "w": 215,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4587,
+    "w": 629,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4612,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4646,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4672,
+    "w": 94,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4705,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4731,
+    "w": 104,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4764,
+    "w": 621,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4798,
+    "w": 541,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4832,
+    "w": 593,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4865,
+    "w": 628,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4899,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4924,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 4958,
+    "w": 528,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 5128,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 5163,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 5210,
+    "w": 224,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5244,
+    "w": 172,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5277,
+    "w": 176,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5311,
+    "w": 226,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5344,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5378,
+    "w": 117,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5411,
+    "w": 158,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 5235,
+    "w": 668,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5263,
+    "w": 690,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5318,
+    "w": 250,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 5574,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 5593,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 6454,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 6797,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 6838,
+    "w": 299,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 6860,
+    "w": 47,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 6905,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 6924,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 6942,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 6960,
+    "w": 199,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 6797,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 6838,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 6860,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 6882,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 6927,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 6946,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 6964,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 6982,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 6797,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 6838,
+    "w": 329,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 6860,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 6905,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 6924,
+    "w": 332,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 6942,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 6960,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 7160,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 7174,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7207,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7230,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7252,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7157,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 7199,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7237,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7275,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7314,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7352,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7157,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 7199,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7237,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7275,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7314,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7352,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7157,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 7199,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7237,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7275,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7314,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7352,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7464,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 7464,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

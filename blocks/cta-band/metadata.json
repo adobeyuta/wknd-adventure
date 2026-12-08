@@ -1,0 +1,24 @@
+{
+  "variantName": "cta-band",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Centred call-to-action band: optional tag, heading, line of copy and a button row"
+  },
+  "contentPattern": {
+    "structure": "optional tag paragraph, heading, copy paragraphs, CTA links (bold = primary, italic = secondary)"
+  },
+  "options": [
+    {
+      "class": "left",
+      "label": "Left aligned"
+    },
+    {
+      "class": "muted",
+      "label": "Muted copy"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Centred call-to-action band: optional tag, heading, line of copy and a button row.",
+  "reuseGuidance": "Reuse cta-band for source sections that match: centred call-to-action band: optional tag, heading, line of copy and a button row."
+}

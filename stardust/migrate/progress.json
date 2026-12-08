@@ -1,0 +1,49 @@
+{
+  "units": {
+    "landing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "landing"
+      ],
+      "pages": 0,
+      "startedAt": "2026-11-18T08:33:47.180Z",
+      "endedAt": "2026-11-18T08:33:47.180Z",
+      "verdict": "landing: rendered 0, unchanged 0, failed 0 — no siblings (/index.html is a duplicate of /, delivered as a redirect)"
+    },
+    "listing": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "pages": 6,
+      "startedAt": "2026-11-18T07:18:48.555Z",
+      "endedAt": "2026-11-18T08:02:32.431Z",
+      "verdict": "listing: rendered 6, unchanged 0, failed 0"
+    },
+    "static": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "static"
+      ],
+      "pages": 2,
+      "startedAt": "2026-11-18T07:15:24.911Z",
+      "endedAt": "2026-11-18T07:39:18.139Z",
+      "verdict": "static: rendered 2, unchanged 0, failed 0"
+    },
+    "article": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "article"
+      ],
+      "pages": 9,
+      "startedAt": "2026-11-18T07:15:24.911Z",
+      "endedAt": "2026-11-18T07:46:54.121Z",
+      "verdict": "article: rendered 9, unchanged 0, failed 0",
+      "note": "rendered against a state copy (stardust/.work/rollout/cluster-article/state-migrate.json); state.json migrate entries to merge at C-final"
+    }
+  }
+}

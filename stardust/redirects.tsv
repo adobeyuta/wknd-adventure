@@ -1,0 +1,22 @@
+# source	destination — migration rows (.html dropped); /index.html duplicates the root page
+/index.html	/
+/adventures.html	/adventures
+/expeditions.html	/expeditions
+/destinations.html	/destinations
+/basecamp.html	/basecamp
+/field-notes.html	/field-notes
+/community.html	/community
+/gear.html	/gear
+/sustainability.html	/sustainability
+/about.html	/about
+/faq.html	/faq
+/blog/patagonia-trek.html	/blog/patagonia-trek
+/blog/kayaking-norway.html	/blog/kayaking-norway
+/blog/alpine-cycling.html	/blog/alpine-cycling
+/blog/mountain-photography.html	/blog/mountain-photography
+/blog/ultralight-backpacking.html	/blog/ultralight-backpacking
+/blog/winter-mountaineering.html	/blog/winter-mountaineering
+/blog/yosemite-rock-climbing.html	/blog/yosemite-rock-climbing
+/blog/wild-swimming-guide.html	/blog/wild-swimming-guide
+/blog/surfing-costa-rica.html	/blog/surfing-costa-rica
+/blog/desert-survival-guide.html	/blog/desert-survival-guide

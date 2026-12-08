@@ -1,0 +1,15 @@
+{
+  "variantName": "article-body",
+  "baseBlock": "custom",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "purpose": "Long-form story column of a blog post in a narrow container"
+  },
+  "contentPattern": {
+    "structure": "one cell of paragraphs, h2/h3 headings, lists, blockquotes and figures (picture paragraph followed by its caption)"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Long-form story column of a blog post in a narrow container.",
+  "reuseGuidance": "Reuse article-body for source sections that match: long-form story column of a blog post in a narrow container."
+}

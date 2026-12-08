@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering",
+  "width": 360,
+  "vh": 900,
+  "height": 15213,
+  "chunks": 17,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-18T09:43:36.928Z"
+}

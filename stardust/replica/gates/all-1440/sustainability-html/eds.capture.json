@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/sustainability",
+  "width": 1440,
+  "vh": 900,
+  "height": 6467,
+  "chunks": 8,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-18T08:43:01.770Z"
+}

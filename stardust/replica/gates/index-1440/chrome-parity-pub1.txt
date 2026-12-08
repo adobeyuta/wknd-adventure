@@ -1,0 +1,14 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://wknd-adventures.com/ (live side from cache stardust/replica/gates/index-1440/chrome-live.json, probed 2026-11-18T05:11:45.668Z — delete the file to re-probe)
+  build: https://main--c30aaaf6--aemcoder.aem.page/
+
+■ header: 4 delta(s) — 5 paired of 5/5 texts, 1/1 icons
+  (live has no <header>: auto-detected div.navbar — pass --region header=<liveSel>|<buildSel> to override)
+  PAIR         "Explore"  tag <span> → <p>; <button> box 84×34 → 50×18
+  PAIR         "Stories"  tag <span> → <p>; <button> box 80×34 → 46×18
+  PAIR         "Info"  tag <span> → <p>; <button> box 59×34 → 25×18
+  PAIR         "Subscribe"  tag <span> → <a>; backgroundColor rgba(0, 0, 0, 0) → rgb(15, 26, 20); paddingTop 0px → 12px; paddingRight 0px → 32px; paddingBottom 0px → 12px; paddingLeft 0px → 32px; borderRadius 0px → 9999px; Δx -34px (1147→1113); Δy -14px (30→16); Δw +68px (115→183); Δh +28px (14→42)
+
+■ footer: ✓ parity — 22 paired of 22/22 texts, 1/1 icons
+
+✗ 4 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

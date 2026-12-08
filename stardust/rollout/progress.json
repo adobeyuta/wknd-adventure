@@ -1,0 +1,266 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing",
+        "listing",
+        "static",
+        "article"
+      ],
+      "startedAt": "2026-11-18T05:59:47.482Z",
+      "endedAt": "2026-11-18T06:14:09.556Z",
+      "gates": {
+        "chrome": "chrome-compare replica 0 errors / 0 warnings (390,1440) on preview shell",
+        "crop": "deferred to archetype-landing full gate row (no page on preview yet; chrome-parity refuses a 404 shell)"
+      },
+      "verdict": "foundation: styles+fonts+header/footer+martech scaffold live; nav/footer published; header contract exit 0; frozen 16 files"
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "slug": "index",
+      "startedAt": "2026-11-18T07:39:40.952Z",
+      "endedAt": "2026-11-18T08:03:18.379Z",
+      "pages": 1,
+      "blocks": 9,
+      "gates": {
+        "360": {
+          "pixel": 2.97,
+          "dh": -4,
+          "clip": 0,
+          "presence": 0,
+          "chromeParity": 2
+        },
+        "1440": {
+          "pixel": 0.12,
+          "dh": 0,
+          "clip": 0,
+          "presence": 0,
+          "chromeParity": 4
+        },
+        "crop": "header/footer 0.00/0.00 @1440, 0.00/1.35 @360"
+      },
+      "verdict": "archetype-landing: / live, blocks 9 (cta-band changed, the rest reused), gate 1440 0.12% Δh 0 / 360 2.97% Δh -4, clip 0, presence 0, chrome-parity 4/2, requests 0; featured-article link fixed, /sustainability MISSING 0, /adventures unchanged",
+      "note": "fonts flag pending request 1; also serves as the foundation header/footer crop + parity row"
+    },
+    "cluster-landing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "landing"
+      ],
+      "startedAt": "2026-11-18T08:33:57.973Z",
+      "endedAt": "2026-11-18T08:33:57.973Z",
+      "pages": 0,
+      "blocks": 0,
+      "gates": {},
+      "verdict": "cluster-landing: pages 0/0 — no siblings; /index.html duplicates / and ships as a redirect at D-site; requests 0"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "slug": "adventures-html",
+      "startedAt": "2026-11-18T06:48:57.658Z",
+      "endedAt": "2026-11-18T07:18:38.213Z",
+      "pages": 1,
+      "blocks": 7,
+      "gates": {
+        "360": {
+          "pixel": 1.47,
+          "dh": -4,
+          "clip": 0,
+          "presence": 0,
+          "chromeParity": 2
+        },
+        "1440": {
+          "pixel": 0.5,
+          "dh": -2,
+          "clip": 0,
+          "presence": 0,
+          "chromeParity": 4
+        },
+        "crop": "header/footer 0.00/0.00 @1440, 0.00/0.09 @360"
+      },
+      "verdict": "archetype-listing: /adventures live, blocks 3 new + 4 reused, gate 1440 0.50% Δh -2 / 360 1.47% Δh -4, clip 0, presence 0 missing/hidden, chrome-parity 4 (1440) / 2 (360), requests 1",
+      "note": "fonts flag pending request 1; value-cards variants two/narrow added, /about re-gated unchanged"
+    },
+    "cluster-listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing"
+      ],
+      "startedAt": "2026-11-18T07:18:48.555Z",
+      "endedAt": "2026-11-18T08:02:32.431Z",
+      "pages": 6,
+      "blocks": 9,
+      "gates": {
+        "360": {
+          "worstPixel": 2.57,
+          "dh": -24
+        },
+        "1440": {
+          "worstPixel": 2.13,
+          "dh": -24
+        }
+      },
+      "verdict": "cluster-listing: pages 6/6 live, blocks 9, gate 1440 2.13% / 360 2.57% (worst), requests 1",
+      "note": "new ticker block; featured-article linked image (fixes /destinations); /about, /adventures, /blog/patagonia-trek re-gated unchanged; fonts flag pending request 1"
+    },
+    "archetype-static": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "static"
+      ],
+      "slug": "about-html",
+      "startedAt": "2026-11-18T06:15:49.394Z",
+      "endedAt": "2026-11-18T06:48:45.988Z",
+      "pages": 1,
+      "blocks": 6,
+      "gates": {
+        "360": {
+          "pixel": 0.17,
+          "dh": 0,
+          "clip": 0,
+          "presence": 0,
+          "chromeParity": 1
+        },
+        "1440": {
+          "pixel": 0.01,
+          "dh": 0,
+          "clip": 0,
+          "presence": 0,
+          "chromeParity": 4
+        },
+        "crop": "header/footer 0.00/0.00 @1440, 0.00/0.16 @360"
+      },
+      "verdict": "archetype-static: /about live, blocks 6, gate 1440 0.01% Δh 0 / 360 0.17% Δh 0, clip 0, presence 0, chrome-parity 4 (1440) / 1 (360), requests 3",
+      "note": "gate-all rows read FAIL (fonts): frozen styles.css fallback faces local(Arial) only — request 1, applied at C-final, then re-gate"
+    },
+    "cluster-static": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "static"
+      ],
+      "startedAt": "2026-11-18T07:15:24.911Z",
+      "endedAt": "2026-11-18T07:39:29.086Z",
+      "pages": 2,
+      "blocks": 7,
+      "gates": {
+        "360": {
+          "worstPixel": 0.03
+        },
+        "1440": {
+          "worstPixel": 0
+        },
+        "crop": "/faq header/footer 0.00/0.00 @1440"
+      },
+      "verdict": "cluster-static: pages 2/2 live, blocks 7 (1 new: faq), gate 1440 0.00% / 360 0.03% (worst), requests 0",
+      "note": "/sustainability content-presence MISSING 1 (featured-article drops the image link) — fixed in featured-article during archetype-landing, then /sustainability re-gated; fonts flag pending request 1"
+    },
+    "archetype-article": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "article"
+      ],
+      "slug": "blog-patagonia-trek-html",
+      "startedAt": "2026-11-18T06:48:57.658Z",
+      "endedAt": "2026-11-18T07:15:02.013Z",
+      "pages": 1,
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "pixel": 3.58,
+          "dh": -3,
+          "clip": 0,
+          "presence": 0,
+          "chromeParity": 2
+        },
+        "1440": {
+          "pixel": 0.01,
+          "dh": 0,
+          "clip": 0,
+          "presence": 0,
+          "chromeParity": 4
+        },
+        "crop": "header/footer 0.00/0.00 @1440, 0.00/0.22 @360"
+      },
+      "verdict": "archetype-article: /blog/patagonia-trek live, blocks 5 (4 new + article-cards reused), gate 1440 0.01% Δh 0 / 360 3.58% Δh −3, clip 0, presence 0, chrome-parity 4 (1440) / 2 (360), requests 0",
+      "note": "gate-all rows FAIL (fonts) pending foundation request 1; units.json blog-gear-item build selector → .blog-content ul > li (EW2)"
+    },
+    "cluster-article": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "article"
+      ],
+      "startedAt": "2026-11-18T07:15:24.911Z",
+      "endedAt": "2026-11-18T07:47:04.611Z",
+      "pages": 9,
+      "blocks": 5,
+      "gates": {
+        "360": {
+          "worstPixel": 4.06,
+          "dh": -3
+        },
+        "1440": {
+          "worstPixel": 0.1,
+          "dh": 0
+        }
+      },
+      "verdict": "cluster-article: pages 9/9 live, blocks 5 (reused unchanged), gate 1440 0.1% / 360 4.06% (worst), requests 0",
+      "note": "fonts flag pending request 1"
+    },
+    "gate-all": {
+      "status": "done",
+      "kind": "final",
+      "startedAt": "2026-11-18T08:41:28.298Z",
+      "templates": [
+        "landing",
+        "listing",
+        "static",
+        "article"
+      ],
+      "endedAt": "2026-11-18T09:27:18.008Z",
+      "pages": 21,
+      "gates": {
+        "360": {
+          "pass": 21,
+          "fail": 0,
+          "worst": "/blog/mountain-photography 4.06% Δh -3"
+        },
+        "1440": {
+          "pass": 21,
+          "fail": 0,
+          "worst": "/gear 2.13% Δh -24"
+        }
+      },
+      "verdict": "gate-all: 21/21 PASS at 1440 and 360 on aem.live (pixel, height, clip, content, units, fonts loaded); worst 1440 /gear 2.13% / 360 /blog/mountain-photography 4.06%"
+    },
+    "final": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "listing",
+        "static",
+        "article"
+      ],
+      "startedAt": "2026-11-18T08:34:10.682Z",
+      "endedAt": "2026-11-18T09:27:33.521Z",
+      "pages": 21,
+      "verdict": "final: freeze check clean; 5 foundation requests applied once and re-frozen; archetypes re-gated 4/4 at 1440+360; core state 21 migrated; gate-all 21/21 at both widths"
+    }
+  }
+}

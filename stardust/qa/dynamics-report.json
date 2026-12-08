@@ -1,0 +1,93 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-11-18T09:58:43.349Z",
+  "origin": "https://main--c30aaaf6--aemcoder.aem.page",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "chrome-menu",
+   "id": "chrome-menu",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "3 × header .nav-megamenu-item (min 3)",
+   "thirdParty": "",
+   "ms": 2161,
+   "environmentLimit": null
+  },
+  {
+   "feature": "chrome-menu",
+   "id": "chrome-menu",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 4 page(s)",
+   "thirdParty": "",
+   "ms": 7798,
+   "environmentLimit": null
+  },
+  {
+   "feature": "nav-toggle",
+   "id": "nav-toggle",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × header button[aria-expanded] (min 1)",
+   "thirdParty": "",
+   "ms": 1909,
+   "environmentLimit": null
+  },
+  {
+   "feature": "tabs",
+   "id": "tabs",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × [role=tablist] [role=tab] (min 2)",
+   "thirdParty": "",
+   "ms": 1913,
+   "environmentLimit": null
+  },
+  {
+   "feature": "tabs",
+   "id": "tabs",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "4 × [role=tablist] [role=tab] (min 2)",
+   "thirdParty": "",
+   "ms": 1899,
+   "environmentLimit": null
+  },
+  {
+   "feature": "faq-accordion",
+   "id": "faq-accordion",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "25 × .faq-question[aria-expanded] (min 3)",
+   "thirdParty": "",
+   "ms": 1898,
+   "environmentLimit": null
+  },
+  {
+   "feature": "faq-accordion",
+   "id": "faq-accordion",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 3 page(s)",
+   "thirdParty": "",
+   "ms": 5793,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (0 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6159,
+   "environmentLimit": null
+  }
+ ]
+}

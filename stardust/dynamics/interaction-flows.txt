@@ -1,0 +1,6 @@
+# D2 interaction flows — 2026-11-18T09:58:56Z, origin https://main--c30aaaf6--aemcoder.aem.page (probe stardust/.work/dynamics/probes/interaction-flows.mjs)
+PASS tabs /adventures
+PASS tabs /about
+PASS faq /faq
+PASS mobile nav 390 /
+PASS mega menu hover 1440 /

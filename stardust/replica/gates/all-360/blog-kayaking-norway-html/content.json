@@ -1,0 +1,7468 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T09:53:38.181Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/blog/kayaking-norway.html",
+  "at": "2026-11-18T09:53:06.333Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 14926,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 16,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 16,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 196,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 360,
+    "h": 495,
+    "text": "cold atlantic swell approaching the lofoten islands coast, m",
+    "file": "surfer-wave-02"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > span.tag",
+    "x": 16,
+    "y": 127,
+    "w": 230,
+    "h": 25,
+    "text": "Expedition · Europe · Surf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 168,
+    "w": 328,
+    "h": 211,
+    "level": 1,
+    "text": "lofoten islands: arctic surfing at the top of the world"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div.avatar > img",
+    "x": 16,
+    "y": 416,
+    "w": 80,
+    "h": 80,
+    "text": "morgan l.",
+    "file": "ayo-ogunseinde-237739"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-name",
+    "x": 108,
+    "y": 432,
+    "w": 197,
+    "h": 26,
+    "text": "Morgan L."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-meta",
+    "x": 108,
+    "y": 457,
+    "w": 197,
+    "h": 22,
+    "text": "November 2025 · 10 min read"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 16,
+    "y": 666,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "part one: why lofoten?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 740,
+    "w": 328,
+    "h": 353,
+    "text": "Most surfers, when you describe where you're heading, picture something warm: In"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 1109,
+    "w": 328,
+    "h": 353,
+    "text": "What drew me north was a photograph taken at Unstad beach — a perfectly A-framed"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 16,
+    "y": 1510,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "part two: the swell, the break, the season"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 1646,
+    "w": 328,
+    "h": 326,
+    "text": "Lofoten's surf is driven by North Atlantic low-pressure systems tracking northea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 1988,
+    "w": 328,
+    "h": 408,
+    "text": "The flagship break is Unstad, in the Vestvågøy municipality: a sheltered bay fla"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 2412,
+    "w": 328,
+    "h": 408,
+    "text": "Beyond Unstad, the Lofoten coast offers a dozen lesser-known breaks spread acros"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > blockquote > p",
+    "x": 44,
+    "y": 2852,
+    "w": 300,
+    "h": 109,
+    "text": "\"The ocean here doesn't care that you drove fourteen hours to get here. It has i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 2992,
+    "w": 328,
+    "h": 489,
+    "text": "Season matters enormously. The prime window for Arctic surf tourism falls betwee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 16,
+    "y": 3530,
+    "w": 328,
+    "h": 154,
+    "level": 2,
+    "text": "part three: cold water — what it actually demands"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 3696,
+    "w": 328,
+    "h": 408,
+    "text": "The difference between a 3mm wetsuit and a 6/5mm hooded suit in 7°C water is not"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 4119,
+    "w": 328,
+    "h": 462,
+    "text": "At 7°C, the minimum viable suit for a session of any real duration is a 6/5mm ho"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 4598,
+    "w": 328,
+    "h": 571,
+    "text": "Pre-session and post-session protocol is as important as the equipment itself. B"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > img.gallery-img--wide",
+    "x": 0,
+    "y": 5217,
+    "w": 360,
+    "h": 260,
+    "text": "rainbow over the lofoten coastline after a session at unstad",
+    "file": "majestic-rainbow"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > figcaption",
+    "x": 0,
+    "y": 5477,
+    "w": 360,
+    "h": 79,
+    "text": "Unstad beach in the shoulder season: the mountains descend almost to the shoreli"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 16,
+    "y": 5604,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "the breaks in detail: where to surf lofoten"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 5739,
+    "w": 328,
+    "h": 435,
+    "text": "Unstad is the centre of gravity for Lofoten surfing, and the Unstad Arctic Surf "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 6190,
+    "w": 328,
+    "h": 326,
+    "text": "Eggum offers a different character: less sheltered, more exposed to northwesterl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 6532,
+    "w": 328,
+    "h": 408,
+    "text": "For experienced surfers chasing the archipelago's most powerful surf, the outer "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 16,
+    "y": 6988,
+    "w": 328,
+    "h": 154,
+    "level": 2,
+    "text": "the midnight sun and the polar dark: timing your session"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 7154,
+    "w": 328,
+    "h": 435,
+    "text": "Surfing Lofoten in summer means surfing in perpetual light — the sun dips toward"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 7605,
+    "w": 328,
+    "h": 462,
+    "text": "In November, the calculation reverses. Sunrise is after 9 a.m., sunset is before"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > img.gallery-img--wide",
+    "x": 0,
+    "y": 8115,
+    "w": 360,
+    "h": 260,
+    "text": "aerial view of a famous surfing bay in nicaragua at sunset —",
+    "file": "adobestock-166388792"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > figcaption",
+    "x": 0,
+    "y": 8375,
+    "w": 360,
+    "h": 102,
+    "text": "The bays that produce quality surf share the same geometry wherever they are: he"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 16,
+    "y": 8525,
+    "w": 328,
+    "h": 92,
+    "level": 2,
+    "text": "getting there and getting around"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 16,
+    "y": 8629,
+    "w": 328,
+    "h": 435,
+    "text": "The practical logistics of a Lofoten surf trip are more straightforward than the"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 16,
+    "y": 9112,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9186,
+    "w": 304,
+    "h": 102,
+    "text": "6/5mm hooded wetsuit — integrated hood, sealed seams, chest zip; Patagonia R5 or"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9296,
+    "w": 304,
+    "h": 77,
+    "text": "5mm gloves — Patagonia R3 or similar; erring toward thicker is the right call fo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9381,
+    "w": 304,
+    "h": 77,
+    "text": "5mm split-toe boots with hard sole — for the rock scrambles at Eggum and the out"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9466,
+    "w": 304,
+    "h": 77,
+    "text": "Changing mat and dry robe — non-negotiable for dignity and warmth post-session i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9550,
+    "w": 304,
+    "h": 77,
+    "text": "2L thermos of hot water — for pre-filling the suit before entry; a second thermo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9635,
+    "w": 304,
+    "h": 77,
+    "text": "7'0\" single-fin with thruster option — more volume than home quiver, configured "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9720,
+    "w": 304,
+    "h": 77,
+    "text": "Full set of spare fins and fin key — fin boxes flex in cold water and over-torqu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9805,
+    "w": 304,
+    "h": 77,
+    "text": "Board sock and nose guard — for the overhead journey through Bodø airport and th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9890,
+    "w": 304,
+    "h": 77,
+    "text": "Yr.no and Windguru saved in browser favourites — local forecast cross-referenced"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 9974,
+    "w": 304,
+    "h": 77,
+    "text": "First-aid kit rated for remote coastal conditions including SAM splint, Israeli "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div > h3.h3-heading.utility-margin-bottom-md",
+    "x": 16,
+    "y": 10131,
+    "w": 304,
+    "h": 48,
+    "level": 3,
+    "text": "the arctic surf kit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 10192,
+    "w": 280,
+    "h": 51,
+    "text": "6/5mm hooded wetsuit (sealed seams)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 10251,
+    "w": 280,
+    "h": 26,
+    "text": "5mm gloves + 5mm boots"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 10284,
+    "w": 280,
+    "h": 26,
+    "text": "Changing mat + dry robe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 10318,
+    "w": 280,
+    "h": 26,
+    "text": "2L hot water thermos"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 10351,
+    "w": 280,
+    "h": 26,
+    "text": "High-volume board (7'0\"+)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 10385,
+    "w": 280,
+    "h": 26,
+    "text": "Spare fins + fin key"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 40,
+    "y": 10419,
+    "w": 280,
+    "h": 26,
+    "text": "Yr.no + Windguru forecasts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > p.pull-quote-body",
+    "x": 44,
+    "y": 10476,
+    "w": 300,
+    "h": 196,
+    "text": "\"I paddled out at Unstad at 8 a.m. in November. The sun hadn't cleared the mount"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > cite.pull-quote-attribution",
+    "x": 44,
+    "y": 10701,
+    "w": 110,
+    "h": 11,
+    "text": "— Morgan L."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 10782,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > a.text-button",
+    "x": 209,
+    "y": 10841,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 16,
+    "y": 10895,
+    "w": 328,
+    "h": 280,
+    "text": "aurora over the lofoten islands — the payoff for sleeping in",
+    "file": "northern-lights"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 16,
+    "y": 11199,
+    "w": 328,
+    "h": 280,
+    "text": "the surf camp at unstad — a tent in the dunes, wind from the",
+    "file": "camp-tent"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 16,
+    "y": 11503,
+    "w": 328,
+    "h": 280,
+    "text": "walking back from an arctic session — the water was 8°c. wor",
+    "file": "surfer-back-from-the-ocean"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-margin-top-lg > img.gallery-img.gallery-img--wide",
+    "x": 16,
+    "y": 11807,
+    "w": 328,
+    "h": 360,
+    "text": "dropping into a wave at a rocky coastal surf spot — the same",
+    "file": "surfing-5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 12231,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 12294,
+    "w": 328,
+    "h": 433,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 12295,
+    "w": 326,
+    "h": 204,
+    "text": "mountain photography",
+    "file": "adobestock-277768563"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 12580,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 12751,
+    "w": 328,
+    "h": 433,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 12752,
+    "w": 326,
+    "h": 204,
+    "text": "ultralight backpacking",
+    "file": "adobestock-257541512"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 13037,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 13208,
+    "w": 328,
+    "h": 433,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 13209,
+    "w": 326,
+    "h": 204,
+    "text": "desert survival guide",
+    "file": "adobestock-185324648"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 13494,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 56,
+    "y": 13743,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 13789,
+    "w": 328,
+    "h": 45,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 13866,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 13897,
+    "w": 328,
+    "h": 46,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 13944,
+    "w": 328,
+    "h": 46,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 13990,
+    "w": 328,
+    "h": 46,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14036,
+    "w": 328,
+    "h": 46,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14083,
+    "w": 328,
+    "h": 46,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 14161,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14193,
+    "w": 328,
+    "h": 46,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14239,
+    "w": 328,
+    "h": 46,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14285,
+    "w": 328,
+    "h": 46,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14332,
+    "w": 328,
+    "h": 46,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14378,
+    "w": 328,
+    "h": 46,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 14457,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14488,
+    "w": 328,
+    "h": 46,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14534,
+    "w": 328,
+    "h": 46,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14581,
+    "w": 328,
+    "h": 46,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14627,
+    "w": 328,
+    "h": 46,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 14674,
+    "w": 328,
+    "h": 46,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 14801,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 14839,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 88,
+    "controls": 23,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway",
+  "at": "2026-11-18T09:53:38.072Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 14929,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 16,
+    "y": 20,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 16,
+    "y": 20,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-inner > div.nav-right > button.nav-mobile-menu-button",
+    "x": 304,
+    "y": 16,
+    "w": 40,
+    "h": 40,
+    "text": "toggle navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-inner > div.nav-right > button.nav-mobile-menu-button",
+    "x": 304,
+    "y": 16,
+    "w": 40,
+    "h": 40,
+    "label": "toggle navigation",
+    "value": "toggle navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 360,
+    "h": 495,
+    "text": "cold atlantic swell approaching the lofoten islands coast, m",
+    "file": "media_1bd10685af4f3d38127de55d4da60d4ef8"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-eyebrow > p",
+    "x": 16,
+    "y": 127,
+    "w": 230,
+    "h": 25,
+    "text": "Expedition · Europe · Surf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-title > h1#lofoten-islands-arctic-surfing-at-the-top-of-the-world",
+    "x": 16,
+    "y": 168,
+    "w": 328,
+    "h": 211,
+    "level": 1,
+    "text": "lofoten islands: arctic surfing at the top of the world"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.avatar > picture > img",
+    "x": 16,
+    "y": 416,
+    "w": 80,
+    "h": 80,
+    "text": "morgan l.",
+    "file": "media_114abab4f6827b36ffbfe2262463afaa38"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-name > p",
+    "x": 108,
+    "y": 431,
+    "w": 197,
+    "h": 26,
+    "text": "Morgan L."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-meta > p",
+    "x": 108,
+    "y": 458,
+    "w": 197,
+    "h": 22,
+    "text": "November 2025 · 10 min read"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#part-one-why-lofoten",
+    "x": 16,
+    "y": 666,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "part one: why lofoten?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 740,
+    "w": 328,
+    "h": 353,
+    "text": "Most surfers, when you describe where you're heading, picture something warm: In"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 1109,
+    "w": 328,
+    "h": 353,
+    "text": "What drew me north was a photograph taken at Unstad beach — a perfectly A-framed"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#part-two-the-swell-the-break-the-season",
+    "x": 16,
+    "y": 1510,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "part two: the swell, the break, the season"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 1646,
+    "w": 328,
+    "h": 326,
+    "text": "Lofoten's surf is driven by North Atlantic low-pressure systems tracking northea"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 1988,
+    "w": 328,
+    "h": 408,
+    "text": "The flagship break is Unstad, in the Vestvågøy municipality: a sheltered bay fla"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 2412,
+    "w": 328,
+    "h": 408,
+    "text": "Beyond Unstad, the Lofoten coast offers a dozen lesser-known breaks spread acros"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > blockquote > p",
+    "x": 44,
+    "y": 2852,
+    "w": 300,
+    "h": 109,
+    "text": "\"The ocean here doesn't care that you drove fourteen hours to get here. It has i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 2992,
+    "w": 328,
+    "h": 489,
+    "text": "Season matters enormously. The prime window for Arctic surf tourism falls betwee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#part-three-cold-water--what-it-actually-demands",
+    "x": 16,
+    "y": 3530,
+    "w": 328,
+    "h": 154,
+    "level": 2,
+    "text": "part three: cold water — what it actually demands"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 3696,
+    "w": 328,
+    "h": 408,
+    "text": "The difference between a 3mm wetsuit and a 6/5mm hooded suit in 7°C water is not"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 4119,
+    "w": 328,
+    "h": 462,
+    "text": "At 7°C, the minimum viable suit for a session of any real duration is a 6/5mm ho"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 4598,
+    "w": 328,
+    "h": 571,
+    "text": "Pre-session and post-session protocol is as important as the equipment itself. B"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 5217,
+    "w": 360,
+    "h": 260,
+    "text": "rainbow over the lofoten coastline after a session at unstad",
+    "file": "media_105a7bf63325289ed49f1e9a74a1dfd188"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.blog-figure > figcaption.blog-figure-caption > p",
+    "x": 0,
+    "y": 5477,
+    "w": 360,
+    "h": 79,
+    "text": "Unstad beach in the shoulder season: the mountains descend almost to the shoreli"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-breaks-in-detail-where-to-surf-lofoten",
+    "x": 16,
+    "y": 5604,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "the breaks in detail: where to surf lofoten"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 5739,
+    "w": 328,
+    "h": 435,
+    "text": "Unstad is the centre of gravity for Lofoten surfing, and the Unstad Arctic Surf "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 6190,
+    "w": 328,
+    "h": 326,
+    "text": "Eggum offers a different character: less sheltered, more exposed to northwesterl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 6532,
+    "w": 328,
+    "h": 408,
+    "text": "For experienced surfers chasing the archipelago's most powerful surf, the outer "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-midnight-sun-and-the-polar-dark-timing-your-session",
+    "x": 16,
+    "y": 6988,
+    "w": 328,
+    "h": 154,
+    "level": 2,
+    "text": "the midnight sun and the polar dark: timing your session"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 7154,
+    "w": 328,
+    "h": 435,
+    "text": "Surfing Lofoten in summer means surfing in perpetual light — the sun dips toward"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 7605,
+    "w": 328,
+    "h": 462,
+    "text": "In November, the calculation reverses. Sunrise is after 9 a.m., sunset is before"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 8115,
+    "w": 360,
+    "h": 260,
+    "text": "aerial view of a famous surfing bay in nicaragua at sunset —",
+    "file": "media_15c8b7cdd7e8e9f095f427182bcefbd4e6"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.blog-figure > figcaption.blog-figure-caption > p",
+    "x": 0,
+    "y": 8375,
+    "w": 360,
+    "h": 102,
+    "text": "The bays that produce quality surf share the same geometry wherever they are: he"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#getting-there-and-getting-around",
+    "x": 16,
+    "y": 8525,
+    "w": 328,
+    "h": 92,
+    "level": 2,
+    "text": "getting there and getting around"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 16,
+    "y": 8629,
+    "w": 328,
+    "h": 435,
+    "text": "The practical logistics of a Lofoten surf trip are more straightforward than the"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-we-carried",
+    "x": 16,
+    "y": 9112,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9186,
+    "w": 304,
+    "h": 102,
+    "text": "6/5mm hooded wetsuit — integrated hood, sealed seams, chest zip; Patagonia R5 or"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9296,
+    "w": 304,
+    "h": 77,
+    "text": "5mm gloves — Patagonia R3 or similar; erring toward thicker is the right call fo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9381,
+    "w": 304,
+    "h": 77,
+    "text": "5mm split-toe boots with hard sole — for the rock scrambles at Eggum and the out"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9466,
+    "w": 304,
+    "h": 77,
+    "text": "Changing mat and dry robe — non-negotiable for dignity and warmth post-session i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9550,
+    "w": 304,
+    "h": 77,
+    "text": "2L thermos of hot water — for pre-filling the suit before entry; a second thermo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9635,
+    "w": 304,
+    "h": 77,
+    "text": "7'0\" single-fin with thruster option — more volume than home quiver, configured "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9720,
+    "w": 304,
+    "h": 77,
+    "text": "Full set of spare fins and fin key — fin boxes flex in cold water and over-torqu"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9805,
+    "w": 304,
+    "h": 77,
+    "text": "Board sock and nose guard — for the overhead journey through Bodø airport and th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9890,
+    "w": 304,
+    "h": 77,
+    "text": "Yr.no and Windguru saved in browser favourites — local forecast cross-referenced"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 40,
+    "y": 9974,
+    "w": 304,
+    "h": 77,
+    "text": "First-aid kit rated for remote coastal conditions including SAM splint, Israeli "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.aside-list > h3#the-arctic-surf-kit",
+    "x": 16,
+    "y": 10131,
+    "w": 304,
+    "h": 48,
+    "level": 3,
+    "text": "the arctic surf kit"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 40,
+    "y": 10192,
+    "w": 280,
+    "h": 51,
+    "text": "6/5mm hooded wetsuit (sealed seams)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 40,
+    "y": 10251,
+    "w": 280,
+    "h": 26,
+    "text": "5mm gloves + 5mm boots"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 40,
+    "y": 10284,
+    "w": 280,
+    "h": 26,
+    "text": "Changing mat + dry robe"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 40,
+    "y": 10318,
+    "w": 280,
+    "h": 26,
+    "text": "2L hot water thermos"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 40,
+    "y": 10351,
+    "w": 280,
+    "h": 26,
+    "text": "High-volume board (7'0\"+)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 40,
+    "y": 10385,
+    "w": 280,
+    "h": 26,
+    "text": "Spare fins + fin key"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 40,
+    "y": 10419,
+    "w": 280,
+    "h": 26,
+    "text": "Yr.no + Windguru forecasts"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-body > p",
+    "x": 44,
+    "y": 10476,
+    "w": 300,
+    "h": 196,
+    "text": "\"I paddled out at Unstad at 8 a.m. in November. The sun hadn't cleared the mount"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-attribution > p",
+    "x": 44,
+    "y": 10701,
+    "w": 110,
+    "h": 11,
+    "text": "— Morgan L."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading > div.section-heading-title > h2#in-the-field",
+    "x": 16,
+    "y": 10782,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading-link > p > a",
+    "x": 209,
+    "y": 10844,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 16,
+    "y": 10899,
+    "w": 328,
+    "h": 280,
+    "text": "aurora over the lofoten islands — the payoff for sleeping in",
+    "file": "media_1be586d69308beff574f2ca3c1bf401b7f"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 16,
+    "y": 11203,
+    "w": 328,
+    "h": 280,
+    "text": "the surf camp at unstad — a tent in the dunes, wind from the",
+    "file": "media_178ea5ad718cb397bb81dc0a987de4cd6d"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 16,
+    "y": 11507,
+    "w": 328,
+    "h": 280,
+    "text": "walking back from an arctic session — the water was 8°c. wor",
+    "file": "media_12c8981af9e283e71d2ab6ffa950bc0597"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img.gallery-img-wide > picture > img",
+    "x": 16,
+    "y": 11811,
+    "w": 328,
+    "h": 360,
+    "text": "dropping into a wave at a rocky coastal surf spot — the same",
+    "file": "media_1ea5ad419644652717323f43a33803c354"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#more-stories",
+    "x": 16,
+    "y": 12235,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 12297,
+    "w": 328,
+    "h": 433,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 12298,
+    "w": 326,
+    "h": 204,
+    "text": "mountain photography",
+    "file": "media_1133e47f59378ddc186f3a3f410745aa74"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#mountain-photography",
+    "x": 33,
+    "y": 12583,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 12754,
+    "w": 328,
+    "h": 433,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 12755,
+    "w": 326,
+    "h": 204,
+    "text": "ultralight backpacking",
+    "file": "media_11542d7349fe7aaf3224ac0eaa71c09bc9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#ultralight-backpacking",
+    "x": 33,
+    "y": 13040,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 13211,
+    "w": 328,
+    "h": 433,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 13212,
+    "w": 326,
+    "h": 204,
+    "text": "desert survival guide",
+    "file": "media_13f721df562523f0924be582404e750aaf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#desert-survival-guide",
+    "x": 33,
+    "y": 13497,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 16,
+    "y": 13744,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 56,
+    "y": 13746,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 16,
+    "y": 13792,
+    "w": 328,
+    "h": 45,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 16,
+    "y": 13869,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 13900,
+    "w": 328,
+    "h": 46,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 13947,
+    "w": 328,
+    "h": 46,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 13993,
+    "w": 328,
+    "h": 46,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14040,
+    "w": 328,
+    "h": 46,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14086,
+    "w": 328,
+    "h": 46,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 16,
+    "y": 14164,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14196,
+    "w": 328,
+    "h": 46,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14242,
+    "w": 328,
+    "h": 46,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14289,
+    "w": 328,
+    "h": 46,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14335,
+    "w": 328,
+    "h": 46,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14381,
+    "w": 328,
+    "h": 46,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 16,
+    "y": 14460,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14491,
+    "w": 328,
+    "h": 46,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14538,
+    "w": 328,
+    "h": 46,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14584,
+    "w": 328,
+    "h": 46,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14630,
+    "w": 328,
+    "h": 46,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 14677,
+    "w": 328,
+    "h": 46,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 16,
+    "y": 14804,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 16,
+    "y": 14843,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 86,
+    "controls": 21,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "lofoten islands: arctic surfing at the top of the world",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "part one: why lofoten?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "part two: the swell, the break, the season",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "part three: cold water — what it actually demands",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "the breaks in detail: where to surf lofoten",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "the midnight sun and the polar dark: timing your session",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "getting there and getting around",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 10,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "the arctic surf kit",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "in the field",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "more stories",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "mountain photography",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "ultralight backpacking",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "desert survival guide",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 32,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 56,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 230,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 135,
+    "w": 214,
+    "h": 10
+   },
+   {
+    "x": 16,
+    "y": 170,
+    "w": 204,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 205,
+    "w": 193,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 240,
+    "w": 144,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 275,
+    "w": 249,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 311,
+    "w": 254,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 346,
+    "w": 251,
+    "h": 31
+   },
+   {
+    "x": 108,
+    "y": 434,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 108,
+    "y": 459,
+    "w": 197,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 667,
+    "w": 303,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 698,
+    "w": 201,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 743,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 770,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 797,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 824,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 851,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 879,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 906,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 933,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 960,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 987,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1014,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1042,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1069,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1112,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1139,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1166,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1194,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1221,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1248,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1275,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1302,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1330,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1357,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1384,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1411,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1438,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1511,
+    "w": 289,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1542,
+    "w": 228,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1573,
+    "w": 223,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1604,
+    "w": 159,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1649,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1676,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1703,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1730,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1757,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1785,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1812,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1839,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1866,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1893,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1921,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1948,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1991,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2018,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2045,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2072,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2100,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2127,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2154,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2181,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2208,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2236,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2263,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2290,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2317,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2344,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2372,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2415,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2442,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2469,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2496,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2523,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2551,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2578,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2605,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2632,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2659,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2687,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2714,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2741,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2768,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2795,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2855,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2882,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2909,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2936,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2995,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3022,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3050,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3077,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3104,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3131,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3158,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3186,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3213,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3240,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3267,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3294,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3322,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3349,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3376,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3403,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3430,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3457,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3531,
+    "w": 239,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3561,
+    "w": 287,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3592,
+    "w": 158,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3623,
+    "w": 202,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3654,
+    "w": 201,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3699,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3726,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3753,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3780,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3807,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3835,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3862,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3889,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3916,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3943,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3971,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3998,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4025,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4052,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4079,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4122,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4150,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4177,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4204,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4231,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4258,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4286,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4313,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4340,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4367,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4394,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4422,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4449,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4476,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4503,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4530,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4557,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4601,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4628,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4655,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4682,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4709,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4737,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4764,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4791,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4818,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4845,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4873,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4900,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4927,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4954,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4981,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5008,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5036,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5063,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5090,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5117,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5144,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5491,
+    "w": 263,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5513,
+    "w": 327,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5535,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5605,
+    "w": 290,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5636,
+    "w": 296,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5666,
+    "w": 158,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5697,
+    "w": 183,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5742,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5769,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5796,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5824,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5851,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5878,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5905,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5932,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5959,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5987,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6014,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6041,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6068,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6095,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6123,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6150,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6193,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6220,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6247,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6275,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6302,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6329,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6356,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6383,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6410,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6438,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6465,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6492,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6535,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6562,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6590,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6617,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6644,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6671,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6698,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6726,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6753,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6780,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6807,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6834,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6861,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6889,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6916,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6989,
+    "w": 280,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7020,
+    "w": 263,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7051,
+    "w": 246,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7081,
+    "w": 252,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7112,
+    "w": 167,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7157,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7184,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7211,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7239,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7266,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7293,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7320,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7347,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7374,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7402,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7429,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7456,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7483,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7510,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7538,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7565,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7608,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7635,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7662,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7690,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7717,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7744,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7771,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7798,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7825,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7853,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7880,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7907,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7934,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7961,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7989,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8016,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8043,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8389,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8412,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8434,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8456,
+    "w": 223,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8526,
+    "w": 301,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8557,
+    "w": 259,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8587,
+    "w": 160,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8632,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8659,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8687,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8714,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8741,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8768,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8795,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8822,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8850,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8877,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8904,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8931,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8958,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8986,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 9013,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 9040,
+    "w": 51,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 9113,
+    "w": 188,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 9144,
+    "w": 159,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 9188,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9213,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9239,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9265,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9298,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9324,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9349,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9383,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9408,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9434,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9468,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9493,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9519,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9552,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9578,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9604,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9637,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9663,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9688,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9722,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9748,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9773,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9807,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9832,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9858,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9892,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9917,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9943,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9976,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10002,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10028,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 10132,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10156,
+    "w": 46,
+    "h": 22
+   },
+   {
+    "x": 40,
+    "y": 10194,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10219,
+    "w": 53,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10253,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10286,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10320,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10353,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10387,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10421,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 10478,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10506,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10534,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10562,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10590,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10618,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10646,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10701,
+    "w": 110,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 10783,
+    "w": 250,
+    "h": 27
+   },
+   {
+    "x": 209,
+    "y": 10845,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 12232,
+    "w": 279,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 12539,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 12581,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 12603,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 12648,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 12666,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 12684,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 12996,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 13038,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 13060,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 13105,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 13123,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 13141,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 13453,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 13495,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 13517,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 13562,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 13580,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 13598,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 56,
+    "y": 13744,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 13758,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 13791,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 13813,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 13866,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 13911,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 13958,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14004,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14050,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14097,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14161,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 14207,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14253,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14299,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14346,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14392,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14457,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 14502,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14548,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14595,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14641,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14688,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14803,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14841,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 56,
+    "y": 23,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 37,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 24,
+    "y": 135,
+    "w": 214,
+    "h": 10
+   },
+   {
+    "x": 16,
+    "y": 170,
+    "w": 204,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 205,
+    "w": 193,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 240,
+    "w": 144,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 275,
+    "w": 249,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 311,
+    "w": 254,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 346,
+    "w": 251,
+    "h": 31
+   },
+   {
+    "x": 108,
+    "y": 433,
+    "w": 79,
+    "h": 20
+   },
+   {
+    "x": 108,
+    "y": 460,
+    "w": 197,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 667,
+    "w": 303,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 698,
+    "w": 201,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 743,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 770,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 797,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 824,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 851,
+    "w": 253,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 879,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 906,
+    "w": 319,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 933,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 960,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 987,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1014,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1042,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1069,
+    "w": 165,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1112,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1139,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1166,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1194,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1221,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1248,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1275,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1302,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1330,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1357,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1384,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1411,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1438,
+    "w": 58,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1511,
+    "w": 289,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1542,
+    "w": 228,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1573,
+    "w": 223,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1604,
+    "w": 159,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1649,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1676,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1703,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1730,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1757,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1785,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1812,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1839,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1866,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1893,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1921,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1948,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 1991,
+    "w": 254,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2018,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2045,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2072,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2100,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2127,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2154,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2181,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2208,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2236,
+    "w": 303,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2263,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2290,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2317,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2344,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2372,
+    "w": 173,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2415,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2442,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2469,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2496,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2523,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2551,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2578,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2605,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2632,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2659,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2687,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2714,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2741,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2768,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2795,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2855,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2882,
+    "w": 282,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2909,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 2936,
+    "w": 182,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 2995,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3022,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3050,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3077,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3104,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3131,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3158,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3186,
+    "w": 259,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3213,
+    "w": 264,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3240,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3267,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3294,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3322,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3349,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3376,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3403,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3430,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3457,
+    "w": 56,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3531,
+    "w": 239,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3561,
+    "w": 287,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3592,
+    "w": 158,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3623,
+    "w": 202,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3654,
+    "w": 201,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3699,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3726,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3753,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3780,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3807,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3835,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3862,
+    "w": 311,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3889,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3916,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3943,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3971,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 3998,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4025,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4052,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4079,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4122,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4150,
+    "w": 283,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4177,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4204,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4231,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4258,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4286,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4313,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4340,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4367,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4394,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4422,
+    "w": 278,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4449,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4476,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4503,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4530,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4557,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4601,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4628,
+    "w": 299,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4655,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4682,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4709,
+    "w": 315,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4737,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4764,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4791,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4818,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4845,
+    "w": 328,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4873,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4900,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4927,
+    "w": 306,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4954,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 4981,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5008,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5036,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5063,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5090,
+    "w": 308,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5117,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5144,
+    "w": 119,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5491,
+    "w": 263,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5513,
+    "w": 327,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5535,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 5605,
+    "w": 290,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5636,
+    "w": 296,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5666,
+    "w": 158,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5697,
+    "w": 183,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5742,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5769,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5796,
+    "w": 236,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5824,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5851,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5878,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5905,
+    "w": 277,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5932,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5959,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 5987,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6014,
+    "w": 292,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6041,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6068,
+    "w": 274,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6095,
+    "w": 317,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6123,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6150,
+    "w": 81,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6193,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6220,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6247,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6275,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6302,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6329,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6356,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6383,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6410,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6438,
+    "w": 288,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6465,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6492,
+    "w": 160,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6535,
+    "w": 262,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6562,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6590,
+    "w": 244,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6617,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6644,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6671,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6698,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6726,
+    "w": 307,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6753,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6780,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6807,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6834,
+    "w": 289,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6861,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6889,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6916,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6989,
+    "w": 280,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7020,
+    "w": 263,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7051,
+    "w": 246,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7081,
+    "w": 252,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7112,
+    "w": 167,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 7157,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7184,
+    "w": 298,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7211,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7239,
+    "w": 316,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7266,
+    "w": 320,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7293,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7320,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7347,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7374,
+    "w": 321,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7402,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7429,
+    "w": 293,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7456,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7483,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7510,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7538,
+    "w": 322,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7565,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7608,
+    "w": 276,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7635,
+    "w": 323,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7662,
+    "w": 314,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7690,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7717,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7744,
+    "w": 312,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7771,
+    "w": 273,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7798,
+    "w": 267,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7825,
+    "w": 295,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7853,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7880,
+    "w": 258,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7907,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7934,
+    "w": 313,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7961,
+    "w": 304,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 7989,
+    "w": 325,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8016,
+    "w": 302,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8043,
+    "w": 24,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8389,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8412,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8434,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8456,
+    "w": 223,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 8526,
+    "w": 301,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8557,
+    "w": 259,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8587,
+    "w": 160,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8632,
+    "w": 310,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8659,
+    "w": 247,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8687,
+    "w": 309,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8714,
+    "w": 318,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8741,
+    "w": 305,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8768,
+    "w": 324,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8795,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8822,
+    "w": 326,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8850,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8877,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8904,
+    "w": 291,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8931,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8958,
+    "w": 280,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 8986,
+    "w": 301,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 9013,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 9040,
+    "w": 51,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 9113,
+    "w": 188,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 9144,
+    "w": 159,
+    "h": 27
+   },
+   {
+    "x": 40,
+    "y": 9188,
+    "w": 268,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9213,
+    "w": 297,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9239,
+    "w": 296,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9265,
+    "w": 287,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9298,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9324,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9349,
+    "w": 185,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9383,
+    "w": 294,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9408,
+    "w": 272,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9434,
+    "w": 92,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9468,
+    "w": 257,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9493,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9519,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9552,
+    "w": 290,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9578,
+    "w": 286,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9604,
+    "w": 194,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9637,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9663,
+    "w": 231,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9688,
+    "w": 248,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9722,
+    "w": 265,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9748,
+    "w": 300,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9773,
+    "w": 131,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9807,
+    "w": 266,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9832,
+    "w": 285,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9858,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9892,
+    "w": 271,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9917,
+    "w": 240,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9943,
+    "w": 134,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 9976,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10002,
+    "w": 281,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10028,
+    "w": 269,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 10132,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10156,
+    "w": 46,
+    "h": 22
+   },
+   {
+    "x": 40,
+    "y": 10194,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10219,
+    "w": 53,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10253,
+    "w": 188,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10286,
+    "w": 181,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10320,
+    "w": 156,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10353,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10387,
+    "w": 135,
+    "h": 20
+   },
+   {
+    "x": 40,
+    "y": 10421,
+    "w": 197,
+    "h": 20
+   },
+   {
+    "x": 44,
+    "y": 10478,
+    "w": 298,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10506,
+    "w": 259,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10534,
+    "w": 280,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10562,
+    "w": 249,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10590,
+    "w": 257,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10618,
+    "w": 253,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10646,
+    "w": 239,
+    "h": 24
+   },
+   {
+    "x": 44,
+    "y": 10701,
+    "w": 110,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 10783,
+    "w": 250,
+    "h": 27
+   },
+   {
+    "x": 209,
+    "y": 10848,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 12236,
+    "w": 279,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 12542,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 12584,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 12606,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 12651,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 12669,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 12687,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 12999,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 13041,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 13063,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 13108,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 13126,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 13144,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 13456,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 13498,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 13520,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 13565,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 13583,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 13601,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 56,
+    "y": 13747,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 13761,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 13794,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 13817,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 13869,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 13914,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 13961,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14007,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14054,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14100,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14164,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 14210,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14256,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14303,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14349,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14395,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14460,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 14505,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14552,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14598,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14644,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14691,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14806,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 14845,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

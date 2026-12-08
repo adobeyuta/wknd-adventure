@@ -1,0 +1,2393 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-18T04:57:59Z",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/source/css/styles.css",
+      "stardust/current/DESIGN.md",
+      "stardust/current/pages/*.json (22)",
+      "stardust/current/pages/*.html (22)"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.39.4",
+    "mode": "descriptive (current state)",
+    "notes": [
+      "extensions.breakpoints intentionally absent: written later by cap-probe.mjs. Source media queries are documented in DESIGN.md § Layout.",
+      "modules[] are prep-mode § 3 candidates (status \"candidate\"); direct --prep names, promotes or prunes them.",
+      "colorMeta carries no tonalRamp: ramps would be synthesized, not observed."
+    ]
+  },
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-18T04:57:59Z",
+  "title": "Design System: WKND Adventures",
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "primary",
+        "displayName": "Trail Ink",
+        "canonical": "#0f1a14",
+        "cssToken": "--color-black"
+      },
+      "amber": {
+        "role": "secondary",
+        "displayName": "Signal Amber",
+        "canonical": "#e8651a",
+        "cssToken": "--color-amber"
+      },
+      "white": {
+        "role": "background",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "cssToken": "--color-white"
+      },
+      "stone-100": {
+        "role": "surface",
+        "displayName": "Stone 100",
+        "canonical": "#f0ece4",
+        "cssToken": "--color-gray-100"
+      },
+      "stone-200": {
+        "role": "border",
+        "displayName": "Stone 200",
+        "canonical": "#ddd8cf",
+        "cssToken": "--color-gray-200"
+      },
+      "stone-300": {
+        "role": "neutral",
+        "displayName": "Stone 300",
+        "canonical": "#c8c2b8",
+        "cssToken": "--color-gray-300"
+      },
+      "moss-500": {
+        "role": "text-secondary",
+        "displayName": "Moss 500",
+        "canonical": "#7a8a80",
+        "cssToken": "--color-gray-500"
+      },
+      "moss-700": {
+        "role": "neutral",
+        "displayName": "Moss 700",
+        "canonical": "#3d4f45",
+        "cssToken": "--color-gray-700"
+      },
+      "cream": {
+        "role": "hover-surface",
+        "displayName": "Cream",
+        "canonical": "#f5f0e8",
+        "cssToken": "--color-cream"
+      },
+      "footer-muted": {
+        "role": "text-on-ink",
+        "displayName": "Footer Muted",
+        "canonical": "#999999",
+        "cssToken": "--color-gray-500 (overridden inside .inverse-footer)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "h1 in every hero"
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "section h2"
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "h3, ticker items"
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "h6, footer column headings"
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "pill buttons, text buttons"
+      },
+      "tag": {
+        "displayName": "Tag",
+        "purpose": "amber eyebrow pill"
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "hero lead"
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "prose"
+      }
+    },
+    "shadows": [
+      {
+        "name": "offset-amber",
+        "value": "3px 3px 0 0 #e8651a",
+        "purpose": ".button / .button--ghost at rest"
+      },
+      {
+        "name": "offset-amber-hover",
+        "value": "5px 5px 0 0 #e8651a",
+        "purpose": "hover, with translate(-2px,-2px)"
+      },
+      {
+        "name": "offset-white",
+        "value": "3px 3px 0 0 #ffffff",
+        "purpose": "buttons on amber bands"
+      },
+      {
+        "name": "offset-ink",
+        "value": "3px 3px 0 0 #0f1a14",
+        "purpose": ".accent-button at rest"
+      },
+      {
+        "name": "card-lift",
+        "value": "0 4px 20px rgba(0,0,0,.08)",
+        "purpose": "a.card / a.article-card hover"
+      },
+      {
+        "name": "menu-panel",
+        "value": "0 8px 32px rgba(0,0,0,.08)",
+        "purpose": ".nav-megamenu"
+      }
+    ],
+    "motion": [
+      {
+        "name": "transition-fast",
+        "value": "0.15s ease",
+        "purpose": "--transition-fast: button transform/shadow, card hover, tab color"
+      },
+      {
+        "name": "ticker-scroll",
+        "value": "40s linear infinite",
+        "purpose": ".ticker-track marquee; none under prefers-reduced-motion"
+      }
+    ],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.4,
+        1.25,
+        1.333,
+        1.2,
+        1.429
+      ],
+      "matchedScale": null,
+      "basis": "desktop heading tokens 56→40→32→24→20→14 px (--text-5xl…--text-sm)"
+    },
+    "componentStyle": {
+      "buttons": {
+        "primary": {
+          "selector": ".button",
+          "background": "#0f1a14",
+          "color": "#ffffff",
+          "border": "2px solid #0f1a14",
+          "borderRadius": "9999px",
+          "padding": "12px 32px",
+          "fontFamily": "Syncopate",
+          "fontSize": "0.875rem",
+          "fontWeight": 700,
+          "letterSpacing": ".07em",
+          "shadow": "3px 3px 0 0 #e8651a",
+          "hoverDelta": "shadow 3px→5px offset + translate(-2px,-2px)",
+          "onDarkVariant": ".hero-section .button, .inverse-section .button: background #fff, color #0f1a14, shadow amber"
+        },
+        "accent": {
+          "selector": ".accent-button",
+          "background": "#e8651a",
+          "color": "#0f1a14",
+          "border": "2px solid #e8651a",
+          "borderRadius": "9999px",
+          "padding": "12px 32px",
+          "fontWeight": 700,
+          "shadow": "3px 3px 0 0 #0f1a14",
+          "hoverDelta": "shadow 3px→5px offset + translate(-2px,-2px)"
+        },
+        "ghost": {
+          "selector": ".button--ghost",
+          "background": "transparent",
+          "color": "#0f1a14",
+          "border": "2px solid #0f1a14",
+          "borderRadius": "9999px",
+          "padding": "12px 32px",
+          "fontWeight": 700,
+          "shadow": "3px 3px 0 0 #e8651a",
+          "hoverDelta": "fills #0f1a14, text #fff, shadow 5px",
+          "inHero": "transparent, white text, border rgba(255,255,255,.5), ink shadow; hover fills amber with ink text (census hover[2])"
+        },
+        "text": {
+          "selector": ".text-button",
+          "color": "inherit",
+          "fontFamily": "Syncopate",
+          "fontSize": "0.875rem",
+          "fontWeight": 700,
+          "decoration": "underline 1.5px, offset 3px",
+          "hoverDelta": "opacity .65"
+        }
+      },
+      "dualCTAPattern": "accent-then-ghost",
+      "dualCTAEvidence": "home hero: .accent-button \"Explore Adventures\" + .button--ghost \"Read Field Notes\"",
+      "cards": {
+        "selector": ".card, .article-card",
+        "background": "#ffffff",
+        "borderRadius": "20px",
+        "padding": "24px (.card-body) / 24px 16px (.article-card-body)",
+        "shadow": null,
+        "border": "1px solid #ddd8cf",
+        "hover": "background #f5f0e8, border #c8c2b8, shadow 0 4px 20px rgba(0,0,0,.08)",
+        "image": "aspect-ratio 16/10"
+      },
+      "tag": {
+        "selector": ".tag",
+        "background": "#e8651a",
+        "color": "#ffffff",
+        "borderRadius": "9999px",
+        "fontFamily": "Syncopate",
+        "fontSize": "0.65rem",
+        "fontWeight": 600,
+        "letterSpacing": ".05em",
+        "padding": "4px 8px"
+      },
+      "inputs": null,
+      "inputsNote": "No form fields captured on any page (pages/*.json#dynamic.forms empty); site.js binds form[data-subscribe] but no such form was rendered.",
+      "focus": {
+        "outline": "2px solid #0f1a14",
+        "offset": "2px",
+        "onDark": "#ffffff",
+        "source": ":focus-visible; .inverse-section :focus-visible"
+      }
+    },
+    "motifs": {
+      "borderRadius": {
+        "primary": "20px",
+        "secondary": "16px",
+        "pill": "9999px",
+        "primarySources": [
+          "index",
+          "about-html"
+        ],
+        "occurrences": {
+          "9999px": 380,
+          "20px": 294,
+          "16px": 82,
+          "8px": 66,
+          "0px 0px 8px 8px": 44,
+          "50%": 2
+        },
+        "tokens": {
+          "--radius-card": "1.25rem",
+          "--radius-lg": "1rem",
+          "--radius-md": "0.5rem",
+          "--radius-full": "9999px"
+        },
+        "citation": "_computed-styles.json aggregate.motifs.radius"
+      },
+      "shadows": [
+        {
+          "value": "rgb(232, 101, 26) 3px 3px 0px 0px",
+          "count": 108,
+          "uses": "default on .button / .button--ghost (amber offset), incl. the header Subscribe button",
+          "sources": [
+            {
+              "url": "https://wknd-adventures.com/",
+              "selector": "body > div > div > div > div > a"
+            },
+            {
+              "url": "https://wknd-adventures.com/",
+              "selector": "#main-content > section:nth-of-type(2) > div > div > div:nth-of-type(2) > div > a"
+            },
+            {
+              "url": "https://wknd-adventures.com/",
+              "selector": "#main-content > section:nth-of-type(4) > div > div > a:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "rgb(255, 255, 255) 3px 3px 0px 0px",
+          "count": 24,
+          "uses": "buttons on inverse/amber grounds (white offset)",
+          "sources": [
+            {
+              "url": "https://wknd-adventures.com/",
+              "selector": "#main-content > section:nth-of-type(8) > div > div > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://wknd-adventures.com/",
+              "selector": "#main-content > section:nth-of-type(8) > div > div > a:nth-of-type(2)"
+            },
+            {
+              "url": "https://wknd-adventures.com/about.html",
+              "selector": "#main-content > section:nth-of-type(9) > div > div > a:nth-of-type(1)"
+            }
+          ]
+        },
+        {
+          "value": "rgb(15, 26, 20) 3px 3px 0px 0px",
+          "count": 18,
+          "uses": ".accent-button (ink offset)",
+          "sources": [
+            {
+              "url": "https://wknd-adventures.com/",
+              "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > div > a:nth-of-type(1)"
+            },
+            {
+              "url": "https://wknd-adventures.com/",
+              "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > div > a:nth-of-type(2)"
+            },
+            {
+              "url": "https://wknd-adventures.com/basecamp.html",
+              "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > div > a:nth-of-type(1)"
+            }
+          ]
+        }
+      ],
+      "stateShadows": [
+        {
+          "value": "rgb(232, 101, 26) 5px 5px 0px 0px",
+          "uses": "button :hover (offset grows 3→5px with translate(-2px,-2px))",
+          "citation": "_computed-styles.json aggregate.hover[0]; .button:hover"
+        },
+        {
+          "value": "0 4px 20px rgba(0,0,0,.08)",
+          "uses": "a.card:hover / a.article-card:hover",
+          "citation": "styles.css a.article-card:hover,a.card:hover"
+        },
+        {
+          "value": "0 8px 32px rgba(0,0,0,.08)",
+          "uses": ".nav-megamenu panel",
+          "citation": "styles.css .nav-megamenu"
+        }
+      ],
+      "gradients": [
+        {
+          "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.75) 0px, rgba(0, 0, 0, 0.45) 40%, rgba(0, 0, 0, 0.25))",
+          "count": 44,
+          "uses": "hero photo scrim (.hero-bg > .overlay)",
+          "sources": [
+            {
+              "url": "https://wknd-adventures.com/",
+              "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(1) > div"
+            },
+            {
+              "url": "https://wknd-adventures.com/about.html",
+              "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(1) > div"
+            },
+            {
+              "url": "https://wknd-adventures.com/adventures.html",
+              "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(1) > div"
+            }
+          ]
+        }
+      ],
+      "patterns": [
+        {
+          "name": "hero-with-image",
+          "evidence": "full-bleed photo hero with bottom-up black scrim on all 22 pages (12 .hero-section--full at 65vh, 10 article heroes at 55vh)"
+        },
+        {
+          "name": "hard-offset-shadow-buttons",
+          "evidence": "pill buttons with 3px 3px 0 0 offset shadow (108 amber / 24 white / 18 ink in census) that grows to 5px on hover"
+        },
+        {
+          "name": "amber-pill-tag",
+          "evidence": ".tag eyebrow — amber pill, white Syncopate .65rem — above hero and card titles on every page"
+        },
+        {
+          "name": "section-ground-rhythm",
+          "evidence": "sections alternate white / .secondary-section #f0ece4 / .inverse-section #0f1a14 / .accent-section #e8651a"
+        },
+        {
+          "name": "card-grid",
+          "evidence": ".article-card grids (20px radius, 16/10 image) on 18 pages"
+        },
+        {
+          "name": "feature-split",
+          "evidence": ".featured-article 1fr 1fr image+copy on 8 pages"
+        },
+        {
+          "name": "tabbed-card-browser",
+          "evidence": "\"Browse by Activity\" .tab-container with amber-underlined Syncopate tabs on 6 pages"
+        },
+        {
+          "name": "editorial-index",
+          "evidence": "numbered items with 3.5rem amber Syncopate numerals (.editorial-index-number) on 7 pages"
+        },
+        {
+          "name": "faq-accordion",
+          "evidence": ".faq-list on 5 pages"
+        },
+        {
+          "name": "cta-band",
+          "evidence": "centered heading + lead + button group on amber or ink ground, last section on 10 pages"
+        },
+        {
+          "name": "ticker-marquee",
+          "evidence": ".ticker-strip — 40s linear infinite scroll of activity names in 2rem Syncopate between amber rules (index, index-html, basecamp); paused under prefers-reduced-motion"
+        },
+        {
+          "name": "nav-mega",
+          "evidence": "three megamenu triggers (Explore / Stories / Info) with titled link + description tiles"
+        },
+        {
+          "name": "footer-mega",
+          "evidence": "4-column ink footer with 4px amber top rule"
+        }
+      ]
+    },
+    "voice": {
+      "heroHeadline": "Bold Stories. Real Life. Wild Places.",
+      "heroSubcopy": "We document the people, routes, and moments that make the outdoors worth protecting.",
+      "heroImage": {
+        "url": "https://wknd-adventures.com/images/adventures/adobestock-140634652.jpeg",
+        "alt": "Wild mountain landscape at dawn",
+        "source": "img",
+        "domPath": "main#main-content > section.hero-section.hero-section--full > div.hero-bg > img",
+        "localPath": null,
+        "naturalSize": {
+          "width": 1293,
+          "height": 862
+        }
+      },
+      "heroMedium": null,
+      "primaryCTALabel": "Explore Adventures",
+      "ctaSamples": [
+        "Explore Adventures",
+        "Read Field Notes",
+        "Read the Story",
+        "Browse Adventures",
+        "Find a Destination",
+        "Subscribe"
+      ],
+      "navItems": [
+        "Explore",
+        "Stories",
+        "Info",
+        "Subscribe"
+      ],
+      "footerHeadings": [
+        "Explore",
+        "Recent Stories",
+        "Info"
+      ],
+      "firstParagraph": "WKND Adventures is built for people who are serious about the outdoors — but it's not a gatekeeping exercise. If you're planning your first multi-day route, you belong here. If you're a seasoned alpinist looking for detailed beta on a route you haven't done, you belong here too. The depth of the archive is the point. If you know roughly what you want to do but haven't committed to a specific route yet, the Destinations section is the fastest way in. It's organised by region, and every destination page links to every relevant route, gear guide, and field note we've published for that area. Start broad, then go deep.",
+      "firstParagraphSource": "pages/index.json#body[8] (first long-form paragraph; body[1] is the hero lead)",
+      "tone": {
+        "guess": "bold-direct",
+        "evidence": "clipped declaratives and fragments (\"Bold Stories. Real Life. Wild Places.\", \"No brand deals. No desk research. No shortcuts.\", \"This is not optional.\"), first-person-plural team voice (\"We go first\", \"We document everything\"), second-person invitations (\"Your adventure belongs here too.\")"
+      },
+      "voiceTable": {
+        "ctaFrequency": [
+          {
+            "label": "Subscribe",
+            "total": 23,
+            "pageCount": 22,
+            "pages": [
+              "about-html",
+              "adventures-html",
+              "basecamp-html",
+              "blog-alpine-cycling-html",
+              "blog-desert-survival-guide-html",
+              "blog-kayaking-norway-html",
+              "blog-mountain-photography-html",
+              "blog-patagonia-trek-html",
+              "blog-surfing-costa-rica-html",
+              "blog-ultralight-backpacking-html",
+              "blog-wild-swimming-guide-html",
+              "blog-winter-mountaineering-html",
+              "blog-yosemite-rock-climbing-html",
+              "community-html",
+              "destinations-html",
+              "expeditions-html",
+              "faq-html",
+              "field-notes-html",
+              "gear-html",
+              "index",
+              "index-html",
+              "sustainability-html"
+            ]
+          },
+          {
+            "label": "Explore",
+            "total": 22,
+            "pageCount": 22,
+            "pages": [
+              "about-html",
+              "adventures-html",
+              "basecamp-html",
+              "blog-alpine-cycling-html",
+              "blog-desert-survival-guide-html",
+              "blog-kayaking-norway-html",
+              "blog-mountain-photography-html",
+              "blog-patagonia-trek-html",
+              "blog-surfing-costa-rica-html",
+              "blog-ultralight-backpacking-html",
+              "blog-wild-swimming-guide-html",
+              "blog-winter-mountaineering-html",
+              "blog-yosemite-rock-climbing-html",
+              "community-html",
+              "destinations-html",
+              "expeditions-html",
+              "faq-html",
+              "field-notes-html",
+              "gear-html",
+              "index",
+              "index-html",
+              "sustainability-html"
+            ]
+          },
+          {
+            "label": "Get in touch",
+            "total": 1,
+            "pageCount": 1,
+            "pages": [
+              "faq-html"
+            ]
+          },
+          {
+            "label": "Read more",
+            "total": 1,
+            "pageCount": 1,
+            "pages": [
+              "sustainability-html"
+            ]
+          }
+        ],
+        "headingFrequency": [
+          {
+            "text": "Explore",
+            "total": 22,
+            "pageCount": 22,
+            "level": 4
+          },
+          {
+            "text": "Recent Stories",
+            "total": 22,
+            "pageCount": 22,
+            "level": 4
+          },
+          {
+            "text": "Info",
+            "total": 22,
+            "pageCount": 22,
+            "level": 4
+          },
+          {
+            "text": "In the Field",
+            "total": 12,
+            "pageCount": 12,
+            "level": 2
+          },
+          {
+            "text": "W Circuit: 9 Days, 115 km",
+            "total": 11,
+            "pageCount": 11,
+            "level": 3
+          },
+          {
+            "text": "Lofoten Islands: Arctic Surfing and Swell",
+            "total": 11,
+            "pageCount": 11,
+            "level": 3
+          },
+          {
+            "text": "Six Days Through the High Alps by Bike",
+            "total": 11,
+            "pageCount": 11,
+            "level": 3
+          },
+          {
+            "text": "What We Carried",
+            "total": 10,
+            "pageCount": 10,
+            "level": 2
+          },
+          {
+            "text": "More Stories",
+            "total": 10,
+            "pageCount": 10,
+            "level": 2
+          },
+          {
+            "text": "What We Carried",
+            "total": 9,
+            "pageCount": 9,
+            "level": 3
+          },
+          {
+            "text": "Mountain Photography",
+            "total": 8,
+            "pageCount": 8,
+            "level": 3
+          },
+          {
+            "text": "Ultralight Backpacking",
+            "total": 8,
+            "pageCount": 8,
+            "level": 3
+          },
+          {
+            "text": "Desert Survival Guide",
+            "total": 8,
+            "pageCount": 8,
+            "level": 3
+          },
+          {
+            "text": "Why Cold Routes Demand Warm Minds",
+            "total": 6,
+            "pageCount": 6,
+            "level": 3
+          },
+          {
+            "text": "W Circuit, Patagonia",
+            "total": 6,
+            "pageCount": 6,
+            "level": 3
+          },
+          {
+            "text": "First Light on the Valley",
+            "total": 6,
+            "pageCount": 6,
+            "level": 3
+          },
+          {
+            "text": "Browse by Activity",
+            "total": 4,
+            "pageCount": 4,
+            "level": 2
+          },
+          {
+            "text": "Sub-10 lb: What to Cut, What to Keep",
+            "total": 3,
+            "pageCount": 3,
+            "level": 2
+          }
+        ],
+        "toneMetrics": {
+          "headingsTotal": 404,
+          "headingsUppercasePercent": 0,
+          "distinctHeadings": 216,
+          "distinctCtaLabels": 110
+        },
+        "notes": "\"Explore\" in ctaFrequency is the header megamenu trigger button, not a link CTA."
+      },
+      "register": "brand"
+    },
+    "systemComponents": [
+      {
+        "name": "site-header",
+        "kind": "header",
+        "occurrences": 22,
+        "headingSequence": [],
+        "navItems": [
+          "Explore",
+          "Stories",
+          "Info"
+        ],
+        "ctaLabels": [
+          "Subscribe"
+        ],
+        "megamenus": {
+          "Explore": [
+            "Adventures",
+            "Expeditions",
+            "Destinations",
+            "Basecamp"
+          ],
+          "Stories": {
+            "pages": [
+              "Field Notes",
+              "Community"
+            ],
+            "label": "Recent from the Field",
+            "articles": [
+              "W Circuit: 9 Days, 115 km",
+              "Lofoten Islands: Arctic Surfing",
+              "Six Days Through the High Alps by Bike",
+              "The Camera on Your Back"
+            ]
+          },
+          "Info": [
+            "Gear",
+            "Sustainability",
+            "About",
+            "FAQ"
+          ]
+        },
+        "behaviour": "sticky white bar, 1px #ddd8cf bottom rule; megamenus open on hover/focus ≥1025px (site.js mouseenter/leave + :focus-within); ≤1024px full-screen menu via #nav-toggle",
+        "exampleSlug": "index",
+        "exampleSelector": "body > div.navbar",
+        "examplePages": [
+          "index",
+          "about-html",
+          "blog-patagonia-trek-html"
+        ],
+        "domFingerprintHash": null
+      },
+      {
+        "name": "site-footer",
+        "kind": "footer",
+        "occurrences": 22,
+        "headingSequence": [
+          "Explore",
+          "Recent Stories",
+          "Info"
+        ],
+        "ctaLabels": [],
+        "links": {
+          "Explore": [
+            "Adventures",
+            "Expeditions",
+            "Field Notes",
+            "Destinations",
+            "Basecamp"
+          ],
+          "Recent Stories": [
+            "W Circuit, Patagonia",
+            "Lofoten Islands",
+            "High Alps by Bike",
+            "Yosemite Climbing",
+            "Mountain Photography"
+          ],
+          "Info": [
+            "Gear",
+            "Sustainability",
+            "About",
+            "Community",
+            "FAQ"
+          ]
+        },
+        "bottom": [
+          "© 2026 WKND Adventures. All rights reserved.",
+          "Made for the people who go."
+        ],
+        "exampleSlug": "index",
+        "exampleSelector": "body > footer.footer.inverse-footer",
+        "examplePages": [
+          "index",
+          "about-html",
+          "blog-patagonia-trek-html"
+        ],
+        "domFingerprintHash": null
+      },
+      {
+        "name": "skip-link",
+        "kind": "other",
+        "occurrences": 22,
+        "headingSequence": [],
+        "ctaLabels": [
+          "Skip to main content"
+        ],
+        "exampleSlug": "index",
+        "exampleSelector": "body > a.skip-link",
+        "examplePages": [
+          "index",
+          "about-html",
+          "faq-html"
+        ]
+      },
+      {
+        "name": "activity-ticker",
+        "kind": "other",
+        "occurrences": 3,
+        "headingSequence": [],
+        "ctaLabels": [],
+        "items": [
+          "Climbing",
+          "Kayaking",
+          "Cycling",
+          "Desert",
+          "Photography",
+          "Hiking",
+          "Winter",
+          "Surfing",
+          "Expedition",
+          "Wild Swimming"
+        ],
+        "exampleSlug": "index",
+        "exampleSelector": "#main-content > div.ticker-strip",
+        "examplePages": [
+          "index",
+          "index-html",
+          "basecamp-html"
+        ]
+      },
+      {
+        "name": "cta-band",
+        "kind": "cta-band",
+        "occurrences": 10,
+        "headingSequence": [
+          "(varies per page) e.g. \"Ready to plan your next adventure?\"",
+          "\"Still stuck?\"",
+          "\"Gear is only half the story.\""
+        ],
+        "ctaLabels": [
+          "(varies) e.g. Browse Adventures, Find a Destination"
+        ],
+        "matchBasis": "class .button-group--centered in an .accent-section/.inverse-section near the end of <main>",
+        "exampleSlug": "index",
+        "exampleSelector": "#main-content > section:nth-of-type(8)",
+        "examplePages": [
+          "index",
+          "about-html",
+          "faq-html"
+        ]
+      },
+      {
+        "name": "more-stories",
+        "kind": "cross-promo",
+        "occurrences": 10,
+        "headingSequence": [
+          "More Stories"
+        ],
+        "ctaLabels": [],
+        "matchBasis": "3 .article-card links at the end of every article page; not on home",
+        "exampleSlug": "blog-patagonia-trek-html",
+        "exampleSelector": "#main-content > section:nth-of-type(5)",
+        "examplePages": [
+          "blog-alpine-cycling-html",
+          "blog-desert-survival-guide-html",
+          "blog-kayaking-norway-html"
+        ]
+      },
+      {
+        "name": "in-the-field-gallery",
+        "kind": "other",
+        "occurrences": 12,
+        "headingSequence": [
+          "In the Field"
+        ],
+        "ctaLabels": [],
+        "exampleSlug": "index",
+        "exampleSelector": "#main-content > section:nth-of-type(7)",
+        "examplePages": [
+          "index",
+          "index-html",
+          "blog-patagonia-trek-html"
+        ]
+      }
+    ],
+    "modules": [
+      {
+        "id": "candidate-bea35d",
+        "label": "Full-bleed photo hero",
+        "fingerprint": "hero-full",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "background-image",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "eyebrow-tag",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "headline",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "lead",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "ctas",
+            "type": "link[]",
+            "required": false
+          }
+        ],
+        "instanceCount": 12,
+        "pageCount": 12,
+        "instances": [
+          {
+            "slug": "about-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "About WKND"
+          },
+          {
+            "slug": "adventures-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Adventures"
+          },
+          {
+            "slug": "basecamp-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Your Basecamp."
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Community"
+          },
+          {
+            "slug": "destinations-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Destinations"
+          },
+          {
+            "slug": "expeditions-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Expeditions"
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Questions"
+          },
+          {
+            "slug": "field-notes-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Field Notes"
+          },
+          {
+            "slug": "gear-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Gear"
+          },
+          {
+            "slug": "index-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Bold Stories. Real Life. Wild Places."
+          },
+          {
+            "slug": "index",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Bold Stories. Real Life. Wild Places."
+          },
+          {
+            "slug": "sustainability-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Leave It Wilder"
+          }
+        ]
+      },
+      {
+        "id": "candidate-892426",
+        "label": "Article hero with byline",
+        "fingerprint": "article-hero",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "background-image",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "category-tag",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "headline",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "byline-avatar",
+            "type": "image",
+            "required": false
+          },
+          {
+            "name": "byline-name",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "byline-meta",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instanceCount": 10,
+        "pageCount": 10,
+        "instances": [
+          {
+            "slug": "blog-alpine-cycling-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Galibier, Izoard, Telegraphe: Six Days Through the High Alps by Bike"
+          },
+          {
+            "slug": "blog-desert-survival-guide-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "48 Hours in the Sonoran: A Field Guide to Desert Survival"
+          },
+          {
+            "slug": "blog-kayaking-norway-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Lofoten Islands: Arctic Surfing at the Top of the World"
+          },
+          {
+            "slug": "blog-mountain-photography-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "The Camera on Your Back: A Practical and Philosophical Guide"
+          },
+          {
+            "slug": "blog-patagonia-trek-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "W Circuit: 9 Days, 115 km, One Life-Changing Walk"
+          },
+          {
+            "slug": "blog-surfing-costa-rica-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Pavones and Playa Negra: Finding Your Feet on Costa Rica's Breaks"
+          },
+          {
+            "slug": "blog-ultralight-backpacking-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Sub-10 lb: What to Cut, What to Keep"
+          },
+          {
+            "slug": "blog-wild-swimming-guide-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Reading a River: Access, Ethics, and the Joy of Wild Water"
+          },
+          {
+            "slug": "blog-winter-mountaineering-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "Why Cold Routes Demand Warm Minds: A Winter Mountaineering Primer"
+          },
+          {
+            "slug": "blog-yosemite-rock-climbing-html",
+            "selector": "#main-content > section:nth-of-type(1)",
+            "heading": "First Light on the Valley: A Beginner's Guide to Yosemite Climbing"
+          }
+        ]
+      },
+      {
+        "id": "candidate-5d6027",
+        "label": "Featured article split (image + copy)",
+        "fingerprint": "featured-article",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "image",
+            "type": "image",
+            "required": true
+          },
+          {
+            "name": "tag",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "title",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "summary",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "cta",
+            "type": "link",
+            "required": true
+          }
+        ],
+        "instanceCount": 9,
+        "pageCount": 8,
+        "instances": [
+          {
+            "slug": "adventures-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Lofoten Islands: Arctic Surfing at the Top of the World"
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Traversing the Rochefort Ridge: Two Days on Skis Above Chamonix"
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "Reader Dispatches"
+          },
+          {
+            "slug": "destinations-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "W Circuit, Torres del Paine"
+          },
+          {
+            "slug": "field-notes-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "The Camera on Your Back: A Practical and Philosophical Guide"
+          },
+          {
+            "slug": "gear-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Sub-10 lb: What to Cut, What to Keep"
+          },
+          {
+            "slug": "index-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Sub-10 lb: What to Cut, What to Keep"
+          },
+          {
+            "slug": "index",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Sub-10 lb: What to Cut, What to Keep"
+          },
+          {
+            "slug": "sustainability-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Reading a River: Access, Ethics, and the Joy of Wild Water"
+          }
+        ]
+      },
+      {
+        "id": "candidate-c627fc",
+        "label": "Tabbed card browser (Browse by Activity)",
+        "fingerprint": "activity-tabs",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "tabs",
+            "type": "text[]",
+            "required": true
+          },
+          {
+            "name": "cards",
+            "type": "card[]",
+            "required": true,
+            "subSlots": [
+              "image",
+              "tag",
+              "title",
+              "summary",
+              "href"
+            ]
+          }
+        ],
+        "instanceCount": 6,
+        "pageCount": 6,
+        "instances": [
+          {
+            "slug": "adventures-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "Browse by Activity"
+          },
+          {
+            "slug": "basecamp-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Browse by Activity"
+          },
+          {
+            "slug": "expeditions-html",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "Full Accounts"
+          },
+          {
+            "slug": "gear-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "Gear by Activity"
+          },
+          {
+            "slug": "index-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Browse by Activity"
+          },
+          {
+            "slug": "index",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Browse by Activity"
+          }
+        ]
+      },
+      {
+        "id": "candidate-367460",
+        "label": "Article card grid",
+        "fingerprint": "article-card-grid",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "intro",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "cards",
+            "type": "card[]",
+            "required": true,
+            "subSlots": [
+              "image",
+              "tag",
+              "title",
+              "summary",
+              "href"
+            ]
+          }
+        ],
+        "instanceCount": 19,
+        "pageCount": 18,
+        "instances": [
+          {
+            "slug": "about-html",
+            "selector": "#main-content > section:nth-of-type(8)",
+            "heading": "From Our Editors"
+          },
+          {
+            "slug": "adventures-html",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "Recent Reports"
+          },
+          {
+            "slug": "blog-alpine-cycling-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-desert-survival-guide-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-kayaking-norway-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-mountain-photography-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-patagonia-trek-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-surfing-costa-rica-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-ultralight-backpacking-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-wild-swimming-guide-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-winter-mountaineering-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "blog-yosemite-rock-climbing-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "More Stories"
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "From the Wild"
+          },
+          {
+            "slug": "destinations-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "Americas"
+          },
+          {
+            "slug": "destinations-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "Europe"
+          },
+          {
+            "slug": "expeditions-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Our Expeditions"
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(8)",
+            "heading": "Most popular starting points"
+          },
+          {
+            "slug": "field-notes-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "Essential Reading"
+          },
+          {
+            "slug": "sustainability-html",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "Places That Need Our Care"
+          }
+        ]
+      },
+      {
+        "id": "candidate-afb103",
+        "label": "FAQ accordion",
+        "fingerprint": "faq-accordion",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "items",
+            "type": "qa[]",
+            "required": true,
+            "subSlots": [
+              "question",
+              "answer"
+            ]
+          }
+        ],
+        "instanceCount": 9,
+        "pageCount": 5,
+        "instances": [
+          {
+            "slug": "basecamp-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Common Questions"
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(8)",
+            "heading": "Submission FAQ"
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "Planning & Adventures"
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "Contributing Stories"
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "Planning Your Trip"
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "About WKND Content"
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(7)",
+            "heading": "Contributing & Community"
+          },
+          {
+            "slug": "index-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "Quick Answers"
+          },
+          {
+            "slug": "index",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "Quick Answers"
+          }
+        ]
+      },
+      {
+        "id": "candidate-571d3f",
+        "label": "Numbered editorial index",
+        "fingerprint": "editorial-index",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "items",
+            "type": "item[]",
+            "required": true,
+            "subSlots": [
+              "number",
+              "title",
+              "body"
+            ]
+          }
+        ],
+        "instanceCount": 8,
+        "pageCount": 7,
+        "instances": [
+          {
+            "slug": "adventures-html",
+            "selector": "#main-content > section:nth-of-type(7)",
+            "heading": "Adventure by Skill Level"
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "How to Submit"
+          },
+          {
+            "slug": "expeditions-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "What makes an expedition?"
+          },
+          {
+            "slug": "expeditions-html",
+            "selector": "#main-content > section:nth-of-type(7)",
+            "heading": "The Gear You'll Actually Need"
+          },
+          {
+            "slug": "gear-html",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "The Full Breakdown"
+          },
+          {
+            "slug": "index-html",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "How We Work"
+          },
+          {
+            "slug": "index",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "How We Work"
+          },
+          {
+            "slug": "sustainability-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Wild Ethics"
+          }
+        ]
+      },
+      {
+        "id": "candidate-12f81c",
+        "label": "Centered CTA band",
+        "fingerprint": "cta-band",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "ctas",
+            "type": "link[]",
+            "required": true
+          }
+        ],
+        "instanceCount": 11,
+        "pageCount": 10,
+        "instances": [
+          {
+            "slug": "about-html",
+            "selector": "#main-content > section:nth-of-type(9)",
+            "heading": "Your adventure belongs here too."
+          },
+          {
+            "slug": "adventures-html",
+            "selector": "#main-content > section:nth-of-type(8)",
+            "heading": "Know your kit before you go."
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(7)",
+            "heading": "Join in"
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(9)",
+            "heading": "Start reading."
+          },
+          {
+            "slug": "destinations-html",
+            "selector": "#main-content > section:nth-of-type(8)",
+            "heading": "Every destination starts with a good briefing."
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(9)",
+            "heading": "Still stuck?"
+          },
+          {
+            "slug": "field-notes-html",
+            "selector": "#main-content > section:nth-of-type(6)",
+            "heading": "Adventures start here."
+          },
+          {
+            "slug": "gear-html",
+            "selector": "#main-content > section:nth-of-type(9)",
+            "heading": "Gear is only half the story."
+          },
+          {
+            "slug": "index-html",
+            "selector": "#main-content > section:nth-of-type(8)",
+            "heading": "Ready to plan your next adventure?"
+          },
+          {
+            "slug": "index",
+            "selector": "#main-content > section:nth-of-type(8)",
+            "heading": "Ready to plan your next adventure?"
+          },
+          {
+            "slug": "sustainability-html",
+            "selector": "#main-content > section:nth-of-type(9)",
+            "heading": "Go further. Leave it better."
+          }
+        ]
+      },
+      {
+        "id": "candidate-702a3f",
+        "label": "Centered statement band (no CTA)",
+        "fingerprint": "statement-band",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": false
+          }
+        ],
+        "instanceCount": 7,
+        "pageCount": 7,
+        "instances": [
+          {
+            "slug": "about-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "No brand deals. No desk research. No shortcuts."
+          },
+          {
+            "slug": "community-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "One story a month. Chosen by the editors. Written by you."
+          },
+          {
+            "slug": "destinations-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Explore by Region"
+          },
+          {
+            "slug": "faq-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Planning & Adventures"
+          },
+          {
+            "slug": "field-notes-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Written close to the event."
+          },
+          {
+            "slug": "gear-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Buy once. Pack light. Leave nothing."
+          },
+          {
+            "slug": "sustainability-html",
+            "selector": "#main-content > section:nth-of-type(7)",
+            "heading": "Practical Steps for Every Adventurer"
+          }
+        ]
+      },
+      {
+        "id": "candidate-e9d035",
+        "label": "Inverse value-card grid",
+        "fingerprint": "value-cards",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "cards",
+            "type": "card[]",
+            "required": true,
+            "subSlots": [
+              "title",
+              "body"
+            ]
+          }
+        ],
+        "instanceCount": 4,
+        "pageCount": 4,
+        "instances": [
+          {
+            "slug": "about-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "What we believe"
+          },
+          {
+            "slug": "destinations-html",
+            "selector": "#main-content > section:nth-of-type(9)",
+            "heading": "Planning by Season"
+          },
+          {
+            "slug": "gear-html",
+            "selector": "#main-content > section:nth-of-type(8)",
+            "heading": "Three rules we live by"
+          },
+          {
+            "slug": "sustainability-html",
+            "selector": "#main-content > section:nth-of-type(5)",
+            "heading": "The WKND Wild Ethics"
+          }
+        ]
+      },
+      {
+        "id": "candidate-03847d",
+        "label": "\"In the Field\" photo gallery",
+        "fingerprint": "field-gallery",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "link",
+            "type": "link",
+            "required": false
+          },
+          {
+            "name": "images",
+            "type": "image[]",
+            "required": true
+          }
+        ],
+        "instanceCount": 12,
+        "pageCount": 12,
+        "instances": [
+          {
+            "slug": "blog-alpine-cycling-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-desert-survival-guide-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-kayaking-norway-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-mountain-photography-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-patagonia-trek-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-surfing-costa-rica-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-ultralight-backpacking-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-wild-swimming-guide-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-winter-mountaineering-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "blog-yosemite-rock-climbing-html",
+            "selector": "#main-content > section:nth-of-type(4)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "index-html",
+            "selector": "#main-content > section:nth-of-type(7)",
+            "heading": "In the Field"
+          },
+          {
+            "slug": "index",
+            "selector": "#main-content > section:nth-of-type(7)",
+            "heading": "In the Field"
+          }
+        ]
+      },
+      {
+        "id": "candidate-580639",
+        "label": "Gear list + pull-quote band",
+        "fingerprint": "gear-pullquote",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "heading",
+            "type": "text",
+            "required": true
+          },
+          {
+            "name": "gear-list",
+            "type": "text[]",
+            "required": true
+          },
+          {
+            "name": "quote",
+            "type": "text",
+            "required": false
+          },
+          {
+            "name": "attribution",
+            "type": "text",
+            "required": false
+          }
+        ],
+        "instanceCount": 10,
+        "pageCount": 10,
+        "instances": [
+          {
+            "slug": "blog-alpine-cycling-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          },
+          {
+            "slug": "blog-desert-survival-guide-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          },
+          {
+            "slug": "blog-kayaking-norway-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "The Arctic Surf Kit"
+          },
+          {
+            "slug": "blog-mountain-photography-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          },
+          {
+            "slug": "blog-patagonia-trek-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          },
+          {
+            "slug": "blog-surfing-costa-rica-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          },
+          {
+            "slug": "blog-ultralight-backpacking-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          },
+          {
+            "slug": "blog-wild-swimming-guide-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          },
+          {
+            "slug": "blog-winter-mountaineering-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          },
+          {
+            "slug": "blog-yosemite-rock-climbing-html",
+            "selector": "#main-content > section:nth-of-type(3)",
+            "heading": "What We Carried"
+          }
+        ]
+      },
+      {
+        "id": "candidate-a0499f",
+        "label": "Narrow article body",
+        "fingerprint": "article-body",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "body",
+            "type": "richtext",
+            "required": true
+          },
+          {
+            "name": "figures",
+            "type": "image[]",
+            "required": false
+          },
+          {
+            "name": "gear-list",
+            "type": "text[]",
+            "required": false
+          }
+        ],
+        "instanceCount": 10,
+        "pageCount": 10,
+        "instances": [
+          {
+            "slug": "blog-alpine-cycling-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Day 1: The Telegraphe"
+          },
+          {
+            "slug": "blog-desert-survival-guide-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Water: How Much, Where to Find It, How to Carry It"
+          },
+          {
+            "slug": "blog-kayaking-norway-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Part One: Why Lofoten?"
+          },
+          {
+            "slug": "blog-mountain-photography-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Why I Almost Left the Camera"
+          },
+          {
+            "slug": "blog-patagonia-trek-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Days 1–2: Into the Park"
+          },
+          {
+            "slug": "blog-surfing-costa-rica-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Choosing the Right Break"
+          },
+          {
+            "slug": "blog-ultralight-backpacking-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "What Is Base Weight?"
+          },
+          {
+            "slug": "blog-wild-swimming-guide-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Why Wild Water"
+          },
+          {
+            "slug": "blog-winter-mountaineering-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "Why Winter"
+          },
+          {
+            "slug": "blog-yosemite-rock-climbing-html",
+            "selector": "#main-content > section:nth-of-type(2)",
+            "heading": "The Valley and Its Routes"
+          }
+        ]
+      },
+      {
+        "id": "candidate-7fb2ee",
+        "label": "Activity ticker marquee",
+        "fingerprint": "ticker-strip",
+        "status": "candidate",
+        "confidence": "structural (class-sequence match in rendered DOM)",
+        "slots": [
+          {
+            "name": "items",
+            "type": "text[]",
+            "required": true
+          }
+        ],
+        "instanceCount": 3,
+        "pageCount": 3,
+        "instances": [
+          {
+            "slug": "basecamp-html",
+            "selector": "#main-content > div.ticker-strip",
+            "heading": null
+          },
+          {
+            "slug": "index-html",
+            "selector": "#main-content > div.ticker-strip",
+            "heading": null
+          },
+          {
+            "slug": "index",
+            "selector": "#main-content > div.ticker-strip",
+            "heading": null
+          }
+        ]
+      }
+    ],
+    "breakpoints": {
+      "containerMaxWidth": "1200px",
+      "probeWidth": 2560,
+      "shellMaxWidth": null,
+      "caps": [
+        {
+          "kind": "module",
+          "px": 1200,
+          "via": "max-width",
+          "selector": "#main-content > section.hero-section.hero-section--full > div.container.hero-content",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/adventures.html",
+            "https://wknd-adventures.com/about.html",
+            "https://wknd-adventures.com/blog/patagonia-trek.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 993,
+          "via": "fixed",
+          "selector": "section.section.inverse-section > div.container > div.section-heading > h2.h2-heading",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/blog/patagonia-trek.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 832,
+          "via": "max-width",
+          "selector": "#main-content > section.hero-section.hero-section--full > div.container.hero-content > div.hero-content-inner",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/adventures.html",
+            "https://wknd-adventures.com/about.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 768,
+          "via": "max-width",
+          "selector": "#main-content > section.section.inverse-section > div.container.container--narrow",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/adventures.html",
+            "https://wknd-adventures.com/about.html",
+            "https://wknd-adventures.com/blog/patagonia-trek.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 732,
+          "via": "fixed",
+          "selector": "div.grid-layout.desktop-3-column > div.span-2 > blockquote.pull-quote > p.pull-quote-body",
+          "pages": [
+            "https://wknd-adventures.com/blog/patagonia-trek.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 692,
+          "via": "fixed",
+          "selector": "div.container.blog-article-container > div.blog-content.blog-content-body > blockquote > p",
+          "pages": [
+            "https://wknd-adventures.com/blog/patagonia-trek.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 608,
+          "via": "max-width",
+          "selector": "section.hero-section.hero-section--full > div.container.hero-content > div.hero-content-inner > p.paragraph-xl.hero-lead",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/adventures.html",
+            "https://wknd-adventures.com/about.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 552,
+          "via": "fixed",
+          "selector": "section.section.secondary-section > div.container > div.featured-article > div.featured-article-image",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/adventures.html",
+            "https://wknd-adventures.com/about.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 373,
+          "via": "fixed",
+          "selector": "#tab-climbing > div.grid-layout.desktop-3-column > a.article-card",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/adventures.html",
+            "https://wknd-adventures.com/about.html",
+            "https://wknd-adventures.com/blog/patagonia-trek.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 348,
+          "via": "fixed",
+          "selector": "section.section.secondary-section > div.container.container--narrow > div.grid-layout.grid-layout--2col > div.card.card-body",
+          "pages": [
+            "https://wknd-adventures.com/adventures.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 306,
+          "via": "fixed",
+          "selector": "div.container.hero-content > div.hero-content-inner > div.button-group > a.accent-button",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/adventures.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 269,
+          "via": "fixed",
+          "selector": "div.container.hero-content > div.hero-content-inner > div.button-group > a.button--ghost",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/adventures.html",
+            "https://wknd-adventures.com/blog/patagonia-trek.html"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 246,
+          "via": "fixed",
+          "selector": "div.featured-article > div > div.featured-article-footer > a.button",
+          "pages": [
+            "https://wknd-adventures.com/",
+            "https://wknd-adventures.com/about.html"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 0,
+          "selector": "#main-content > section.hero-section.hero-section--full",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 1,
+          "selector": "#main-content > section.section.secondary-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 2,
+          "selector": "#main-content > section.section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 3,
+          "selector": "#main-content > div.ticker-strip",
+          "px": 364
+        },
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 4,
+          "selector": "#main-content > section.section.inverse-section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 5,
+          "selector": "#main-content > section.section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 6,
+          "selector": "#main-content > section.section.secondary-section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 7,
+          "selector": "#main-content > section.section.inverse-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/",
+          "section": 8,
+          "selector": "#main-content > section.section.accent-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/adventures.html",
+          "section": 0,
+          "selector": "#main-content > section.hero-section.hero-section--full",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/adventures.html",
+          "section": 1,
+          "selector": "#main-content > section.section.accent-section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/adventures.html",
+          "section": 2,
+          "selector": "#main-content > section.section.secondary-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/adventures.html",
+          "section": 3,
+          "selector": "#main-content > section.section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/adventures.html",
+          "section": 4,
+          "selector": "#main-content > section.section.secondary-section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/adventures.html",
+          "section": 5,
+          "selector": "#main-content > section.section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/adventures.html",
+          "section": 6,
+          "selector": "#main-content > section.section.secondary-section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/adventures.html",
+          "section": 7,
+          "selector": "#main-content > section.section.inverse-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 0,
+          "selector": "#main-content > section.hero-section.hero-section--full",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 1,
+          "selector": "#main-content > section.section.accent-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 2,
+          "selector": "#main-content > section.section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 3,
+          "selector": "#main-content > section.section.inverse-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 4,
+          "selector": "#main-content > section.section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 5,
+          "selector": "#main-content > section.section.secondary-section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 6,
+          "selector": "#main-content > section.section.inverse-section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 7,
+          "selector": "#main-content > section.section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/about.html",
+          "section": 8,
+          "selector": "#main-content > section.section.accent-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/blog/patagonia-trek.html",
+          "section": 0,
+          "selector": "#main-content > section.hero-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/blog/patagonia-trek.html",
+          "section": 1,
+          "selector": "#main-content > section.section.blog-article-section",
+          "px": 768
+        },
+        {
+          "url": "https://wknd-adventures.com/blog/patagonia-trek.html",
+          "section": 2,
+          "selector": "#main-content > section.section.secondary-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/blog/patagonia-trek.html",
+          "section": 3,
+          "selector": "#main-content > section.section.inverse-section",
+          "px": 1200
+        },
+        {
+          "url": "https://wknd-adventures.com/blog/patagonia-trek.html",
+          "section": 4,
+          "selector": "#main-content > section.section",
+          "px": 1200
+        }
+      ],
+      "capRegister": [],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-11-18T05:01:09.993Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://wknd-adventures.com/",
+          "https://wknd-adventures.com/adventures.html",
+          "https://wknd-adventures.com/about.html",
+          "https://wknd-adventures.com/blog/patagonia-trek.html"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Ink pill with amber hard-offset shadow; default CTA.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Read the Story</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;background:#0f1a14;color:#fff;border:2px solid #0f1a14;border-radius:9999px;padding:.75rem 2rem;font-family:Syncopate,sans-serif;font-weight:700;font-size:.875rem;letter-spacing:.07em;line-height:1;text-decoration:none;box-shadow:3px 3px 0 0 #e8651a;transition:transform .15s ease,box-shadow .15s ease}.ds-btn:hover{box-shadow:5px 5px 0 0 #e8651a;transform:translate(-2px,-2px)}.ds-btn:focus-visible{outline:2px solid #0f1a14;outline-offset:2px}"
+    },
+    {
+      "name": "Accent Button",
+      "kind": "button",
+      "refersTo": "button-accent",
+      "description": "Amber pill with ink offset shadow; hero first CTA.",
+      "html": "<a class=\"ds-btn-accent\" href=\"#\">Explore Adventures</a>",
+      "css": ".ds-btn-accent{display:inline-flex;align-items:center;background:#e8651a;color:#0f1a14;border:2px solid #e8651a;border-radius:9999px;padding:.75rem 2rem;font-family:Syncopate,sans-serif;font-weight:700;font-size:.875rem;letter-spacing:.07em;line-height:1;text-decoration:none;box-shadow:3px 3px 0 0 #0f1a14;transition:transform .15s ease,box-shadow .15s ease}.ds-btn-accent:hover{box-shadow:5px 5px 0 0 #0f1a14;transform:translate(-2px,-2px)}.ds-btn-accent:focus-visible{outline:2px solid #0f1a14;outline-offset:2px}"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Outlined pill; fills ink on hover.",
+      "html": "<a class=\"ds-btn-ghost\" href=\"#\">Browse Gear Guides</a>",
+      "css": ".ds-btn-ghost{display:inline-flex;align-items:center;background:transparent;color:#0f1a14;border:2px solid #0f1a14;border-radius:9999px;padding:.75rem 2rem;font-family:Syncopate,sans-serif;font-weight:700;font-size:.875rem;letter-spacing:.07em;line-height:1;text-decoration:none;box-shadow:3px 3px 0 0 #e8651a;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}.ds-btn-ghost:hover{background:#0f1a14;color:#fff;box-shadow:5px 5px 0 0 #e8651a;transform:translate(-2px,-2px)}.ds-btn-ghost:focus-visible{outline:2px solid #0f1a14;outline-offset:2px}"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Amber eyebrow pill above headlines and card titles.",
+      "html": "<span class=\"ds-tag\">Gear Guide · Hiking</span>",
+      "css": ".ds-tag{display:inline-flex;align-items:center;background:#e8651a;color:#fff;border-radius:9999px;padding:.25rem .5rem;font-family:Syncopate,sans-serif;font-size:.65rem;font-weight:600;letter-spacing:.05em}"
+    },
+    {
+      "name": "Article Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "White 20px card, stone border, 16/10 image; cream on hover.",
+      "html": "<a class=\"ds-card\" href=\"#\"><div class=\"ds-card-img\"></div><div class=\"ds-card-body\"><span class=\"ds-tag\">Winter</span><h3>Why Cold Routes Demand Warm Minds</h3><p>Winter mountaineering primer</p></div></a>",
+      "css": ".ds-card{display:block;background:#fff;border:1px solid #ddd8cf;border-radius:20px;overflow:hidden;color:#0f1a14;text-decoration:none;transition:background-color .15s ease,border-color .15s ease,box-shadow .15s ease}.ds-card:hover{background:#f5f0e8;border-color:#c8c2b8;box-shadow:0 4px 20px rgba(0,0,0,.08)}.ds-card-img{aspect-ratio:16/10;background:#f0ece4}.ds-card-body{display:flex;flex-direction:column;gap:.75rem;padding:1.5rem 1rem}.ds-card-body h3{font-family:Syncopate,sans-serif;font-weight:700;font-size:1.25rem;line-height:1.1;margin:0}.ds-card-body p{font-family:\"Instrument Sans\",sans-serif;font-size:.875rem;color:#7a8a80;margin:0}.ds-tag{align-self:flex-start;background:#e8651a;color:#fff;border-radius:9999px;padding:.25rem .5rem;font-family:Syncopate,sans-serif;font-size:.65rem;font-weight:600;letter-spacing:.05em}"
+    },
+    {
+      "name": "Activity Tabs",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Syncopate tab row with 4px amber active underline.",
+      "html": "<div class=\"ds-tabs\"><button class=\"ds-tab is-active\">Climbing</button><button class=\"ds-tab\">Water</button><button class=\"ds-tab\">Cycling</button><button class=\"ds-tab\">Hiking</button></div>",
+      "css": ".ds-tabs{display:flex}.ds-tab{background:none;border:none;border-bottom:4px solid transparent;color:#c8c2b8;cursor:pointer;font-family:Syncopate,sans-serif;font-size:1.25rem;font-weight:700;letter-spacing:-.01em;line-height:1.1;padding:.5rem 2rem .5rem 0;transition:color .15s ease,border-color .15s ease}.ds-tab:hover{color:#7a8a80}.ds-tab.is-active{border-bottom-color:#e8651a;color:#0f1a14}.ds-tab:focus-visible{outline:2px solid #0f1a14;outline-offset:2px}"
+    },
+    {
+      "name": "Activity Ticker",
+      "kind": "custom",
+      "refersTo": null,
+      "description": "Infinite Syncopate marquee between amber rules.",
+      "html": "<div class=\"ds-ticker\"><div class=\"ds-ticker-track\"><span>Climbing</span><span class=\"sep\">·</span><span>Kayaking</span><span class=\"sep\">·</span><span>Cycling</span><span class=\"sep\">·</span><span>Desert</span><span class=\"sep\">·</span><span>Climbing</span><span class=\"sep\">·</span><span>Kayaking</span><span class=\"sep\">·</span><span>Cycling</span><span class=\"sep\">·</span><span>Desert</span></div></div>",
+      "css": ".ds-ticker{overflow:hidden;border-top:1px solid #e8651a;border-bottom:1px solid #e8651a;padding-block:1rem}.ds-ticker-track{display:flex;align-items:center;gap:2rem;width:max-content;white-space:nowrap;font-family:Syncopate,sans-serif;font-size:2rem;font-weight:700;letter-spacing:-.02em;line-height:1;color:#0f1a14;animation:ds-ticker 40s linear infinite}.ds-ticker .sep{color:#e8651a;font-size:1.5rem}@keyframes ds-ticker{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.ds-ticker-track{animation:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Field Dispatch",
+    "overview": "WKND Adventures reads as a printed adventure magazine pushed through a bold, poster-like web skin. Every page opens on a full-bleed landscape photograph under a black bottom-up scrim, with a wide, extended Syncopate headline in white and an amber pill eyebrow above it. Below the hero, the page is a stack of full-width bands whose grounds rotate between white, warm stone (`#f0ece4`), near-black ink (`#0f1a14`) and signal amber (`#e8651a`); the color change is what separates sections, not rules or whitespace alone.\n\nThe system is two-voiced. Syncopate (700, wide and all-caps in feel) carries every heading, button, tab, tag, numeral and the wordmark; Instrument Sans carries all reading text at a generous 1.6 line-height. Interaction is tactile and slightly playful: pill buttons sit on hard, blurless offset shadows (3px 3px 0 0) that grow to 5px while the button lifts by 2px on hover. Cards are quiet by contrast — white, 20px radius, a 1px stone border, no resting shadow.\n\nDensity is editorial-medium: sections pad 64px vertically (32px on phones) inside a 1200px container; long-form articles narrow to 48rem.",
+    "keyCharacteristics": [
+      "Full-bleed photo hero with a black gradient scrim on all 22 pages (65vh section heroes, 55vh article heroes).",
+      "Wide Syncopate display type for all headings and UI labels; Instrument Sans for prose.",
+      "Hard-offset, zero-blur shadows on pill buttons (amber on ink buttons, ink on amber buttons).",
+      "Section grounds alternate white / stone / ink / amber.",
+      "Amber is the single saturated hue; everything else is ink, white and warm stone-green neutrals."
+    ],
+    "rules": [
+      {
+        "name": "The One Signal Rule",
+        "body": "Amber is the only chromatic color in the system; every other value is ink, white or a warm stone/moss neutral.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Voice Rule",
+        "body": "Syncopate is the voice of structure and action (headings, buttons, tabs, tags, numerals, wordmark); Instrument Sans is the voice of reading. They are never swapped.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hard-Offset Rule",
+        "body": "Buttons cast a solid, zero-blur offset shadow in a contrasting brand color; the shadow grows on hover instead of softening.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** open every page with a full-bleed photograph under the black gradient scrim and a white Syncopate headline with an amber `.tag` eyebrow.",
+      "**Do** set every heading, button, tab, tag and numeral in Syncopate 700, and all prose in Instrument Sans at line-height 1.6.",
+      "**Do** give pill buttons a 3px 3px 0 0 hard offset shadow in a contrasting brand color, growing to 5px with a 2px lift on hover.",
+      "**Do** separate sections by ground color — white, stone `#f0ece4`, ink `#0f1a14`, amber `#e8651a`.",
+      "**Do** keep cards flat at rest: white, 20px radius, 1px `#ddd8cf` border."
+    ],
+    "donts": [
+      "**Don't** introduce a second saturated hue; amber is the only signal color.",
+      "**Don't** blur button shadows; the incumbent never does.",
+      "**Don't** set body copy in Syncopate."
+    ]
+  }
+}

@@ -1,0 +1,5686 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T09:11:47.340Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/blog/ultralight-backpacking.html",
+  "at": "2026-11-18T09:11:24.491Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7996,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 24,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/blog/ultralight-backpacking.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > button.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 495,
+    "text": "dawn sky from inside a tent pitched on frenchman",
+    "file": "adobestock-257541512"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > span.tag",
+    "x": 144,
+    "y": 171,
+    "w": 174,
+    "h": 25,
+    "text": "Gear Guide · Hiking"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content > div.container > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 144,
+    "y": 212,
+    "w": 1152,
+    "h": 123,
+    "level": 1,
+    "text": "sub-10 lb: what to cut, what to keep"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div.avatar > img",
+    "x": 144,
+    "y": 372,
+    "w": 80,
+    "h": 80,
+    "text": "taylor b.",
+    "file": "justin-barr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-name",
+    "x": 236,
+    "y": 388,
+    "w": 168,
+    "h": 26,
+    "text": "Taylor B."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline > div > p.article-byline-meta",
+    "x": 236,
+    "y": 414,
+    "w": 168,
+    "h": 22,
+    "text": "August 2025 · 6 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 618,
+    "w": 720,
+    "h": 109,
+    "text": "Ultralight backpacking is not a gear fetish. It is a philosophy with practical c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 775,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what is base weight?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 831,
+    "w": 720,
+    "h": 163,
+    "text": "Base weight is everything in your pack except food, water, and fuel — the items "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1010,
+    "w": 720,
+    "h": 82,
+    "text": "The sub-10 lb target is achievable without spending thousands of dollars, but it"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 1139,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "the big three: shelter, sleep system, pack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1239,
+    "w": 720,
+    "h": 82,
+    "text": "These three items represent 70–80% of a traditional pack's base weight. They are"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h3",
+    "x": 360,
+    "y": 1353,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "shelter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1396,
+    "w": 720,
+    "h": 136,
+    "text": "A traditional 3-person dome tent weighs 2–3 kg. A quality ultralight shelter — Z"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h3",
+    "x": 360,
+    "y": 1564,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "sleep system"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1607,
+    "w": 720,
+    "h": 109,
+    "text": "A quilt (no hood, no zip, sewn-footbox) replaces a mummy bag and can save 300–50"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h3",
+    "x": 360,
+    "y": 1748,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "pack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 1791,
+    "w": 720,
+    "h": 109,
+    "text": "A traditional 65L pack with a frame, hipbelt, and all the organizational compart"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > blockquote > p",
+    "x": 388,
+    "y": 1932,
+    "w": 692,
+    "h": 27,
+    "text": "\"Every gram you carry is a tax on every step. File your return carefully.\""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2007,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "kitchen and water"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2063,
+    "w": 720,
+    "h": 136,
+    "text": "Going stoveless — eating only foods that don't require cooking — is the most div"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2215,
+    "w": 720,
+    "h": 82,
+    "text": "For trips longer than three days, a hot meal matters for morale. The BRS-3000T c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2313,
+    "w": 720,
+    "h": 109,
+    "text": "For water, the Sawyer Squeeze filter (97g) is the standard ultralight solution: "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2469,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "the cuts you'll resist"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2561,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "when to ignore all this"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2661,
+    "w": 720,
+    "h": 109,
+    "text": "Winter backpacking requires insulation, redundancy, and safety gear that makes s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 2786,
+    "w": 720,
+    "h": 109,
+    "text": "Ultralight principles are tools, not dogma. The goal is not the lowest number on"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 2943,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "the spreadsheet is not enough: why you have to shake out the pack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3087,
+    "w": 720,
+    "h": 136,
+    "text": "Every serious ultralight hiker I know has a gear spreadsheet. Mine lists 47 item"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3087,
+    "w": 720,
+    "h": 136,
+    "label": "count item",
+    "value": "47",
+    "via": "count"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3239,
+    "w": 720,
+    "h": 190,
+    "text": "The first time I did this seriously, before a Sierra Nevada traverse in late sum"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 3445,
+    "w": 720,
+    "h": 109,
+    "text": "Weigh everything, once, before every significant trip. Not just new purchases. E"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > img.gallery-img--wide",
+    "x": 0,
+    "y": 3602,
+    "w": 1440,
+    "h": 520,
+    "text": "two alpinists on the rochefort ridge traverse, france — movi",
+    "file": "alpinists-rochefort-ridge"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > figure > figcaption",
+    "x": 336,
+    "y": 4122,
+    "w": 768,
+    "h": 34,
+    "text": "The mountain changes when you're not fighting your pack. The weight you cut come"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 4204,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "clothing systems: where most people have four extra items"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4348,
+    "w": 720,
+    "h": 136,
+    "text": "The clothing mistake is not bringing too many items of one type. It's bringing t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4500,
+    "w": 720,
+    "h": 136,
+    "text": "For a three-season trip in variable conditions, the functional clothing list is "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > p",
+    "x": 360,
+    "y": 4652,
+    "w": 720,
+    "h": 218,
+    "text": "Footwear deserves its own note. The industry push toward lightweight trail runne"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.blog-article-container > div.blog-content.blog-content-body > h2",
+    "x": 360,
+    "y": 4918,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 4974,
+    "w": 696,
+    "h": 51,
+    "text": "DCF tarp-tent (two-person, single-wall, requires trekking poles) — 430g, no grou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5033,
+    "w": 696,
+    "h": 51,
+    "text": "Down quilt rated to 5°C — 380g; warmer quilts exist but this covers three-season"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5092,
+    "w": 696,
+    "h": 26,
+    "text": "Frameless hyperlite pack (38L) — 534g empty; pack only what fits, discipline bui"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5126,
+    "w": 696,
+    "h": 51,
+    "text": "Synthetic insulated jacket (not down) — lighter than equivalent down at moderate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5185,
+    "w": 696,
+    "h": 26,
+    "text": "Lightweight hardshell jacket, 2.5-layer — 380g; no pit zips, no embroidery, just"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5218,
+    "w": 696,
+    "h": 51,
+    "text": "Trail runners (low-cut, stiff midsole) — weighed and chosen over boots; saved 40"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5278,
+    "w": 696,
+    "h": 26,
+    "text": "Titanium pot (750ml, handles fold flat) — also serves as cup; no separate mug"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5311,
+    "w": 696,
+    "h": 26,
+    "text": "BRS-3000T canister stove — 25g; bring one canister per four days per person"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5345,
+    "w": 696,
+    "h": 26,
+    "text": "Sawyer Squeeze water filter — 97g; backflush after every three days of heavy sil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content.blog-content-body > ul.blog-gear-list > li",
+    "x": 384,
+    "y": 5378,
+    "w": 696,
+    "h": 51,
+    "text": "Closed-cell foam sleeping pad (Z-fold, 3/4 length) — 185g; supplement with pack "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div > h3.h3-heading.utility-margin-bottom-md",
+    "x": 144,
+    "y": 5574,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5656,
+    "w": 344,
+    "h": 26,
+    "text": "Zpacks Duplex tent (430g)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5690,
+    "w": 344,
+    "h": 26,
+    "text": "EE Enigma quilt (400g at 10°C)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5723,
+    "w": 344,
+    "h": 26,
+    "text": "Hyperlite 2400 pack (534g)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5757,
+    "w": 344,
+    "h": 26,
+    "text": "BRS-3000T stove (25g)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5790,
+    "w": 344,
+    "h": 26,
+    "text": "Sawyer Squeeze filter (97g)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5824,
+    "w": 344,
+    "h": 26,
+    "text": "3× titanium tent stakes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > ul.blog-gear-list > li",
+    "x": 168,
+    "y": 5858,
+    "w": 344,
+    "h": 26,
+    "text": "Nano Trowel (cat-hole digging)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > p.pull-quote-body",
+    "x": 564,
+    "y": 5681,
+    "w": 732,
+    "h": 56,
+    "text": "\"The gear dump before every trip reveals 20% you don't remember packing. Confron"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.span-2 > blockquote.pull-quote > cite.pull-quote-attribution",
+    "x": 564,
+    "y": 5766,
+    "w": 104,
+    "h": 11,
+    "text": "— Taylor B."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 6019,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > a.text-button",
+    "x": 1161,
+    "y": 6037,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 144,
+    "y": 6107,
+    "w": 368,
+    "h": 280,
+    "text": "gear check before departure — every piece of protection earn",
+    "file": "climber-gear-rope"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 536,
+    "y": 6107,
+    "w": 368,
+    "h": 280,
+    "text": "snowy winter dawn on the teton range, grand teton national p",
+    "file": "adobestock-93049279"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > img.gallery-img",
+    "x": 928,
+    "y": 6107,
+    "w": 368,
+    "h": 280,
+    "text": "big country, small pack — the trade-off is planning and disc",
+    "file": "hiker-anapurna"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.utility-margin-top-lg > img.gallery-img.gallery-img--wide",
+    "x": 144,
+    "y": 6411,
+    "w": 1152,
+    "h": 360,
+    "text": "tent pitched in snow at a high-altitude ski touring camp",
+    "file": "skitouring8sjoeberg"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 144,
+    "y": 6899,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 144,
+    "y": 6975,
+    "w": 368,
+    "h": 498,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 145,
+    "y": 6976,
+    "w": 366,
+    "h": 229,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "adobestock-231698835"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 161,
+    "y": 7286,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 536,
+    "y": 6975,
+    "w": 368,
+    "h": 498,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 537,
+    "y": 6976,
+    "w": 366,
+    "h": 229,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "surfer-wave-02"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 553,
+    "y": 7286,
+    "w": 334,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 928,
+    "y": 6975,
+    "w": 368,
+    "h": 498,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 929,
+    "y": 6976,
+    "w": 366,
+    "h": 229,
+    "text": "alpine cycling through the high passes",
+    "file": "adobestock-261097343"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 945,
+    "y": 7286,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 184,
+    "y": 7607,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 7653,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 440,
+    "y": 7605,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7637,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7675,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7713,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7752,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 440,
+    "y": 7790,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 736,
+    "y": 7605,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7637,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7675,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7713,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7752,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 736,
+    "y": 7790,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 1032,
+    "y": 7605,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7637,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7675,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7713,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7752,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 1032,
+    "y": 7790,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 144,
+    "y": 7910,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 1115,
+    "y": 7910,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 97,
+    "controls": 25,
+    "total": 0
+   },
+   "groups": []
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.live/blog/ultralight-backpacking",
+  "at": "2026-11-18T09:11:47.198Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7996,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 144,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 144,
+    "y": 21,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "text": "explore"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 324,
+    "y": 20,
+    "w": 84,
+    "h": 34,
+    "label": "trigger",
+    "value": "explore",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "text": "stories"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 416,
+    "y": 20,
+    "w": 80,
+    "h": 34,
+    "label": "trigger",
+    "value": "stories",
+    "via": "trigger"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "text": "info"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav-menu-list > li.nav-menu-list-item.nav-megamenu-item > div.nav-link.nav-megamenu-trigger",
+    "x": 504,
+    "y": 20,
+    "w": 59,
+    "h": 34,
+    "label": "trigger",
+    "value": "info",
+    "via": "trigger"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-right > p.button-wrapper > a.button.primary",
+    "x": 1113,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 1440,
+    "h": 495,
+    "text": "dawn sky from inside a tent pitched on frenchman",
+    "file": "media_11542d7349fe7aaf3224ac0eaa71c09bc9"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-eyebrow > p",
+    "x": 144,
+    "y": 171,
+    "w": 174,
+    "h": 25,
+    "text": "Gear Guide · Hiking"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.hero-title > h1#sub-10-lb-what-to-cut-what-to-keep",
+    "x": 144,
+    "y": 212,
+    "w": 1152,
+    "h": 123,
+    "level": 1,
+    "text": "sub-10 lb: what to cut, what to keep"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.avatar > picture > img",
+    "x": 144,
+    "y": 372,
+    "w": 80,
+    "h": 80,
+    "text": "taylor b.",
+    "file": "media_17d56677293ed4c3fcfd3ec3bfe4e4dcdb"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-name > p",
+    "x": 236,
+    "y": 387,
+    "w": 168,
+    "h": 26,
+    "text": "Taylor B."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-byline-text > div.article-byline-meta > p",
+    "x": 236,
+    "y": 415,
+    "w": 168,
+    "h": 22,
+    "text": "August 2025 · 6 min read"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 618,
+    "w": 720,
+    "h": 109,
+    "text": "Ultralight backpacking is not a gear fetish. It is a philosophy with practical c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-is-base-weight",
+    "x": 360,
+    "y": 775,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what is base weight?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 831,
+    "w": 720,
+    "h": 163,
+    "text": "Base weight is everything in your pack except food, water, and fuel — the items "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1010,
+    "w": 720,
+    "h": 82,
+    "text": "The sub-10 lb target is achievable without spending thousands of dollars, but it"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-big-three-shelter-sleep-system-pack",
+    "x": 360,
+    "y": 1139,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "the big three: shelter, sleep system, pack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1239,
+    "w": 720,
+    "h": 82,
+    "text": "These three items represent 70–80% of a traditional pack's base weight. They are"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h3#shelter",
+    "x": 360,
+    "y": 1353,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "shelter"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1396,
+    "w": 720,
+    "h": 136,
+    "text": "A traditional 3-person dome tent weighs 2–3 kg. A quality ultralight shelter — Z"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h3#sleep-system",
+    "x": 360,
+    "y": 1564,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "sleep system"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1607,
+    "w": 720,
+    "h": 109,
+    "text": "A quilt (no hood, no zip, sewn-footbox) replaces a mummy bag and can save 300–50"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h3#pack",
+    "x": 360,
+    "y": 1748,
+    "w": 720,
+    "h": 35,
+    "level": 3,
+    "text": "pack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 1791,
+    "w": 720,
+    "h": 109,
+    "text": "A traditional 65L pack with a frame, hipbelt, and all the organizational compart"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > blockquote > p",
+    "x": 388,
+    "y": 1932,
+    "w": 692,
+    "h": 27,
+    "text": "\"Every gram you carry is a tax on every step. File your return carefully.\""
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#kitchen-and-water",
+    "x": 360,
+    "y": 2007,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "kitchen and water"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2063,
+    "w": 720,
+    "h": 136,
+    "text": "Going stoveless — eating only foods that don't require cooking — is the most div"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2215,
+    "w": 720,
+    "h": 82,
+    "text": "For trips longer than three days, a hot meal matters for morale. The BRS-3000T c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2313,
+    "w": 720,
+    "h": 109,
+    "text": "For water, the Sawyer Squeeze filter (97g) is the standard ultralight solution: "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-cuts-youll-resist",
+    "x": 360,
+    "y": 2469,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "the cuts you'll resist"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#when-to-ignore-all-this",
+    "x": 360,
+    "y": 2561,
+    "w": 720,
+    "h": 88,
+    "level": 2,
+    "text": "when to ignore all this"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2661,
+    "w": 720,
+    "h": 109,
+    "text": "Winter backpacking requires insulation, redundancy, and safety gear that makes s"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 2786,
+    "w": 720,
+    "h": 109,
+    "text": "Ultralight principles are tools, not dogma. The goal is not the lowest number on"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#the-spreadsheet-is-not-enough-why-you-have-to-shake-out-the-pack",
+    "x": 360,
+    "y": 2943,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "the spreadsheet is not enough: why you have to shake out the pack"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3087,
+    "w": 720,
+    "h": 136,
+    "text": "Every serious ultralight hiker I know has a gear spreadsheet. Mine lists 47 item"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3087,
+    "w": 720,
+    "h": 136,
+    "label": "count item",
+    "value": "47",
+    "via": "count"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3239,
+    "w": 720,
+    "h": 190,
+    "text": "The first time I did this seriously, before a Sierra Nevada traverse in late sum"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 3445,
+    "w": 720,
+    "h": 109,
+    "text": "Weigh everything, once, before every significant trip. Not just new purchases. E"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 0,
+    "y": 3602,
+    "w": 1440,
+    "h": 520,
+    "text": "two alpinists on the rochefort ridge traverse, france — movi",
+    "file": "media_1e85c050c404d80ffd974435156e60c960"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.blog-figure > figcaption.blog-figure-caption > p",
+    "x": 336,
+    "y": 4122,
+    "w": 768,
+    "h": 34,
+    "text": "The mountain changes when you're not fighting your pack. The weight you cut come"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#clothing-systems-where-most-people-have-four-extra-items",
+    "x": 360,
+    "y": 4204,
+    "w": 720,
+    "h": 132,
+    "level": 2,
+    "text": "clothing systems: where most people have four extra items"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4348,
+    "w": 720,
+    "h": 136,
+    "text": "The clothing mistake is not bringing too many items of one type. It's bringing t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4500,
+    "w": 720,
+    "h": 136,
+    "text": "For a three-season trip in variable conditions, the functional clothing list is "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > p",
+    "x": 360,
+    "y": 4652,
+    "w": 720,
+    "h": 218,
+    "text": "Footwear deserves its own note. The industry push toward lightweight trail runne"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-body.block > div.blog-content > h2#what-we-carried",
+    "x": 360,
+    "y": 4918,
+    "w": 720,
+    "h": 44,
+    "level": 2,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 4974,
+    "w": 696,
+    "h": 51,
+    "text": "DCF tarp-tent (two-person, single-wall, requires trekking poles) — 430g, no grou"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5033,
+    "w": 696,
+    "h": 51,
+    "text": "Down quilt rated to 5°C — 380g; warmer quilts exist but this covers three-season"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5092,
+    "w": 696,
+    "h": 26,
+    "text": "Frameless hyperlite pack (38L) — 534g empty; pack only what fits, discipline bui"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5126,
+    "w": 696,
+    "h": 51,
+    "text": "Synthetic insulated jacket (not down) — lighter than equivalent down at moderate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5185,
+    "w": 696,
+    "h": 26,
+    "text": "Lightweight hardshell jacket, 2.5-layer — 380g; no pit zips, no embroidery, just"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5218,
+    "w": 696,
+    "h": 51,
+    "text": "Trail runners (low-cut, stiff midsole) — weighed and chosen over boots; saved 40"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5278,
+    "w": 696,
+    "h": 26,
+    "text": "Titanium pot (750ml, handles fold flat) — also serves as cup; no separate mug"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5311,
+    "w": 696,
+    "h": 26,
+    "text": "BRS-3000T canister stove — 25g; bring one canister per four days per person"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5345,
+    "w": 696,
+    "h": 26,
+    "text": "Sawyer Squeeze water filter — 97g; backflush after every three days of heavy sil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.blog-content > ul > li",
+    "x": 384,
+    "y": 5378,
+    "w": 696,
+    "h": 51,
+    "text": "Closed-cell foam sleeping pad (Z-fold, 3/4 length) — 185g; supplement with pack "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.aside-list > h3#what-we-carried-1",
+    "x": 144,
+    "y": 5574,
+    "w": 368,
+    "h": 70,
+    "level": 3,
+    "text": "what we carried"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5656,
+    "w": 344,
+    "h": 26,
+    "text": "Zpacks Duplex tent (430g)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5690,
+    "w": 344,
+    "h": 26,
+    "text": "EE Enigma quilt (400g at 10°C)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5723,
+    "w": 344,
+    "h": 26,
+    "text": "Hyperlite 2400 pack (534g)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5757,
+    "w": 344,
+    "h": 26,
+    "text": "BRS-3000T stove (25g)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5790,
+    "w": 344,
+    "h": 26,
+    "text": "Sawyer Squeeze filter (97g)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5824,
+    "w": 344,
+    "h": 26,
+    "text": "3× titanium tent stakes"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.aside-list > ul > li",
+    "x": 168,
+    "y": 5858,
+    "w": 344,
+    "h": 26,
+    "text": "Nano Trowel (cat-hole digging)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-body > p",
+    "x": 564,
+    "y": 5681,
+    "w": 732,
+    "h": 56,
+    "text": "\"The gear dump before every trip reveals 20% you don't remember packing. Confron"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "blockquote.pull-quote > div.pull-quote-attribution > p",
+    "x": 564,
+    "y": 5766,
+    "w": 104,
+    "h": 11,
+    "text": "— Taylor B."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading > div.section-heading-title > h2#in-the-field",
+    "x": 144,
+    "y": 6019,
+    "w": 993,
+    "h": 44,
+    "level": 2,
+    "text": "in the field"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section-heading-link > p > a",
+    "x": 1161,
+    "y": 6037,
+    "w": 135,
+    "h": 22,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 144,
+    "y": 6107,
+    "w": 368,
+    "h": 280,
+    "text": "gear check before departure — every piece of protection earn",
+    "file": "media_1436bbd1160adbf92d47b71fb254433515"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 536,
+    "y": 6107,
+    "w": 368,
+    "h": 280,
+    "text": "snowy winter dawn on the teton range, grand teton national p",
+    "file": "media_1b6dee852ce987f4625fee72d141802afe"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img > picture > img",
+    "x": 928,
+    "y": 6107,
+    "w": 368,
+    "h": 280,
+    "text": "big country, small pack — the trade-off is planning and disc",
+    "file": "media_1406a4ae6b49e4b955a7c7c4a501e32dc5"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.gallery-img.gallery-img-wide > picture > img",
+    "x": 144,
+    "y": 6411,
+    "w": 1152,
+    "h": 360,
+    "text": "tent pitched in snow at a high-altitude ski touring camp",
+    "file": "media_1deca205afbe13411acbdd816eb3ae88e9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#more-stories",
+    "x": 144,
+    "y": 6899,
+    "w": 1152,
+    "h": 44,
+    "level": 2,
+    "text": "more stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 144,
+    "y": 6975,
+    "w": 368,
+    "h": 498,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 145,
+    "y": 6976,
+    "w": 366,
+    "h": 229,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "media_1e4b49be43a70d306b1c312d0d78dd369b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#w-circuit-9-days-115-km",
+    "x": 161,
+    "y": 7286,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 536,
+    "y": 6975,
+    "w": 368,
+    "h": 498,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 537,
+    "y": 6976,
+    "w": 366,
+    "h": 229,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "media_1bd10685af4f3d38127de55d4da60d4ef8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#lofoten-islands-arctic-surfing-and-swell",
+    "x": 553,
+    "y": 7286,
+    "w": 334,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 928,
+    "y": 6975,
+    "w": 368,
+    "h": 498,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 929,
+    "y": 6976,
+    "w": 366,
+    "h": 229,
+    "text": "alpine cycling through the high passes",
+    "file": "media_1e56ff87aeb7dc7d3d4eb4acd41d468f58"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#six-days-through-the-high-alps-by-bike",
+    "x": 945,
+    "y": 7286,
+    "w": 334,
+    "h": 44,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 144,
+    "y": 7605,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 184,
+    "y": 7607,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 144,
+    "y": 7653,
+    "w": 264,
+    "h": 67,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 440,
+    "y": 7605,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7637,
+    "w": 264,
+    "h": 38,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7675,
+    "w": 264,
+    "h": 38,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7713,
+    "w": 264,
+    "h": 38,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7752,
+    "w": 264,
+    "h": 38,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 440,
+    "y": 7790,
+    "w": 264,
+    "h": 38,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 736,
+    "y": 7605,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7637,
+    "w": 264,
+    "h": 38,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7675,
+    "w": 264,
+    "h": 38,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7713,
+    "w": 264,
+    "h": 38,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7752,
+    "w": 264,
+    "h": 38,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 736,
+    "y": 7790,
+    "w": 264,
+    "h": 38,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 1032,
+    "y": 7605,
+    "w": 264,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7637,
+    "w": 264,
+    "h": 38,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7675,
+    "w": 264,
+    "h": 38,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7713,
+    "w": 264,
+    "h": 38,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7752,
+    "w": 264,
+    "h": 38,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 1032,
+    "y": 7790,
+    "w": 264,
+    "h": 38,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 144,
+    "y": 7910,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 1115,
+    "y": 7910,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 0,
+    "textNodes": 96,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "sub-10 lb: what to cut, what to keep",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "what is base weight?",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "the big three: shelter, sleep system, pack",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "shelter",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "sleep system",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "pack",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "kitchen and water",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "the cuts you'll resist",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "when to ignore all this",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 2,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "the spreadsheet is not enough: why you have to shake out the pack",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 4,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 4,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "clothing systems: where most people have four extra items",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 10,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 10,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "what we carried",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 9,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 9,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "in the field",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 4
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 4,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "more stories",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 0,
+    "image": 3
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "w circuit: 9 days, 115 km",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "lofoten islands: arctic surfing and swell",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "six days through the high alps by bike",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 40,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 179,
+    "w": 158,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 215,
+    "w": 932,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 276,
+    "w": 568,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 390,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 416,
+    "w": 168,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 621,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 648,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 675,
+    "w": 697,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 703,
+    "w": 678,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 778,
+    "w": 650,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 834,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 861,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 888,
+    "w": 672,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 915,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 943,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 970,
+    "w": 407,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1013,
+    "w": 665,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1040,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1067,
+    "w": 353,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1142,
+    "w": 695,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1186,
+    "w": 603,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1242,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1270,
+    "w": 702,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1297,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1355,
+    "w": 197,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1399,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1426,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1454,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1481,
+    "w": 707,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1508,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1566,
+    "w": 343,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1610,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1638,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1665,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1692,
+    "w": 469,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1750,
+    "w": 120,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1794,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1821,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1849,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1876,
+    "w": 481,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 1935,
+    "w": 504,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2010,
+    "w": 580,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2066,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2093,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2121,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2148,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2175,
+    "w": 366,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2218,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2245,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2273,
+    "w": 372,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2316,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2343,
+    "w": 720,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2370,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2397,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2472,
+    "w": 680,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2564,
+    "w": 599,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2608,
+    "w": 122,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2664,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2692,
+    "w": 676,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2719,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2746,
+    "w": 656,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2789,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2816,
+    "w": 685,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2844,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2871,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2946,
+    "w": 719,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2990,
+    "w": 700,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3034,
+    "w": 698,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3090,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3117,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3144,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3172,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3199,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3242,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3269,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3296,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3323,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3351,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3378,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3405,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3448,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3475,
+    "w": 676,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3503,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3530,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4136,
+    "w": 711,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 4207,
+    "w": 574,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4251,
+    "w": 610,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4295,
+    "w": 686,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4351,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4379,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4406,
+    "w": 605,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4433,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4460,
+    "w": 358,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4503,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4530,
+    "w": 696,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4558,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4585,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4612,
+    "w": 637,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4655,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4682,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4710,
+    "w": 713,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4737,
+    "w": 696,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4764,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4791,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4818,
+    "w": 697,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4846,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4921,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 4976,
+    "w": 648,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5001,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5035,
+    "w": 665,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5060,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5094,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5128,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5153,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5187,
+    "w": 672,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5220,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5246,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5280,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5313,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5347,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5380,
+    "w": 651,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5406,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 5576,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 5611,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 5658,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5692,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5725,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5759,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5792,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5826,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5860,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 5683,
+    "w": 686,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5711,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5766,
+    "w": 104,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 6022,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 6041,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 6902,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 7245,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 7287,
+    "w": 299,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7309,
+    "w": 47,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7354,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7372,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7390,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7408,
+    "w": 199,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 7245,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 7287,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7309,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7331,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7376,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7394,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7412,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7430,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 7245,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 7287,
+    "w": 329,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7309,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7354,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7372,
+    "w": 332,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7390,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7408,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 7608,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 7622,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7655,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7678,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7700,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7605,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 7647,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7685,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7723,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7762,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7800,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7605,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 7647,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7685,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7723,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7762,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7800,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7605,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 7647,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7685,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7723,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7762,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7800,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7912,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 7912,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 184,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 336,
+    "y": 28,
+    "w": 50,
+    "h": 18
+   },
+   {
+    "x": 428,
+    "y": 28,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 516,
+    "y": 28,
+    "w": 25,
+    "h": 18
+   },
+   {
+    "x": 1147,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 152,
+    "y": 179,
+    "w": 158,
+    "h": 10
+   },
+   {
+    "x": 144,
+    "y": 215,
+    "w": 932,
+    "h": 55
+   },
+   {
+    "x": 144,
+    "y": 276,
+    "w": 568,
+    "h": 55
+   },
+   {
+    "x": 236,
+    "y": 389,
+    "w": 67,
+    "h": 20
+   },
+   {
+    "x": 236,
+    "y": 417,
+    "w": 168,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 621,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 648,
+    "w": 698,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 675,
+    "w": 697,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 703,
+    "w": 678,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 778,
+    "w": 650,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 834,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 861,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 888,
+    "w": 672,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 915,
+    "w": 691,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 943,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 970,
+    "w": 407,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1013,
+    "w": 665,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1040,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1067,
+    "w": 353,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1142,
+    "w": 695,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1186,
+    "w": 603,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 1242,
+    "w": 695,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1270,
+    "w": 702,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1297,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1355,
+    "w": 197,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1399,
+    "w": 687,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1426,
+    "w": 694,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1454,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1481,
+    "w": 707,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1508,
+    "w": 260,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1566,
+    "w": 343,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1610,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1638,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1665,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1692,
+    "w": 469,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1750,
+    "w": 120,
+    "h": 31
+   },
+   {
+    "x": 360,
+    "y": 1794,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1821,
+    "w": 667,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1849,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 1876,
+    "w": 481,
+    "h": 20
+   },
+   {
+    "x": 388,
+    "y": 1935,
+    "w": 504,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2010,
+    "w": 580,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2066,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2093,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2121,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2148,
+    "w": 709,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2175,
+    "w": 366,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2218,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2245,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2273,
+    "w": 372,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2316,
+    "w": 690,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2343,
+    "w": 720,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2370,
+    "w": 671,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2397,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2472,
+    "w": 680,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2564,
+    "w": 599,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2608,
+    "w": 122,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2664,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2692,
+    "w": 676,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2719,
+    "w": 673,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2746,
+    "w": 656,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2789,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2816,
+    "w": 685,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2844,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2871,
+    "w": 43,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 2946,
+    "w": 719,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 2990,
+    "w": 700,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3034,
+    "w": 698,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 3090,
+    "w": 681,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3117,
+    "w": 683,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3144,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3172,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3199,
+    "w": 249,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3242,
+    "w": 692,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3269,
+    "w": 704,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3296,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3323,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3351,
+    "w": 705,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3378,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3405,
+    "w": 279,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3448,
+    "w": 688,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3475,
+    "w": 676,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3503,
+    "w": 649,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 3530,
+    "w": 233,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4136,
+    "w": 711,
+    "h": 18
+   },
+   {
+    "x": 360,
+    "y": 4207,
+    "w": 574,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4251,
+    "w": 610,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4295,
+    "w": 686,
+    "h": 38
+   },
+   {
+    "x": 360,
+    "y": 4351,
+    "w": 710,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4379,
+    "w": 706,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4406,
+    "w": 605,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4433,
+    "w": 708,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4460,
+    "w": 358,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4503,
+    "w": 670,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4530,
+    "w": 696,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4558,
+    "w": 717,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4585,
+    "w": 701,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4612,
+    "w": 637,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4655,
+    "w": 686,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4682,
+    "w": 711,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4710,
+    "w": 713,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4737,
+    "w": 696,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4764,
+    "w": 699,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4791,
+    "w": 674,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4818,
+    "w": 697,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4846,
+    "w": 101,
+    "h": 20
+   },
+   {
+    "x": 360,
+    "y": 4921,
+    "w": 511,
+    "h": 38
+   },
+   {
+    "x": 384,
+    "y": 4976,
+    "w": 648,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5001,
+    "w": 191,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5035,
+    "w": 665,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5060,
+    "w": 140,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5094,
+    "w": 680,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5128,
+    "w": 653,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5153,
+    "w": 239,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5187,
+    "w": 672,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5220,
+    "w": 679,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5246,
+    "w": 162,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5280,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5313,
+    "w": 561,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5347,
+    "w": 661,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5380,
+    "w": 651,
+    "h": 20
+   },
+   {
+    "x": 384,
+    "y": 5406,
+    "w": 183,
+    "h": 20
+   },
+   {
+    "x": 144,
+    "y": 5576,
+    "w": 215,
+    "h": 31
+   },
+   {
+    "x": 144,
+    "y": 5611,
+    "w": 182,
+    "h": 31
+   },
+   {
+    "x": 168,
+    "y": 5658,
+    "w": 196,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5692,
+    "w": 225,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5725,
+    "w": 201,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5759,
+    "w": 175,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5792,
+    "w": 199,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5826,
+    "w": 166,
+    "h": 20
+   },
+   {
+    "x": 168,
+    "y": 5860,
+    "w": 227,
+    "h": 20
+   },
+   {
+    "x": 564,
+    "y": 5683,
+    "w": 686,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5711,
+    "w": 235,
+    "h": 24
+   },
+   {
+    "x": 564,
+    "y": 5766,
+    "w": 104,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 6022,
+    "w": 356,
+    "h": 38
+   },
+   {
+    "x": 1161,
+    "y": 6041,
+    "w": 135,
+    "h": 14
+   },
+   {
+    "x": 144,
+    "y": 6902,
+    "w": 398,
+    "h": 38
+   },
+   {
+    "x": 169,
+    "y": 7245,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 161,
+    "y": 7287,
+    "w": 299,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7309,
+    "w": 47,
+    "h": 19
+   },
+   {
+    "x": 161,
+    "y": 7354,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7372,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7390,
+    "w": 326,
+    "h": 18
+   },
+   {
+    "x": 161,
+    "y": 7408,
+    "w": 199,
+    "h": 18
+   },
+   {
+    "x": 561,
+    "y": 7245,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 553,
+    "y": 7287,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7309,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7331,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 553,
+    "y": 7376,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7394,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7412,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 553,
+    "y": 7430,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 953,
+    "y": 7245,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 945,
+    "y": 7287,
+    "w": 329,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7309,
+    "w": 265,
+    "h": 19
+   },
+   {
+    "x": 945,
+    "y": 7354,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7372,
+    "w": 332,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7390,
+    "w": 330,
+    "h": 18
+   },
+   {
+    "x": 945,
+    "y": 7408,
+    "w": 183,
+    "h": 18
+   },
+   {
+    "x": 184,
+    "y": 7608,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 184,
+    "y": 7622,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 144,
+    "y": 7655,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7678,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7700,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7605,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 440,
+    "y": 7647,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7685,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7723,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7762,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 440,
+    "y": 7800,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7605,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 736,
+    "y": 7647,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7685,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7723,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7762,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 736,
+    "y": 7800,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7605,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 1032,
+    "y": 7647,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7685,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7723,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7762,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 1032,
+    "y": 7800,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 7912,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 1115,
+    "y": 7912,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

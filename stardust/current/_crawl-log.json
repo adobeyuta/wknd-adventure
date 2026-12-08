@@ -1,0 +1,147 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 22,
+    "concurrency": 3
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://wknd-adventures.com/favicon.svg",
+    "file": "assets/favicon.svg"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 60000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 22,
+    "pagesWithSameSiteData": 0,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [],
+    "thirdPartyScriptHosts": [],
+    "frameworkHints": [],
+    "globalState": [],
+    "formTargets": []
+  },
+  "visionCheck": [
+    {
+      "slug": "about-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "adventures-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "basecamp-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-alpine-cycling-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-desert-survival-guide-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-kayaking-norway-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-mountain-photography-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-patagonia-trek-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-surfing-costa-rica-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-ultralight-backpacking-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-wild-swimming-guide-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-winter-mountaineering-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "blog-yosemite-rock-climbing-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "community-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "destinations-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "expeditions-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "faq-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "field-notes-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "gear-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "index-html",
+      "verdict": "ok",
+      "notes": "byte-identical screenshot to index (duplicate URL /index.html)"
+    },
+    {
+      "slug": "index",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    },
+    {
+      "slug": "sustainability-html",
+      "verdict": "ok",
+      "notes": "thumbnail matches record: hero, logo, imagery present"
+    }
+  ]
+}

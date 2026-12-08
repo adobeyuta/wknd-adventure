@@ -1,0 +1,24 @@
+{
+  "variantName": "article-cards",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "purpose": "Optional section heading plus a grid of card-as-link article teasers (16/10 image, tag, title, summary)"
+  },
+  "contentPattern": {
+    "structure": "optional heading row (heading, optional view-all link), then one row per card: picture | tag, linked title heading, summary"
+  },
+  "options": [
+    {
+      "class": "two",
+      "label": "Two columns"
+    },
+    {
+      "class": "four",
+      "label": "Four columns"
+    }
+  ],
+  "memberVariantIds": [],
+  "usage": "Optional section heading plus a grid of card-as-link article teasers (16/10 image, tag, title, summary).",
+  "reuseGuidance": "Reuse article-cards for source sections that match: optional section heading plus a grid of card-as-link article teasers (16/10 image, tag, title, summary)."
+}

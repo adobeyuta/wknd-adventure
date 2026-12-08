@@ -1,0 +1,6253 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T09:51:50.066Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/sustainability.html",
+  "at": "2026-11-18T09:51:21.723Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 12334,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 16,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 16,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 196,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section.hero-section--full > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 360,
+    "h": 585,
+    "text": "a hiker walking a ridge trail at sunrise",
+    "file": "alpinists-rochefort-ridge"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > p.tag",
+    "x": 16,
+    "y": 204,
+    "w": 112,
+    "h": 25,
+    "text": "Wild Ethics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 245,
+    "w": 328,
+    "h": 70,
+    "level": 1,
+    "text": "leave it wilder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > p.paragraph-xl.hero-lead",
+    "x": 16,
+    "y": 339,
+    "w": 328,
+    "h": 128,
+    "text": "Every route, every story, every photograph — made with one rule: the wild should"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.button-group > a.button",
+    "x": 16,
+    "y": 491,
+    "w": 328,
+    "h": 42,
+    "text": "our pledge",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 692,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "wild ethics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div > h3.h4-heading.utility-margin-bottom-md",
+    "x": 88,
+    "y": 788,
+    "w": 256,
+    "h": 26,
+    "level": 3,
+    "text": "zero trace"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div > p.paragraph-lg.utility-text-secondary",
+    "x": 88,
+    "y": 826,
+    "w": 256,
+    "h": 288,
+    "text": "We follow Leave No Trace principles on every trip: pack out everything, camp on "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div > h3.h4-heading.utility-margin-bottom-md",
+    "x": 88,
+    "y": 1195,
+    "w": 256,
+    "h": 53,
+    "level": 3,
+    "text": "respect access"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div > p.paragraph-lg.utility-text-secondary",
+    "x": 88,
+    "y": 1260,
+    "w": 256,
+    "h": 288,
+    "text": "We work with rangers, land managers, and local communities before we go. We don'"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div > h3.h4-heading.utility-margin-bottom-md",
+    "x": 88,
+    "y": 1629,
+    "w": 256,
+    "h": 53,
+    "level": 3,
+    "text": "defend the wild"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div > p.paragraph-lg.utility-text-secondary",
+    "x": 88,
+    "y": 1694,
+    "w": 256,
+    "h": 317,
+    "text": "We support conservation partners and access rights organisations. A portion of e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.featured-article > a.featured-article-image",
+    "x": 16,
+    "y": 2123,
+    "w": 328,
+    "h": 219,
+    "text": "wild swimmer entering a river at dusk",
+    "href": "/blog/wild-swimming-guide.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article > a.featured-article-image > img",
+    "x": 16,
+    "y": 2123,
+    "w": 328,
+    "h": 219,
+    "text": "wild swimmer entering a river at dusk",
+    "file": "beach-walking"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article > div > h2.h2-heading",
+    "x": 16,
+    "y": 2390,
+    "w": 328,
+    "h": 154,
+    "level": 2,
+    "text": "reading a river: access, ethics, and the joy of wild water"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article > div > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 2556,
+    "w": 328,
+    "h": 288,
+    "text": "Wild swimming is one of the most contested access issues in outdoor recreation. "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.featured-article-footer > a.button",
+    "x": 16,
+    "y": 2873,
+    "w": 328,
+    "h": 42,
+    "text": "read more",
+    "href": "/blog/wild-swimming-guide.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container--narrow > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 2979,
+    "w": 328,
+    "h": 92,
+    "level": 2,
+    "text": "the adventurer's responsibility"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 3103,
+    "w": 328,
+    "h": 2592,
+    "text": "Adventure travellers access places that most visitors will never see. They move "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 5759,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "the wknd wild ethics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 5878,
+    "w": 278,
+    "h": 26,
+    "level": 3,
+    "text": "tread softly"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 5928,
+    "w": 278,
+    "h": 576,
+    "text": "Stay on the marked trail whenever one exists. When no trail exists, disperse you"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 6594,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "leave no trace"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 6671,
+    "w": 278,
+    "h": 634,
+    "text": "Pack-in pack-out applies without exception. This includes food waste — apple cor"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 7394,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "respect wild inhabitants"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 7471,
+    "w": 278,
+    "h": 634,
+    "text": "The minimum disturbance distance for large mammals (bears, mountain lions, bison"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 8210,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "places that need our care"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 8303,
+    "w": 328,
+    "h": 469,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 8304,
+    "w": 326,
+    "h": 204,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "adobestock-231698835"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 8589,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 8797,
+    "w": 328,
+    "h": 473,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 8798,
+    "w": 326,
+    "h": 204,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "surfer-wave-02"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 9082,
+    "w": 294,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 9294,
+    "w": 328,
+    "h": 473,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 9295,
+    "w": 326,
+    "h": 204,
+    "text": "alpine cycling through the high passes",
+    "file": "adobestock-261097343"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 9579,
+    "w": 294,
+    "h": 66,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 9831,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "practical steps for every adventurer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > p.paragraph-lg",
+    "x": 16,
+    "y": 9966,
+    "w": 328,
+    "h": 115,
+    "text": "These are specific actions, not principles. The principles are upstream. These a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.container--narrow > h2.h2-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 10145,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "this is not optional."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.container--narrow > p.paragraph-lg.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 10219,
+    "w": 328,
+    "h": 259,
+    "text": "We take a hard line on this. Wild ethics are not a brand value — they are the co"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.container--narrow > p.paragraph-lg.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 10494,
+    "w": 328,
+    "h": 230,
+    "text": "Every person who visits a wild place either contributes to its protection or its"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.container--narrow > p.paragraph-lg",
+    "x": 16,
+    "y": 10740,
+    "w": 328,
+    "h": 86,
+    "text": "\"The mountain doesn't owe you a summit. The river doesn't owe you a swim. We go "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 10891,
+    "w": 328,
+    "h": 92,
+    "level": 2,
+    "text": "go further. leave it better."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.utility-text-align-center > div.button-group.button-group--centered > a.button",
+    "x": 16,
+    "y": 11007,
+    "w": 328,
+    "h": 42,
+    "text": "download our wild ethics field card",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 56,
+    "y": 11151,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 11197,
+    "w": 328,
+    "h": 45,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 11274,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11305,
+    "w": 328,
+    "h": 46,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11352,
+    "w": 328,
+    "h": 46,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11398,
+    "w": 328,
+    "h": 46,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11445,
+    "w": 328,
+    "h": 46,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11491,
+    "w": 328,
+    "h": 46,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 11569,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11601,
+    "w": 328,
+    "h": 46,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11647,
+    "w": 328,
+    "h": 46,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11694,
+    "w": 328,
+    "h": 46,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11740,
+    "w": 328,
+    "h": 46,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11786,
+    "w": 328,
+    "h": 46,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 11865,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11896,
+    "w": 328,
+    "h": 46,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11942,
+    "w": 328,
+    "h": 46,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11989,
+    "w": 328,
+    "h": 46,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 12035,
+    "w": 328,
+    "h": 46,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 12082,
+    "w": 328,
+    "h": 46,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 12209,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 12247,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 0,
+    "textNodes": 71,
+    "controls": 26,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": null,
+     "path": "div.container.utility-text-align-center > div.button-group.button-group--centered > a.button > span.button-label",
+     "text": "download our wild ethics field card",
+     "cutMin": 38,
+     "cutMax": 38
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/sustainability",
+  "at": "2026-11-18T09:51:49.946Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 12334,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 16,
+    "y": 20,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 16,
+    "y": 20,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-inner > div.nav-right > button.nav-mobile-menu-button",
+    "x": 304,
+    "y": 16,
+    "w": 40,
+    "h": 40,
+    "text": "toggle navigation"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-inner > div.nav-right > button.nav-mobile-menu-button",
+    "x": 304,
+    "y": 16,
+    "w": 40,
+    "h": 40,
+    "label": "toggle navigation",
+    "value": "toggle navigation",
+    "via": "trigger"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 360,
+    "h": 585,
+    "text": "a hiker walking a ridge trail at sunrise",
+    "file": "media_1e85c050c404d80ffd974435156e60c960"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-eyebrow > p",
+    "x": 16,
+    "y": 204,
+    "w": 112,
+    "h": 25,
+    "text": "Wild Ethics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-title > h1#leave-it-wilder",
+    "x": 16,
+    "y": 245,
+    "w": 328,
+    "h": 70,
+    "level": 1,
+    "text": "leave it wilder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-lead > p",
+    "x": 16,
+    "y": 339,
+    "w": 328,
+    "h": 128,
+    "text": "Every route, every story, every photograph — made with one rule: the wild should"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 491,
+    "w": 328,
+    "h": 42,
+    "text": "our pledge",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index.wide > div.section-heading > h2#wild-ethics",
+    "x": 16,
+    "y": 692,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "wild ethics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div.editorial-index-body > h3#zero-trace",
+    "x": 88,
+    "y": 788,
+    "w": 256,
+    "h": 26,
+    "level": 3,
+    "text": "zero trace"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div.editorial-index-body > p",
+    "x": 88,
+    "y": 826,
+    "w": 256,
+    "h": 288,
+    "text": "We follow Leave No Trace principles on every trip: pack out everything, camp on "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div.editorial-index-body > h3#respect-access",
+    "x": 88,
+    "y": 1195,
+    "w": 256,
+    "h": 53,
+    "level": 3,
+    "text": "respect access"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div.editorial-index-body > p",
+    "x": 88,
+    "y": 1260,
+    "w": 256,
+    "h": 288,
+    "text": "We work with rangers, land managers, and local communities before we go. We don'"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div.editorial-index-body > h3#defend-the-wild",
+    "x": 88,
+    "y": 1629,
+    "w": 256,
+    "h": 53,
+    "level": 3,
+    "text": "defend the wild"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.editorial-index-item > div.editorial-index-body > p",
+    "x": 88,
+    "y": 1694,
+    "w": 256,
+    "h": 317,
+    "text": "We support conservation partners and access rights organisations. A portion of e"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article.block > div.featured-article-image > a",
+    "x": 16,
+    "y": 2123,
+    "w": 328,
+    "h": 219,
+    "text": "wild swimmer entering a river at dusk",
+    "href": "/blog/wild-swimming-guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a > picture > img",
+    "x": 16,
+    "y": 2123,
+    "w": 328,
+    "h": 219,
+    "text": "wild swimmer entering a river at dusk",
+    "file": "media_183099ae6d06ddd8bbd52f5416f41782c6"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article-text > div.featured-article-title > h2#reading-a-river-access-ethics-and-the-joy-of-wild-water",
+    "x": 16,
+    "y": 2390,
+    "w": 328,
+    "h": 154,
+    "level": 2,
+    "text": "reading a river: access, ethics, and the joy of wild water"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article-text > div.featured-article-copy > p",
+    "x": 16,
+    "y": 2556,
+    "w": 328,
+    "h": 288,
+    "text": "Wild swimming is one of the most contested access issues in outdoor recreation. "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.featured-article-footer > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 2873,
+    "w": 328,
+    "h": 42,
+    "text": "read more",
+    "href": "/blog/wild-swimming-guide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.prose.section > div.default-content-wrapper > h2#the-adventurers-responsibility",
+    "x": 16,
+    "y": 2979,
+    "w": 328,
+    "h": 92,
+    "level": 2,
+    "text": "the adventurer's responsibility"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.prose.section > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 3103,
+    "w": 328,
+    "h": 2592,
+    "text": "Adventure travellers access places that most visitors will never see. They move "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value-cards.block > div.section-heading > h2#the-wknd-wild-ethics",
+    "x": 16,
+    "y": 5759,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "the wknd wild ethics"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#tread-softly",
+    "x": 41,
+    "y": 5878,
+    "w": 278,
+    "h": 26,
+    "level": 3,
+    "text": "tread softly"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 5928,
+    "w": 278,
+    "h": 576,
+    "text": "Stay on the marked trail whenever one exists. When no trail exists, disperse you"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#leave-no-trace",
+    "x": 41,
+    "y": 6594,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "leave no trace"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 6671,
+    "w": 278,
+    "h": 634,
+    "text": "Pack-in pack-out applies without exception. This includes food waste — apple cor"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#respect-wild-inhabitants",
+    "x": 41,
+    "y": 7394,
+    "w": 278,
+    "h": 53,
+    "level": 3,
+    "text": "respect wild inhabitants"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 7471,
+    "w": 278,
+    "h": 634,
+    "text": "The minimum disturbance distance for large mammals (bears, mountain lions, bison"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#places-that-need-our-care",
+    "x": 16,
+    "y": 8210,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "places that need our care"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 8303,
+    "w": 328,
+    "h": 469,
+    "text": "americas w circuit: 9 days, 115 km a full account of the w circuit in torres del",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 8304,
+    "w": 326,
+    "h": 204,
+    "text": "torres del paine massif under dramatic patagonian sky",
+    "file": "media_1e4b49be43a70d306b1c312d0d78dd369b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#w-circuit-9-days-115-km",
+    "x": 33,
+    "y": 8589,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "w circuit: 9 days, 115 km"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 8797,
+    "w": 328,
+    "h": 473,
+    "text": "europe lofoten islands: arctic surfing and swell seven days surfing between the ",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 8798,
+    "w": 326,
+    "h": 204,
+    "text": "cold atlantic swell, lofoten islands, norway",
+    "file": "media_1bd10685af4f3d38127de55d4da60d4ef8"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#lofoten-islands-arctic-surfing-and-swell",
+    "x": 33,
+    "y": 9082,
+    "w": 294,
+    "h": 66,
+    "level": 3,
+    "text": "lofoten islands: arctic surfing and swell"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 9294,
+    "w": 328,
+    "h": 473,
+    "text": "europe six days through the high alps by bike stelvio, gavia, mortirolo, gavia a",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 9295,
+    "w": 326,
+    "h": 204,
+    "text": "alpine cycling through the high passes",
+    "file": "media_1e56ff87aeb7dc7d3d4eb4acd41d468f58"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#six-days-through-the-high-alps-by-bike",
+    "x": 33,
+    "y": 9579,
+    "w": 294,
+    "h": 66,
+    "level": 3,
+    "text": "six days through the high alps by bike"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.text-band > div.default-content-wrapper > h2#practical-steps-for-every-adventurer",
+    "x": 16,
+    "y": 9831,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "practical steps for every adventurer"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.text-band > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 9966,
+    "w": 328,
+    "h": 115,
+    "text": "These are specific actions, not principles. The principles are upstream. These a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.narrow > div.default-content-wrapper > h2#this-is-not-optional",
+    "x": 16,
+    "y": 10145,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "this is not optional."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.narrow > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 10219,
+    "w": 328,
+    "h": 259,
+    "text": "We take a hard line on this. Wild ethics are not a brand value — they are the co"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.narrow > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 10494,
+    "w": 328,
+    "h": 230,
+    "text": "Every person who visits a wild place either contributes to its protection or its"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.narrow > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 10740,
+    "w": 328,
+    "h": 86,
+    "text": "\"The mountain doesn't owe you a summit. The river doesn't owe you a swim. We go "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.block > div.cta-band-title > h2#go-further-leave-it-better",
+    "x": 16,
+    "y": 10891,
+    "w": 328,
+    "h": 92,
+    "level": 2,
+    "text": "go further. leave it better."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group.button-group-centered > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 11007,
+    "w": 328,
+    "h": 42,
+    "text": "download our wild ethics field card",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 16,
+    "y": 11149,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 56,
+    "y": 11151,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 16,
+    "y": 11197,
+    "w": 328,
+    "h": 45,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 16,
+    "y": 11274,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11305,
+    "w": 328,
+    "h": 46,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11352,
+    "w": 328,
+    "h": 46,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11398,
+    "w": 328,
+    "h": 46,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11445,
+    "w": 328,
+    "h": 46,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11491,
+    "w": 328,
+    "h": 46,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 16,
+    "y": 11569,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11601,
+    "w": 328,
+    "h": 46,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11647,
+    "w": 328,
+    "h": 46,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11694,
+    "w": 328,
+    "h": 46,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11740,
+    "w": 328,
+    "h": 46,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11786,
+    "w": 328,
+    "h": 46,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 16,
+    "y": 11865,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11896,
+    "w": 328,
+    "h": 46,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11942,
+    "w": 328,
+    "h": 46,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11989,
+    "w": 328,
+    "h": 46,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 12035,
+    "w": 328,
+    "h": 46,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 12082,
+    "w": 328,
+    "h": 46,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 16,
+    "y": 12209,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 16,
+    "y": 12247,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 0,
+    "textNodes": 69,
+    "controls": 24,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": null,
+     "path": "div.cta-band.block > div.button-group.button-group-centered > p.button-wrapper > a.button.primary",
+     "text": "download our wild ethics field card",
+     "cutMin": 38,
+     "cutMax": 38
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT X-CUT",
+     "advisory": true,
+     "cut": 38,
+     "path": "div.cta-band.block > div.button-group.button-group-centered > p.button-wrapper > a.button.primary",
+     "text": "download our wild ethics field card",
+     "clipper": null,
+     "rect": {
+      "l": -38,
+      "t": 11021,
+      "r": 398,
+      "b": 11035,
+      "w": 436,
+      "h": 14
+     },
+     "clip": null,
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "leave it wilder",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "wild ethics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "zero trace",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "respect access",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "defend the wild",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "reading a river: access, ethics, and the joy of wild water",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "the adventurer's responsibility",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "the wknd wild ethics",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 9,
+   "heading": "tread softly",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "leave no trace",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "respect wild inhabitants",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "places that need our care",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "w circuit: 9 days, 115 km",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "lofoten islands: arctic surfing and swell",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "six days through the high alps by bike",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 16,
+   "heading": "practical steps for every adventurer",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 17,
+   "heading": "this is not optional.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 18,
+   "heading": "go further. leave it better.",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 0,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 32,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 56,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 230,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 212,
+    "w": 96,
+    "h": 10
+   },
+   {
+    "x": 16,
+    "y": 247,
+    "w": 191,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 282,
+    "w": 163,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 343,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 375,
+    "w": 313,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 407,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 439,
+    "w": 169,
+    "h": 24
+   },
+   {
+    "x": 114,
+    "y": 505,
+    "w": 133,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 693,
+    "w": 244,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 789,
+    "w": 53,
+    "h": 38
+   },
+   {
+    "x": 88,
+    "y": 789,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 829,
+    "w": 210,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 858,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 887,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 916,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 944,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 973,
+    "w": 212,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1002,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1031,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1060,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1088,
+    "w": 102,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1196,
+    "w": 66,
+    "h": 38
+   },
+   {
+    "x": 88,
+    "y": 1196,
+    "w": 151,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 1223,
+    "w": 129,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 1263,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1292,
+    "w": 163,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1321,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1349,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1378,
+    "w": 163,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1407,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1436,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1465,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1493,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1522,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1630,
+    "w": 66,
+    "h": 38
+   },
+   {
+    "x": 88,
+    "y": 1630,
+    "w": 215,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 1656,
+    "w": 84,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 1697,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1725,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1754,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1783,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1812,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1841,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1869,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1898,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1927,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1956,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1985,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2391,
+    "w": 212,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2422,
+    "w": 286,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2453,
+    "w": 324,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2484,
+    "w": 249,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2514,
+    "w": 133,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2559,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2588,
+    "w": 286,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2617,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2645,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2674,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2703,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2732,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2761,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2789,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2818,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 117,
+    "y": 2887,
+    "w": 126,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 2980,
+    "w": 78,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3011,
+    "w": 283,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3042,
+    "w": 315,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3106,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3135,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3164,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3193,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3222,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3250,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3279,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3308,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3337,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3366,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3394,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3423,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3452,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3481,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3510,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3538,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3567,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3596,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3625,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3654,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3682,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3711,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3740,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3769,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3798,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3826,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3855,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3884,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3913,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3942,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3970,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3999,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4028,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4057,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4086,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4114,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4143,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4172,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4201,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4230,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4258,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4287,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4316,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4345,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4374,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4402,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4431,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4460,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4489,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4518,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4546,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4575,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4604,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4633,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4661,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4690,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4719,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4748,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4777,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4805,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4834,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4863,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4892,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4921,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4949,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4978,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5007,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5036,
+    "w": 286,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5065,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5093,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5122,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5151,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5180,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5209,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5237,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5266,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5295,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5324,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5353,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5381,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5410,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5439,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5468,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5497,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5525,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5554,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5583,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5612,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5641,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5669,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5760,
+    "w": 317,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5791,
+    "w": 135,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 5879,
+    "w": 244,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 5931,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 5960,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 5989,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6018,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6046,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6075,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6104,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6133,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6162,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6190,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6219,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6248,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6277,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6306,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6334,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6363,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6392,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6421,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6450,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6478,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6595,
+    "w": 169,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 6621,
+    "w": 104,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 6674,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6703,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6731,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6760,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6789,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6818,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6847,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6875,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6904,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6933,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6962,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6991,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7019,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7048,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7077,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7106,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7135,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7163,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7192,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7221,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7250,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7279,
+    "w": 48,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7395,
+    "w": 244,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 7422,
+    "w": 219,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 7474,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7503,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7532,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7561,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7589,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7618,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7647,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7676,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7705,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7733,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7762,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7791,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7820,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7849,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7877,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7906,
+    "w": 254,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7935,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7964,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7993,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 8021,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 8050,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 8079,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8211,
+    "w": 261,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8242,
+    "w": 310,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 8548,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 8590,
+    "w": 256,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 8612,
+    "w": 90,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 8657,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8675,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8693,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8711,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8729,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 9041,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 9083,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9105,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9127,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9172,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9190,
+    "w": 222,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9208,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9227,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 9539,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 9580,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9602,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9624,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9669,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9687,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9706,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9724,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 77,
+    "y": 9832,
+    "w": 206,
+    "h": 27
+   },
+   {
+    "x": 77,
+    "y": 9863,
+    "w": 206,
+    "h": 27
+   },
+   {
+    "x": 118,
+    "y": 9894,
+    "w": 125,
+    "h": 27
+   },
+   {
+    "x": 54,
+    "y": 9924,
+    "w": 253,
+    "h": 27
+   },
+   {
+    "x": 56,
+    "y": 9969,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 19,
+    "y": 9998,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 10027,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 119,
+    "y": 10056,
+    "w": 121,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10146,
+    "w": 221,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 10177,
+    "w": 202,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 10222,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10251,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10279,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10308,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10337,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10366,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10395,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10423,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10452,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10497,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10526,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10555,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10583,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10612,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10641,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10670,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10699,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10743,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10772,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10801,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 57,
+    "y": 10892,
+    "w": 247,
+    "h": 27
+   },
+   {
+    "x": 94,
+    "y": 10923,
+    "w": 172,
+    "h": 27
+   },
+   {
+    "x": 104,
+    "y": 10953,
+    "w": 152,
+    "h": 27
+   },
+   {
+    "x": -38,
+    "y": 11021,
+    "w": 436,
+    "h": 14
+   },
+   {
+    "x": 56,
+    "y": 11152,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 11166,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 11199,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11222,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11274,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 11319,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11366,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11412,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11459,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11505,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11569,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 11615,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11661,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11708,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11754,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11800,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11865,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 11910,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11956,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12003,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12049,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12096,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12211,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12249,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 56,
+    "y": 23,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 37,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 24,
+    "y": 212,
+    "w": 96,
+    "h": 10
+   },
+   {
+    "x": 16,
+    "y": 247,
+    "w": 191,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 282,
+    "w": 163,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 343,
+    "w": 272,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 375,
+    "w": 313,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 407,
+    "w": 281,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 439,
+    "w": 169,
+    "h": 24
+   },
+   {
+    "x": 114,
+    "y": 505,
+    "w": 133,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 693,
+    "w": 244,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 789,
+    "w": 53,
+    "h": 38
+   },
+   {
+    "x": 88,
+    "y": 789,
+    "w": 199,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 829,
+    "w": 210,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 858,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 887,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 916,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 944,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 973,
+    "w": 212,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1002,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1031,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1060,
+    "w": 182,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1088,
+    "w": 102,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1196,
+    "w": 66,
+    "h": 38
+   },
+   {
+    "x": 88,
+    "y": 1196,
+    "w": 151,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 1223,
+    "w": 129,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 1263,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1292,
+    "w": 163,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1321,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1349,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1378,
+    "w": 163,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1407,
+    "w": 227,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1436,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1465,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1493,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1522,
+    "w": 203,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1630,
+    "w": 66,
+    "h": 38
+   },
+   {
+    "x": 88,
+    "y": 1630,
+    "w": 215,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 1656,
+    "w": 84,
+    "h": 23
+   },
+   {
+    "x": 88,
+    "y": 1697,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1725,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1754,
+    "w": 217,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1783,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1812,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1841,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1869,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1898,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1927,
+    "w": 221,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1956,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 88,
+    "y": 1985,
+    "w": 74,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2391,
+    "w": 212,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2422,
+    "w": 286,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2453,
+    "w": 324,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2484,
+    "w": 249,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2514,
+    "w": 133,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2559,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2588,
+    "w": 286,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2617,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2645,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2674,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2703,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2732,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2761,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2789,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2818,
+    "w": 285,
+    "h": 22
+   },
+   {
+    "x": 117,
+    "y": 2887,
+    "w": 126,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 2980,
+    "w": 78,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3011,
+    "w": 283,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3042,
+    "w": 315,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3106,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3135,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3164,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3193,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3222,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3250,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3279,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3308,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3337,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3366,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3394,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3423,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3452,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3481,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3510,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3538,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3567,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3596,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3625,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3654,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3682,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3711,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3740,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3769,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3798,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3826,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3855,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3884,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3913,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3942,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3970,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3999,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4028,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4057,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4086,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4114,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4143,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4172,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4201,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4230,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4258,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4287,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4316,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4345,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4374,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4402,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4431,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4460,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4489,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4518,
+    "w": 229,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4546,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4575,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4604,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4633,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4661,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4690,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4719,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4748,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4777,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4805,
+    "w": 258,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4834,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4863,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4892,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4921,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4949,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4978,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5007,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5036,
+    "w": 286,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5065,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5093,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5122,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5151,
+    "w": 240,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5180,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5209,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5237,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5266,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5295,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5324,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5353,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5381,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5410,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5439,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5468,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5497,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5525,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5554,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5583,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5612,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5641,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5669,
+    "w": 69,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5760,
+    "w": 317,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 5791,
+    "w": 135,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 5879,
+    "w": 244,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 5931,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 5960,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 5989,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6018,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6046,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6075,
+    "w": 233,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6104,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6133,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6162,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6190,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6219,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6248,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6277,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6306,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6334,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6363,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6392,
+    "w": 256,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6421,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6450,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6478,
+    "w": 209,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6595,
+    "w": 169,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 6621,
+    "w": 104,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 6674,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6703,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6731,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6760,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6789,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6818,
+    "w": 201,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6847,
+    "w": 263,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6875,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6904,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6933,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6962,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 6991,
+    "w": 219,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7019,
+    "w": 251,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7048,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7077,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7106,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7135,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7163,
+    "w": 241,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7192,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7221,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7250,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7279,
+    "w": 48,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7395,
+    "w": 244,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 7422,
+    "w": 219,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 7474,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7503,
+    "w": 228,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7532,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7561,
+    "w": 261,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7589,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7618,
+    "w": 249,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7647,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7676,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7705,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7733,
+    "w": 215,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7762,
+    "w": 237,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7791,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7820,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7849,
+    "w": 250,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7877,
+    "w": 245,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7906,
+    "w": 254,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7935,
+    "w": 247,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7964,
+    "w": 231,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 7993,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 8021,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 8050,
+    "w": 230,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 8079,
+    "w": 87,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8211,
+    "w": 261,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8242,
+    "w": 310,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 8548,
+    "w": 78,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 8590,
+    "w": 256,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 8612,
+    "w": 90,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 8657,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8675,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8693,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8711,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8729,
+    "w": 109,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 9041,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 9083,
+    "w": 262,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9105,
+    "w": 285,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9127,
+    "w": 95,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9172,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9190,
+    "w": 222,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9208,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9227,
+    "w": 219,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 9539,
+    "w": 61,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 9580,
+    "w": 266,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9602,
+    "w": 255,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9624,
+    "w": 65,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9669,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9687,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9706,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9724,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 77,
+    "y": 9832,
+    "w": 206,
+    "h": 27
+   },
+   {
+    "x": 77,
+    "y": 9863,
+    "w": 206,
+    "h": 27
+   },
+   {
+    "x": 118,
+    "y": 9894,
+    "w": 125,
+    "h": 27
+   },
+   {
+    "x": 54,
+    "y": 9924,
+    "w": 253,
+    "h": 27
+   },
+   {
+    "x": 56,
+    "y": 9969,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 19,
+    "y": 9998,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 25,
+    "y": 10027,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 119,
+    "y": 10056,
+    "w": 121,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10146,
+    "w": 221,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 10177,
+    "w": 202,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 10222,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10251,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10279,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10308,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10337,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10366,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10395,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10423,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10452,
+    "w": 92,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10497,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10526,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10555,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10583,
+    "w": 269,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10612,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10641,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10670,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10699,
+    "w": 282,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10743,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10772,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 10801,
+    "w": 194,
+    "h": 22
+   },
+   {
+    "x": 57,
+    "y": 10892,
+    "w": 247,
+    "h": 27
+   },
+   {
+    "x": 94,
+    "y": 10923,
+    "w": 172,
+    "h": 27
+   },
+   {
+    "x": 104,
+    "y": 10953,
+    "w": 152,
+    "h": 27
+   },
+   {
+    "x": -38,
+    "y": 11021,
+    "w": 436,
+    "h": 14
+   },
+   {
+    "x": 56,
+    "y": 11152,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 11166,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 11199,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11222,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11274,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 11319,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11366,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11412,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11459,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11505,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11569,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 11615,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11661,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11708,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11754,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11800,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11865,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 11910,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11956,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12003,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12049,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12096,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12211,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 12249,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

@@ -1,0 +1,16 @@
+
+Content diff @ 1440px (profile "generic", roots: #main-content, header, footer)
+root "#main-content"
+  source: 66 text nodes — 15 headings, 0 eyebrows, 1 CTAs, 50 body; 11 img
+  build: 66 text nodes — 15 headings, 0 eyebrows, 1 CTAs, 50 body; 11 img
+  editable texts (outermost h*/p/ul/ol): source 42 / build 42
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 0 / build 0
+root "header": absent on both sides (no <header> / [role="banner"] outside the main root(s)) — not compared
+root "footer"
+  source: 22 text nodes — 3 headings, 0 eyebrows, 15 CTAs, 4 body; 0 img
+  build: 22 text nodes — 3 headings, 0 eyebrows, 15 CTAs, 4 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 9 / build 9
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 1 / build 1
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

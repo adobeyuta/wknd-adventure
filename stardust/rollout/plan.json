@@ -1,0 +1,359 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/plan",
+    "writtenAt": "2026-11-18T05:56:15.950Z",
+    "readArtifacts": [
+      "stardust/rollout/coverage"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-18T05:56:15.950Z",
+  "fragments": [
+    {
+      "id": "footer",
+      "blockPath": "fragments/footer.html",
+      "status": "pending"
+    },
+    {
+      "id": "header",
+      "blockPath": "fragments/header.html",
+      "status": "pending"
+    }
+  ],
+  "deliveryOrder": [
+    "blog-alpine-cycling-html",
+    "blog-desert-survival-guide-html",
+    "blog-kayaking-norway-html",
+    "blog-mountain-photography-html",
+    "blog-surfing-costa-rica-html",
+    "blog-ultralight-backpacking-html",
+    "blog-wild-swimming-guide-html",
+    "blog-winter-mountaineering-html",
+    "blog-yosemite-rock-climbing-html",
+    "basecamp-html",
+    "community-html",
+    "destinations-html",
+    "expeditions-html",
+    "field-notes-html",
+    "gear-html",
+    "faq-html",
+    "sustainability-html",
+    "about-html",
+    "adventures-html",
+    "blog-patagonia-trek-html",
+    "index"
+  ],
+  "steps": [
+    {
+      "slug": "blog-alpine-cycling-html",
+      "path": "/blog/alpine-cycling",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "blog-desert-survival-guide-html",
+      "path": "/blog/desert-survival-guide",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "blog-kayaking-norway-html",
+      "path": "/blog/kayaking-norway",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "blog-mountain-photography-html",
+      "path": "/blog/mountain-photography",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "blog-surfing-costa-rica-html",
+      "path": "/blog/surfing-costa-rica",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "blog-ultralight-backpacking-html",
+      "path": "/blog/ultralight-backpacking",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "blog-wild-swimming-guide-html",
+      "path": "/blog/wild-swimming-guide",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "blog-winter-mountaineering-html",
+      "path": "/blog/winter-mountaineering",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "blog-yosemite-rock-climbing-html",
+      "path": "/blog/yosemite-rock-climbing",
+      "templateId": "article",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "basecamp-html",
+      "path": "/basecamp",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "community-html",
+      "path": "/community",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "destinations-html",
+      "path": "/destinations",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "expeditions-html",
+      "path": "/expeditions",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "field-notes-html",
+      "path": "/field-notes",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "gear-html",
+      "path": "/gear",
+      "templateId": "listing",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "faq-html",
+      "path": "/faq",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "sustainability-html",
+      "path": "/sustainability",
+      "templateId": "static",
+      "status": "content-pending",
+      "isRepresentative": false,
+      "convert": [],
+      "reuse": []
+    },
+    {
+      "slug": "about-html",
+      "path": "/about",
+      "templateId": "about-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero"
+        },
+        {
+          "id": "text-band",
+          "edsBlockName": "default-content"
+        },
+        {
+          "id": "story-split",
+          "edsBlockName": "story-split"
+        },
+        {
+          "id": "value-cards",
+          "edsBlockName": "value-cards"
+        },
+        {
+          "id": "team-tabs",
+          "edsBlockName": "team-tabs"
+        },
+        {
+          "id": "article-cards",
+          "edsBlockName": "article-cards"
+        },
+        {
+          "id": "cta-band",
+          "edsBlockName": "cta-band"
+        }
+      ],
+      "reuse": []
+    },
+    {
+      "slug": "adventures-html",
+      "path": "/adventures",
+      "templateId": "adventures-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "featured-article",
+          "edsBlockName": "featured-article"
+        },
+        {
+          "id": "activity-tabs",
+          "edsBlockName": "activity-tabs"
+        },
+        {
+          "id": "editorial-index",
+          "edsBlockName": "editorial-index"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero",
+          "convertedBy": "about-html"
+        },
+        {
+          "id": "text-band",
+          "edsBlockName": "default-content",
+          "convertedBy": "about-html"
+        },
+        {
+          "id": "article-cards",
+          "edsBlockName": "article-cards",
+          "convertedBy": "about-html"
+        },
+        {
+          "id": "cta-band",
+          "edsBlockName": "cta-band",
+          "convertedBy": "about-html"
+        }
+      ]
+    },
+    {
+      "slug": "blog-patagonia-trek-html",
+      "path": "/blog/patagonia-trek",
+      "templateId": "blog-patagonia-trek-html",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "article-hero",
+          "edsBlockName": "article-hero"
+        },
+        {
+          "id": "article-body",
+          "edsBlockName": "article-body"
+        },
+        {
+          "id": "article-aside",
+          "edsBlockName": "article-aside"
+        },
+        {
+          "id": "gallery-grid",
+          "edsBlockName": "gallery-grid"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "article-cards",
+          "edsBlockName": "article-cards",
+          "convertedBy": "about-html"
+        }
+      ]
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "templateId": "index",
+      "status": "pending",
+      "isRepresentative": true,
+      "convert": [
+        {
+          "id": "faq",
+          "edsBlockName": "faq"
+        }
+      ],
+      "reuse": [
+        {
+          "id": "hero",
+          "edsBlockName": "hero",
+          "convertedBy": "about-html"
+        },
+        {
+          "id": "featured-article",
+          "edsBlockName": "featured-article",
+          "convertedBy": "adventures-html"
+        },
+        {
+          "id": "activity-tabs",
+          "edsBlockName": "activity-tabs",
+          "convertedBy": "adventures-html"
+        },
+        {
+          "id": "cta-band",
+          "edsBlockName": "cta-band",
+          "convertedBy": "about-html"
+        },
+        {
+          "id": "editorial-index",
+          "edsBlockName": "editorial-index",
+          "convertedBy": "adventures-html"
+        },
+        {
+          "id": "gallery-grid",
+          "edsBlockName": "gallery-grid",
+          "convertedBy": "blog-patagonia-trek-html"
+        }
+      ]
+    }
+  ]
+}

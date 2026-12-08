@@ -1,0 +1,87 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout D2-dynamic",
+    "writtenAt": "2026-11-18T09:35:00Z"
+  },
+  "features": [
+    {
+      "id": "chrome-menu",
+      "disposition": "rebuild-native",
+      "target": "blocks/header",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "header .nav-megamenu-item",
+          "min": 3
+        },
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/",
+            "/adventures",
+            "/about",
+            "/blog/patagonia-trek"
+          ]
+        }
+      ],
+      "feature": "chrome-menu"
+    },
+    {
+      "id": "nav-toggle",
+      "disposition": "rebuild-native",
+      "target": "blocks/header",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/",
+          "selector": "header button[aria-expanded]",
+          "min": 1
+        }
+      ],
+      "feature": "nav-toggle"
+    },
+    {
+      "id": "tabs",
+      "disposition": "rebuild-native",
+      "target": "blocks/activity-tabs, blocks/team-tabs",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/adventures",
+          "selector": "[role=tablist] [role=tab]",
+          "min": 2
+        },
+        {
+          "type": "dom-count",
+          "path": "/about",
+          "selector": "[role=tablist] [role=tab]",
+          "min": 2
+        }
+      ],
+      "feature": "tabs"
+    },
+    {
+      "id": "faq-accordion",
+      "disposition": "rebuild-native",
+      "target": "blocks/faq",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/faq",
+          "selector": ".faq-question[aria-expanded]",
+          "min": 3
+        },
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/faq",
+            "/basecamp",
+            "/community"
+          ]
+        }
+      ],
+      "feature": "faq-accordion"
+    }
+  ]
+}

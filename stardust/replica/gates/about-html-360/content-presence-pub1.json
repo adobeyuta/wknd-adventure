@@ -1,0 +1,5862 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-11-18T06:43:10.273Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/about.html",
+  "at": "2026-11-18T06:42:42.038Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 11394,
+  "root": "main#main-content",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a.skip-link",
+    "x": 16,
+    "y": -900,
+    "w": 168,
+    "h": 38,
+    "text": "skip to main content",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.container > div.nav-inner > a.logo",
+    "x": 16,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/index.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.nav-inner > div.nav-right > a.button",
+    "x": 196,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.hero-section.hero-section--full > div.hero-bg > img",
+    "x": 0,
+    "y": 75,
+    "w": 360,
+    "h": 585,
+    "text": "the wknd team gathered around a table in the field",
+    "file": "adobe-waadobe-wa-mg-3094"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > p.tag",
+    "x": 16,
+    "y": 238,
+    "w": 67,
+    "h": 25,
+    "text": "About"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > h1.h1-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 278,
+    "w": 328,
+    "h": 35,
+    "level": 1,
+    "text": "about wknd"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.hero-content > div.hero-content-inner > p.paragraph-xl.hero-lead",
+    "x": 16,
+    "y": 337,
+    "w": 328,
+    "h": 96,
+    "text": "We are a small editorial team that goes to wild places and writes honestly about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.button-group > a.button",
+    "x": 16,
+    "y": 457,
+    "w": 328,
+    "h": 42,
+    "text": "our work",
+    "href": "/about.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 692,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "no brand deals. no desk research. no shortcuts."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > p.paragraph-lg",
+    "x": 16,
+    "y": 827,
+    "w": 328,
+    "h": 115,
+    "text": "Every route published here has been walked by someone on this team before a word"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 1006,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "how it started"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.grid-gap-xl > div > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 1069,
+    "w": 328,
+    "h": 576,
+    "text": "WKND Adventures started as a weekly email from the trail in 2019 — Jordan writin"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.grid-gap-xl > img.gallery-img--wide",
+    "x": 16,
+    "y": 1693,
+    "w": 328,
+    "h": 360,
+    "text": "wknd adventures editorial team in the field",
+    "file": "jacob-wester"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 2117,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "what we believe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 2236,
+    "w": 278,
+    "h": 26,
+    "level": 3,
+    "text": "authenticity"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 2286,
+    "w": 278,
+    "h": 144,
+    "text": "We publish the hard days, not just the summits. The bad weather, the route that "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 2520,
+    "w": 278,
+    "h": 26,
+    "level": 3,
+    "text": "access"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 2570,
+    "w": 278,
+    "h": 173,
+    "text": "Adventure should be for everyone, not just the equipped. We write for beginners "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3.h4-heading",
+    "x": 41,
+    "y": 2833,
+    "w": 278,
+    "h": 26,
+    "level": 3,
+    "text": "accountability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p.paragraph-lg.utility-text-secondary",
+    "x": 41,
+    "y": 2884,
+    "w": 278,
+    "h": 115,
+    "text": "We follow our own wild ethics on every trip, no exceptions. If we write about a "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 3104,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "the team"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.tab-menu > button.tab-menu-link.is-active",
+    "x": 16,
+    "y": 3181,
+    "w": 121,
+    "h": 40,
+    "text": "jordan"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.tab-menu > button.tab-menu-link",
+    "x": 137,
+    "y": 3181,
+    "w": 88,
+    "h": 40,
+    "text": "alex"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.tab-menu > button.tab-menu-link",
+    "x": 224,
+    "y": 3181,
+    "w": 130,
+    "h": 40,
+    "text": "morgan"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.tab-menu > button.tab-menu-link",
+    "x": 355,
+    "y": 3181,
+    "w": 119,
+    "h": 40,
+    "text": "taylor"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-profile-col > div.profile-circle > img.cover-image",
+    "x": 19,
+    "y": 3255,
+    "w": 122,
+    "h": 122,
+    "text": "jordan m.",
+    "file": "alex-iby-343837"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-profile-col > div > p.h5-heading.profile-name",
+    "x": 16,
+    "y": 3396,
+    "w": 147,
+    "h": 22,
+    "text": "Jordan M."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-profile-row > div.team-profile-bio > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 3450,
+    "w": 328,
+    "h": 403,
+    "text": "Jordan is the founder and editor of WKND Adventures. A climber for twenty years,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-profile-row > div.team-profile-bio > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 3870,
+    "w": 328,
+    "h": 230,
+    "text": "Jordan still reads most reader pitches, fusses over safety wording in anything t"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container--narrow > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 4180,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "the editorial standard"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.secondary-section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 4274,
+    "w": 328,
+    "h": 547,
+    "text": "Every piece of content published on WKND Adventures passes through the same veri"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.secondary-section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 4837,
+    "w": 328,
+    "h": 403,
+    "text": "First-person fieldwork is not optional. We do not commission writers to synthesi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.secondary-section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 5256,
+    "w": 328,
+    "h": 432,
+    "text": "Our gear testing methodology is documented and consistent. We test each piece of"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.secondary-section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 5704,
+    "w": 328,
+    "h": 461,
+    "text": "On sponsored trips and commercial relationships: we have a categorical policy. W"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container--narrow > figure > img",
+    "x": 16,
+    "y": 6181,
+    "w": 328,
+    "h": 219,
+    "text": "contributor on a mountain peak above a wide valley",
+    "file": "adobestock-196967522"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container--narrow > figure > figcaption",
+    "x": 16,
+    "y": 6399,
+    "w": 328,
+    "h": 51,
+    "text": "Field verification means someone stood here before the words did."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.container--narrow > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 6515,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "how we fund our work"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 6608,
+    "w": 328,
+    "h": 403,
+    "text": "WKND Adventures is independently funded through reader subscriptions and a small"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 7027,
+    "w": 328,
+    "h": 662,
+    "text": "The affiliate links require more explanation, because the outdoor media industry"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.inverse-section > div.container.container--narrow > p.paragraph-lg.utility-text-secondary",
+    "x": 16,
+    "y": 7706,
+    "w": 328,
+    "h": 518,
+    "text": "There is no advertorial content on WKND Adventures. No native advertising. No br"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.section-heading > h2.h2-heading",
+    "x": 16,
+    "y": 8288,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "from our editors"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 8382,
+    "w": 328,
+    "h": 433,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 8383,
+    "w": 326,
+    "h": 204,
+    "text": "mountain photography",
+    "file": "adobestock-277768563"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 8667,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 8838,
+    "w": 328,
+    "h": 433,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 8839,
+    "w": 326,
+    "h": 204,
+    "text": "ultralight backpacking",
+    "file": "adobestock-257541512"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 9124,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container > div.grid-layout.desktop-3-column > a.article-card",
+    "x": 16,
+    "y": 9295,
+    "w": 328,
+    "h": 433,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-image > img",
+    "x": 17,
+    "y": 9296,
+    "w": 326,
+    "h": 204,
+    "text": "desert survival guide",
+    "file": "adobestock-185324648"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.article-card > div.article-card-body > h3.h5-heading.utility-margin-bottom-sm",
+    "x": 33,
+    "y": 9581,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > h2.h2-heading.utility-margin-bottom-lg",
+    "x": 16,
+    "y": 9792,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "your adventure belongs here too."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "section.section.accent-section > div.container.utility-text-align-center > p.paragraph-lg.utility-margin-bottom-xl",
+    "x": 16,
+    "y": 9928,
+    "w": 328,
+    "h": 58,
+    "text": "WKND Adventures publishes one reader story per month."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.utility-text-align-center > div.button-group.button-group--centered > a.button",
+    "x": 16,
+    "y": 10009,
+    "w": 328,
+    "h": 42,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.container.utility-text-align-center > div.button-group.button-group--centered > a.button--ghost",
+    "x": 16,
+    "y": 10067,
+    "w": 328,
+    "h": 42,
+    "text": "submit a story",
+    "href": "/community.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div > div.footer-logo > span.logo-text",
+    "x": 56,
+    "y": 10211,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 10257,
+    "w": 328,
+    "h": 45,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 10334,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10365,
+    "w": 328,
+    "h": 46,
+    "text": "adventures",
+    "href": "/adventures.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10412,
+    "w": 328,
+    "h": 46,
+    "text": "expeditions",
+    "href": "/expeditions.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10458,
+    "w": 328,
+    "h": 46,
+    "text": "field notes",
+    "href": "/field-notes.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10505,
+    "w": 328,
+    "h": 46,
+    "text": "destinations",
+    "href": "/destinations.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10551,
+    "w": 328,
+    "h": 46,
+    "text": "basecamp",
+    "href": "/basecamp.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 10629,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10661,
+    "w": 328,
+    "h": 46,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10707,
+    "w": 328,
+    "h": 46,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10753,
+    "w": 328,
+    "h": 46,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10800,
+    "w": 328,
+    "h": 46,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10846,
+    "w": 328,
+    "h": 46,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div > h4.h6-heading.footer-col-heading",
+    "x": 16,
+    "y": 10925,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 10956,
+    "w": 328,
+    "h": 46,
+    "text": "gear",
+    "href": "/gear.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11002,
+    "w": 328,
+    "h": 46,
+    "text": "sustainability",
+    "href": "/sustainability.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11049,
+    "w": 328,
+    "h": 46,
+    "text": "about",
+    "href": "/about.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11095,
+    "w": 328,
+    "h": 46,
+    "text": "community",
+    "href": "/community.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.footer-link",
+    "x": 16,
+    "y": 11142,
+    "w": 328,
+    "h": 46,
+    "text": "faq",
+    "href": "/faq.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 11269,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p.paragraph-sm.footer-tagline",
+    "x": 16,
+    "y": 11307,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 3,
+    "offPage": 0,
+    "textNodes": 74,
+    "controls": 29,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-menu",
+     "path": "section.section > div.container > div.tab-menu > button.tab-menu-link",
+     "text": "morgan",
+     "cutMin": 11,
+     "cutMax": 11
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-menu",
+     "path": "section.section > div.container > div.tab-menu > button.tab-menu-link",
+     "text": "taylor",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-menu",
+     "path": "section.section > div.container > div.tab-menu > button.tab-menu-link",
+     "text": "taylor",
+     "cutMin": 89,
+     "cutMax": 89
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/about",
+  "at": "2026-11-18T06:43:10.138Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 11394,
+  "root": "main",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-brand > p > a.logo",
+    "x": 16,
+    "y": 21,
+    "w": 156,
+    "h": 32,
+    "text": "wknd adventures",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-logo-icon > span.icon.icon-wknd-mark > img",
+    "x": 16,
+    "y": 21,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.nav-right > p.button-wrapper > a.button.primary",
+    "x": 196,
+    "y": 16,
+    "w": 183,
+    "h": 42,
+    "text": "subscribe",
+    "href": "/community"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-bg > picture > img",
+    "x": 0,
+    "y": 75,
+    "w": 360,
+    "h": 585,
+    "text": "the wknd team gathered around a table in the field",
+    "file": "media_1ac2508651397d4efbd11d642d0614ad82"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-eyebrow > p",
+    "x": 16,
+    "y": 238,
+    "w": 67,
+    "h": 25,
+    "text": "About"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-title > h1#about-wknd",
+    "x": 16,
+    "y": 278,
+    "w": 328,
+    "h": 35,
+    "level": 1,
+    "text": "about wknd"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-content-inner > div.hero-lead > p",
+    "x": 16,
+    "y": 337,
+    "w": 328,
+    "h": 96,
+    "text": "We are a small editorial team that goes to wild places and writes honestly about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 457,
+    "w": 328,
+    "h": 42,
+    "text": "our work",
+    "href": "/about"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.text-band > div.default-content-wrapper > h2#no-brand-deals-no-desk-research-no-shortcuts",
+    "x": 16,
+    "y": 692,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "no brand deals. no desk research. no shortcuts."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.accent-section.text-band > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 827,
+    "w": 328,
+    "h": 115,
+    "text": "Every route published here has been walked by someone on this team before a word"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-split-copy > div.section-heading > h2#how-it-started",
+    "x": 16,
+    "y": 1006,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "how it started"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-split-copy > div.story-split-body > p",
+    "x": 16,
+    "y": 1069,
+    "w": 328,
+    "h": 576,
+    "text": "WKND Adventures started as a weekly email from the trail in 2019 — Jordan writin"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.story-split-media > picture > img",
+    "x": 16,
+    "y": 1693,
+    "w": 328,
+    "h": 360,
+    "text": "wknd adventures editorial team in the field",
+    "file": "media_18848bc6b96d02b09a1b6f5c5164824b4e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.value-cards.block > div.section-heading > h2#what-we-believe",
+    "x": 16,
+    "y": 2117,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "what we believe"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#authenticity",
+    "x": 41,
+    "y": 2236,
+    "w": 278,
+    "h": 26,
+    "level": 3,
+    "text": "authenticity"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 2286,
+    "w": 278,
+    "h": 144,
+    "text": "We publish the hard days, not just the summits. The bad weather, the route that "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#access",
+    "x": 41,
+    "y": 2520,
+    "w": 278,
+    "h": 26,
+    "level": 3,
+    "text": "access"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 2570,
+    "w": 278,
+    "h": 173,
+    "text": "Adventure should be for everyone, not just the equipped. We write for beginners "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > h3#accountability",
+    "x": 41,
+    "y": 2833,
+    "w": 278,
+    "h": 26,
+    "level": 3,
+    "text": "accountability"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.grid-layout.desktop-3-column > div.card.card-body > p",
+    "x": 41,
+    "y": 2884,
+    "w": 278,
+    "h": 115,
+    "text": "We follow our own wild ethics on every trip, no exceptions. If we write about a "
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-tabs.block > div.section-heading > h2#the-team",
+    "x": 16,
+    "y": 3104,
+    "w": 328,
+    "h": 31,
+    "level": 2,
+    "text": "the team"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-tabs.block > div.tab-menu > div#team-tabs-1-0-tab",
+    "x": 16,
+    "y": 3181,
+    "w": 121,
+    "h": 40,
+    "label": "tab selected",
+    "value": "jordan",
+    "via": "aria-selected"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-circle > picture > img",
+    "x": 19,
+    "y": 3255,
+    "w": 122,
+    "h": 122,
+    "text": "jordan m.",
+    "file": "media_1f40e3118907b15ffb10dd48d2a0437c7b"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-ident > div.profile-name > p",
+    "x": 16,
+    "y": 3396,
+    "w": 147,
+    "h": 22,
+    "text": "Jordan M."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-profile-row > div.team-profile-bio > p",
+    "x": 16,
+    "y": 3450,
+    "w": 328,
+    "h": 403,
+    "text": "Jordan is the founder and editor of WKND Adventures. A climber for twenty years,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.team-profile-row > div.team-profile-bio > p",
+    "x": 16,
+    "y": 3870,
+    "w": 328,
+    "h": 230,
+    "text": "Jordan still reads most reader pitches, fusses over safety wording in anything t"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-section.prose > div.default-content-wrapper > h2#the-editorial-standard",
+    "x": 16,
+    "y": 4180,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "the editorial standard"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-section.prose > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 4274,
+    "w": 328,
+    "h": 547,
+    "text": "Every piece of content published on WKND Adventures passes through the same veri"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-section.prose > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 4837,
+    "w": 328,
+    "h": 403,
+    "text": "First-person fieldwork is not optional. We do not commission writers to synthesi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-section.prose > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 5256,
+    "w": 328,
+    "h": 432,
+    "text": "Our gear testing methodology is documented and consistent. We test each piece of"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-section.prose > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 5704,
+    "w": 328,
+    "h": 461,
+    "text": "On sponsored trips and commercial relationships: we have a categorical policy. W"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "p > picture > img",
+    "x": 16,
+    "y": 6181,
+    "w": 328,
+    "h": 219,
+    "text": "contributor on a mountain peak above a wide valley",
+    "file": "media_10a8aa1e22ca907f254e6dfc6617f2c73c"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.secondary-section.prose > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 6399,
+    "w": 328,
+    "h": 51,
+    "text": "Field verification means someone stood here before the words did."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.prose > div.default-content-wrapper > h2#how-we-fund-our-work",
+    "x": 16,
+    "y": 6514,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "how we fund our work"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.prose > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 6608,
+    "w": 328,
+    "h": 403,
+    "text": "WKND Adventures is independently funded through reader subscriptions and a small"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.prose > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 7027,
+    "w": 328,
+    "h": 662,
+    "text": "The affiliate links require more explanation, because the outdoor media industry"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.inverse-section.prose > div.default-content-wrapper > p",
+    "x": 16,
+    "y": 7705,
+    "w": 328,
+    "h": 518,
+    "text": "There is no advertorial content on WKND Adventures. No native advertising. No br"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.section-heading > h2#from-our-editors",
+    "x": 16,
+    "y": 8288,
+    "w": 328,
+    "h": 62,
+    "level": 2,
+    "text": "from our editors"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 8381,
+    "w": 328,
+    "h": 433,
+    "text": "essay mountain photography the camera as creative tool and physical burden. alex",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 8382,
+    "w": 326,
+    "h": 204,
+    "text": "mountain photography",
+    "file": "media_1133e47f59378ddc186f3a3f410745aa74"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#mountain-photography",
+    "x": 33,
+    "y": 8667,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "mountain photography"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 8838,
+    "w": 328,
+    "h": 433,
+    "text": "gear guide ultralight backpacking what to cut, what to keep, and what the ultral",
+    "href": "/blog/ultralight-backpacking"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 8839,
+    "w": 326,
+    "h": 204,
+    "text": "ultralight backpacking",
+    "file": "media_11542d7349fe7aaf3224ac0eaa71c09bc9"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#ultralight-backpacking",
+    "x": 33,
+    "y": 9124,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "ultralight backpacking"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card",
+    "x": 16,
+    "y": 9295,
+    "w": 328,
+    "h": 433,
+    "text": "desert desert survival guide from taylor b., after three weeks in the sonoran: t",
+    "href": "/blog/desert-survival-guide"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-image > picture > img",
+    "x": 17,
+    "y": 9296,
+    "w": 326,
+    "h": 204,
+    "text": "desert survival guide",
+    "file": "media_13f721df562523f0924be582404e750aaf"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.article-card-body > div.article-card-title > h3#desert-survival-guide",
+    "x": 33,
+    "y": 9581,
+    "w": 294,
+    "h": 44,
+    "level": 3,
+    "text": "desert survival guide"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.block > div.cta-band-title > h2#your-adventure-belongs-here-too",
+    "x": 16,
+    "y": 9792,
+    "w": 328,
+    "h": 123,
+    "level": 2,
+    "text": "your adventure belongs here too."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.cta-band.block > div.cta-band-copy > p",
+    "x": 16,
+    "y": 9927,
+    "w": 328,
+    "h": 58,
+    "text": "WKND Adventures publishes one reader story per month."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group.button-group-centered > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 10009,
+    "w": 328,
+    "h": 42,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.button-group.button-group-centered > p.button-wrapper > a.button.secondary",
+    "x": 16,
+    "y": 10067,
+    "w": 328,
+    "h": 42,
+    "text": "submit a story",
+    "href": "/community"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo-icon > span.icon.icon-wknd-mark-light > img",
+    "x": 16,
+    "y": 10209,
+    "w": 32,
+    "h": 32,
+    "text": "",
+    "file": "wknd-mark-light"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-logo > p > span.logo-text",
+    "x": 56,
+    "y": 10211,
+    "w": 116,
+    "h": 29,
+    "text": "WKND Adventures"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.footer-brand > div.footer-tagline > p",
+    "x": 16,
+    "y": 10257,
+    "w": 328,
+    "h": 45,
+    "text": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#explore",
+    "x": 16,
+    "y": 10334,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "explore"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10365,
+    "w": 328,
+    "h": 46,
+    "text": "adventures",
+    "href": "/adventures"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10412,
+    "w": 328,
+    "h": 46,
+    "text": "expeditions",
+    "href": "/expeditions"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10458,
+    "w": 328,
+    "h": 46,
+    "text": "field notes",
+    "href": "/field-notes"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10504,
+    "w": 328,
+    "h": 46,
+    "text": "destinations",
+    "href": "/destinations"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10551,
+    "w": 328,
+    "h": 46,
+    "text": "basecamp",
+    "href": "/basecamp"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#recent-stories",
+    "x": 16,
+    "y": 10629,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "recent stories"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10661,
+    "w": 328,
+    "h": 46,
+    "text": "w circuit, patagonia",
+    "href": "/blog/patagonia-trek"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10707,
+    "w": 328,
+    "h": 46,
+    "text": "lofoten islands",
+    "href": "/blog/kayaking-norway"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10753,
+    "w": 328,
+    "h": 46,
+    "text": "high alps by bike",
+    "href": "/blog/alpine-cycling"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10800,
+    "w": 328,
+    "h": 46,
+    "text": "yosemite climbing",
+    "href": "/blog/yosemite-rock-climbing"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10846,
+    "w": 328,
+    "h": 46,
+    "text": "mountain photography",
+    "href": "/blog/mountain-photography"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.grid-layout.desktop-4-column > div.footer-col > h4#info",
+    "x": 16,
+    "y": 10925,
+    "w": 328,
+    "h": 15,
+    "level": 4,
+    "text": "info"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 10956,
+    "w": 328,
+    "h": 46,
+    "text": "gear",
+    "href": "/gear"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11002,
+    "w": 328,
+    "h": 46,
+    "text": "sustainability",
+    "href": "/sustainability"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11049,
+    "w": 328,
+    "h": 46,
+    "text": "about",
+    "href": "/about"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11095,
+    "w": 328,
+    "h": 46,
+    "text": "community",
+    "href": "/community"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 16,
+    "y": 11141,
+    "w": 328,
+    "h": 46,
+    "text": "faq",
+    "href": "/faq"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 16,
+    "y": 11269,
+    "w": 299,
+    "h": 22,
+    "text": "© 2026 WKND Adventures. All rights reserved."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.container > div.footer-bottom > p",
+    "x": 16,
+    "y": 11307,
+    "w": 181,
+    "h": 22,
+    "text": "Made for the people who go."
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 4,
+    "offPage": 1,
+    "textNodes": 73,
+    "controls": 28,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.navbar",
+     "path": "div.nav-inner > div.nav-right > p.button-wrapper > a.button.primary",
+     "text": "subscribe",
+     "cutMin": 19,
+     "cutMax": 19
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-menu",
+     "path": "div.team-tabs-wrapper > div.team-tabs.block > div.tab-menu > div#team-tabs-1-2-tab",
+     "text": "morgan",
+     "cutMin": 11,
+     "cutMax": 11
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-menu",
+     "path": "div.team-tabs-wrapper > div.team-tabs.block > div.tab-menu > div#team-tabs-1-3-tab",
+     "text": "taylor",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.tab-menu",
+     "path": "div.team-tabs.block > div.tab-menu > div#team-tabs-1-3-tab > p",
+     "text": "taylor",
+     "cutMin": 89,
+     "cutMax": 89
+    }
+   ],
+   "findings": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 19,
+     "path": "div.nav-inner > div.nav-right > p.button-wrapper > a.button.primary",
+     "text": "subscribe",
+     "clipper": "div.navbar",
+     "rect": {
+      "l": 196,
+      "t": 16,
+      "r": 379,
+      "b": 58,
+      "w": 183,
+      "h": 42
+     },
+     "clip": {
+      "l": 0,
+      "t": 0,
+      "r": 360,
+      "b": 74,
+      "w": 360,
+      "h": 74
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 11,
+     "path": "div.team-tabs-wrapper > div.team-tabs.block > div.tab-menu > div#team-tabs-1-2-tab",
+     "text": "morgan",
+     "clipper": "div.tab-menu",
+     "rect": {
+      "l": 224,
+      "t": 3181,
+      "r": 355,
+      "b": 3220,
+      "w": 130,
+      "h": 40
+     },
+     "clip": {
+      "l": 16,
+      "t": 3169,
+      "r": 344,
+      "b": 3221,
+      "w": 328,
+      "h": 52
+     }
+    },
+    {
+     "kind": "CONTROL X-HIDDEN",
+     "advisory": true,
+     "path": "div.team-tabs-wrapper > div.team-tabs.block > div.tab-menu > div#team-tabs-1-3-tab",
+     "text": "taylor",
+     "clipper": "div.tab-menu",
+     "rect": {
+      "l": 355,
+      "t": 3181,
+      "r": 473,
+      "b": 3220,
+      "w": 119,
+      "h": 40
+     },
+     "clip": {
+      "l": 16,
+      "t": 3169,
+      "r": 344,
+      "b": 3221,
+      "w": 328,
+      "h": 52
+     }
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 89,
+     "path": "div.team-tabs.block > div.tab-menu > div#team-tabs-1-3-tab > p",
+     "text": "taylor",
+     "clipper": "div.tab-menu",
+     "rect": {
+      "l": 355,
+      "t": 3189,
+      "r": 449,
+      "b": 3207,
+      "w": 95,
+      "h": 18
+     },
+     "clip": {
+      "l": 16,
+      "t": 3169,
+      "r": 344,
+      "b": 3221,
+      "w": 328,
+      "h": 52
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 1,
+   "heading": "about wknd",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "no brand deals. no desk research. no shortcuts.",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "how it started",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "what we believe",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 5,
+   "heading": "authenticity",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 6,
+   "heading": "access",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "accountability",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 8,
+   "heading": "the team",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 4,
+    "text": 3,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON",
+    "MISSING BUTTON"
+   ]
+  },
+  {
+   "index": 9,
+   "heading": "the editorial standard",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 5,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 5,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 10,
+   "heading": "how we fund our work",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 3,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 11,
+   "heading": "from our editors",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 12,
+   "heading": "mountain photography",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 13,
+   "heading": "ultralight backpacking",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 14,
+   "heading": "desert survival guide",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 15,
+   "heading": "your adventure belongs here too.",
+   "variable": false,
+   "origin": {
+    "link": 2,
+    "button": 0,
+    "text": 1,
+    "image": 0
+   },
+   "eds": {
+    "link": 2,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"jordan\" in band \"the team\" (origin y 3181) not on the served page",
+   "band": 8,
+   "n": 1,
+   "text": "jordan"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"alex\" in band \"the team\" (origin y 3181) not on the served page",
+   "band": 8,
+   "n": 1,
+   "text": "alex"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"morgan\" in band \"the team\" (origin y 3181) not on the served page",
+   "band": 8,
+   "n": 1,
+   "text": "morgan"
+  },
+  {
+   "sev": "🟠",
+   "kind": "MISSING BUTTON",
+   "msg": "\"taylor\" in band \"the team\" (origin y 3181) not on the served page",
+   "band": 8,
+   "n": 1,
+   "text": "taylor"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 0,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 0,
+  "missingButtons": 4,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 0,
+  "findings": 4,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 32,
+    "y": -890,
+    "w": 136,
+    "h": 18
+   },
+   {
+    "x": 56,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 230,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 246,
+    "w": 51,
+    "h": 10
+   },
+   {
+    "x": 16,
+    "y": 280,
+    "w": 292,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 341,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 373,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 405,
+    "w": 262,
+    "h": 24
+   },
+   {
+    "x": 126,
+    "y": 471,
+    "w": 109,
+    "h": 14
+   },
+   {
+    "x": 81,
+    "y": 693,
+    "w": 198,
+    "h": 27
+   },
+   {
+    "x": 20,
+    "y": 724,
+    "w": 321,
+    "h": 27
+   },
+   {
+    "x": 42,
+    "y": 755,
+    "w": 277,
+    "h": 27
+   },
+   {
+    "x": 64,
+    "y": 785,
+    "w": 232,
+    "h": 27
+   },
+   {
+    "x": 31,
+    "y": 830,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 17,
+    "y": 859,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 63,
+    "y": 888,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 123,
+    "y": 917,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1007,
+    "w": 318,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1072,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1101,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1130,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1159,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1187,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1216,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1245,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1274,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1303,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1331,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1360,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1389,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1418,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1447,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1475,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1504,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1533,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1562,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1591,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1619,
+    "w": 46,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2118,
+    "w": 188,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2149,
+    "w": 166,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 2237,
+    "w": 240,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 2289,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2318,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2347,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2375,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2404,
+    "w": 139,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2521,
+    "w": 129,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 2573,
+    "w": 198,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2602,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2631,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2660,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2689,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2717,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2834,
+    "w": 285,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 2887,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2915,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2944,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2973,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3105,
+    "w": 203,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3189,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 137,
+    "y": 3189,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 224,
+    "y": 3189,
+    "w": 106,
+    "h": 18
+   },
+   {
+    "x": 355,
+    "y": 3189,
+    "w": 95,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3397,
+    "w": 147,
+    "h": 19
+   },
+   {
+    "x": 16,
+    "y": 3453,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3482,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3511,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3540,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3569,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3597,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3626,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3655,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3684,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3713,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3741,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3770,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3799,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3828,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3873,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3901,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3930,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3959,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3988,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4017,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4045,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4074,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4181,
+    "w": 283,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 4212,
+    "w": 204,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 4277,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4305,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4334,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4363,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4392,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4421,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4449,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4478,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4507,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4536,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4565,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4593,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4622,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4651,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4680,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4709,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4737,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4766,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4795,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4840,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4868,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4897,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4926,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4955,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4984,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5012,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5041,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5070,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5099,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5128,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5156,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5185,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5214,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5259,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5288,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5316,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5345,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5374,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5403,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5432,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5460,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5489,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5518,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5547,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5576,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5604,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5633,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5662,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5707,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5736,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5764,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5793,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5822,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5851,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5880,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5908,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5937,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5966,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5995,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6024,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6052,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6081,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6110,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6139,
+    "w": 166,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6401,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6427,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6516,
+    "w": 287,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 6546,
+    "w": 202,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 6611,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6640,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6669,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6697,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6726,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6755,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6784,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6813,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6841,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6870,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6899,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6928,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6957,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6985,
+    "w": 108,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7030,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7059,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7088,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7117,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7145,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7174,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7203,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7232,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7261,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7289,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7318,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7347,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7376,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7405,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7433,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7462,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7491,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7520,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7549,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7577,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7606,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7635,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7664,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7709,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7737,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7766,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7795,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7824,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7853,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7881,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7910,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7939,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7968,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7997,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8025,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8054,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8083,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8112,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8141,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8169,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8198,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8289,
+    "w": 200,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8320,
+    "w": 158,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 8626,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 8668,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 8690,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 8735,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8753,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8771,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 9083,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 9125,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9147,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9192,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9210,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9228,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 9540,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 9582,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9604,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9649,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9667,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9685,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 129,
+    "y": 9793,
+    "w": 102,
+    "h": 27
+   },
+   {
+    "x": 63,
+    "y": 9824,
+    "w": 233,
+    "h": 27
+   },
+   {
+    "x": 30,
+    "y": 9855,
+    "w": 299,
+    "h": 27
+   },
+   {
+    "x": 136,
+    "y": 9886,
+    "w": 88,
+    "h": 27
+   },
+   {
+    "x": 42,
+    "y": 9931,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 83,
+    "y": 9959,
+    "w": 193,
+    "h": 22
+   },
+   {
+    "x": 113,
+    "y": 10023,
+    "w": 134,
+    "h": 14
+   },
+   {
+    "x": 93,
+    "y": 10081,
+    "w": 174,
+    "h": 14
+   },
+   {
+    "x": 56,
+    "y": 10212,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 10226,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 10259,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10282,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10334,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10379,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10426,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10472,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10519,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10565,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10629,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10675,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10721,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10767,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10814,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10860,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10925,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10970,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11016,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11063,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11109,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11156,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11271,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11309,
+    "w": 181,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 56,
+    "y": 24,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 38,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 230,
+    "y": 30,
+    "w": 115,
+    "h": 14
+   },
+   {
+    "x": 24,
+    "y": 246,
+    "w": 51,
+    "h": 10
+   },
+   {
+    "x": 16,
+    "y": 280,
+    "w": 292,
+    "h": 31
+   },
+   {
+    "x": 16,
+    "y": 341,
+    "w": 303,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 373,
+    "w": 270,
+    "h": 24
+   },
+   {
+    "x": 16,
+    "y": 405,
+    "w": 262,
+    "h": 24
+   },
+   {
+    "x": 126,
+    "y": 471,
+    "w": 109,
+    "h": 14
+   },
+   {
+    "x": 81,
+    "y": 693,
+    "w": 198,
+    "h": 27
+   },
+   {
+    "x": 20,
+    "y": 724,
+    "w": 321,
+    "h": 27
+   },
+   {
+    "x": 42,
+    "y": 755,
+    "w": 277,
+    "h": 27
+   },
+   {
+    "x": 64,
+    "y": 785,
+    "w": 232,
+    "h": 27
+   },
+   {
+    "x": 31,
+    "y": 830,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 17,
+    "y": 859,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 63,
+    "y": 888,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 123,
+    "y": 917,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1007,
+    "w": 318,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 1072,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1101,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1130,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1159,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1187,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1216,
+    "w": 242,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1245,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1274,
+    "w": 243,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1303,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1331,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1360,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1389,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1418,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1447,
+    "w": 291,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1475,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1504,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1533,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1562,
+    "w": 307,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1591,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 1619,
+    "w": 46,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 2118,
+    "w": 188,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 2149,
+    "w": 166,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 2237,
+    "w": 240,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 2289,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2318,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2347,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2375,
+    "w": 277,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2404,
+    "w": 139,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2521,
+    "w": 129,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 2573,
+    "w": 198,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2602,
+    "w": 264,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2631,
+    "w": 222,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2660,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2689,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2717,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2834,
+    "w": 285,
+    "h": 23
+   },
+   {
+    "x": 41,
+    "y": 2887,
+    "w": 267,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2915,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2944,
+    "w": 216,
+    "h": 22
+   },
+   {
+    "x": 41,
+    "y": 2973,
+    "w": 239,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3105,
+    "w": 203,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 3189,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 137,
+    "y": 3189,
+    "w": 64,
+    "h": 18
+   },
+   {
+    "x": 224,
+    "y": 3189,
+    "w": 106,
+    "h": 18
+   },
+   {
+    "x": 355,
+    "y": 3189,
+    "w": 95,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 3397,
+    "w": 147,
+    "h": 19
+   },
+   {
+    "x": 16,
+    "y": 3453,
+    "w": 281,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3482,
+    "w": 272,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3511,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3540,
+    "w": 253,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3569,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3597,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3626,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3655,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3684,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3713,
+    "w": 224,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3741,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3770,
+    "w": 234,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3799,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3828,
+    "w": 114,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3873,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3901,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3930,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3959,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 3988,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4017,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4045,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4074,
+    "w": 75,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4181,
+    "w": 283,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 4212,
+    "w": 204,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 4277,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4305,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4334,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4363,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4392,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4421,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4449,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4478,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4507,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4536,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4565,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4593,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4622,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4651,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4680,
+    "w": 279,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4709,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4737,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4766,
+    "w": 322,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4795,
+    "w": 246,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4840,
+    "w": 306,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4868,
+    "w": 270,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4897,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4926,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4955,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 4984,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5012,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5041,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5070,
+    "w": 299,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5099,
+    "w": 268,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5128,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5156,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5185,
+    "w": 238,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5214,
+    "w": 213,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5259,
+    "w": 265,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5288,
+    "w": 304,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5316,
+    "w": 274,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5345,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5374,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5403,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5432,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5460,
+    "w": 297,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5489,
+    "w": 323,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5518,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5547,
+    "w": 271,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5576,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5604,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5633,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5662,
+    "w": 218,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5707,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5736,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5764,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5793,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5822,
+    "w": 321,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5851,
+    "w": 278,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5880,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5908,
+    "w": 318,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5937,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5966,
+    "w": 319,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 5995,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6024,
+    "w": 328,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6052,
+    "w": 287,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6081,
+    "w": 292,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6110,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6139,
+    "w": 166,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6401,
+    "w": 327,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6427,
+    "w": 154,
+    "h": 20
+   },
+   {
+    "x": 16,
+    "y": 6515,
+    "w": 287,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 6546,
+    "w": 202,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 6611,
+    "w": 298,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6640,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6669,
+    "w": 313,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6697,
+    "w": 289,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6726,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6755,
+    "w": 327,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6784,
+    "w": 296,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6813,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6841,
+    "w": 226,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6870,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6899,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6928,
+    "w": 290,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6957,
+    "w": 311,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 6985,
+    "w": 108,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7030,
+    "w": 248,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7059,
+    "w": 275,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7088,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7117,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7145,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7174,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7203,
+    "w": 317,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7232,
+    "w": 305,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7261,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7289,
+    "w": 316,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7318,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7347,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7376,
+    "w": 288,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7405,
+    "w": 309,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7433,
+    "w": 324,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7462,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7491,
+    "w": 255,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7520,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7548,
+    "w": 308,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7577,
+    "w": 315,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7606,
+    "w": 314,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7635,
+    "w": 310,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7664,
+    "w": 326,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7708,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7737,
+    "w": 244,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7766,
+    "w": 266,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7795,
+    "w": 301,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7824,
+    "w": 260,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7852,
+    "w": 325,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7881,
+    "w": 284,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7910,
+    "w": 280,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7939,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7968,
+    "w": 302,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 7996,
+    "w": 293,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8025,
+    "w": 320,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8054,
+    "w": 312,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8083,
+    "w": 257,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8112,
+    "w": 295,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8140,
+    "w": 303,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8169,
+    "w": 294,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8198,
+    "w": 202,
+    "h": 22
+   },
+   {
+    "x": 16,
+    "y": 8289,
+    "w": 200,
+    "h": 27
+   },
+   {
+    "x": 16,
+    "y": 8320,
+    "w": 158,
+    "h": 27
+   },
+   {
+    "x": 41,
+    "y": 8626,
+    "w": 50,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 8668,
+    "w": 150,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 8690,
+    "w": 208,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 8735,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8753,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 8771,
+    "w": 142,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 9083,
+    "w": 92,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 9125,
+    "w": 166,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9147,
+    "w": 198,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9192,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9210,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9228,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 9540,
+    "w": 58,
+    "h": 10
+   },
+   {
+    "x": 33,
+    "y": 9582,
+    "w": 245,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9604,
+    "w": 87,
+    "h": 19
+   },
+   {
+    "x": 33,
+    "y": 9649,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9667,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 33,
+    "y": 9685,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 129,
+    "y": 9793,
+    "w": 102,
+    "h": 27
+   },
+   {
+    "x": 63,
+    "y": 9824,
+    "w": 233,
+    "h": 27
+   },
+   {
+    "x": 30,
+    "y": 9855,
+    "w": 299,
+    "h": 27
+   },
+   {
+    "x": 136,
+    "y": 9886,
+    "w": 88,
+    "h": 27
+   },
+   {
+    "x": 42,
+    "y": 9930,
+    "w": 276,
+    "h": 22
+   },
+   {
+    "x": 83,
+    "y": 9959,
+    "w": 193,
+    "h": 22
+   },
+   {
+    "x": 113,
+    "y": 10023,
+    "w": 134,
+    "h": 14
+   },
+   {
+    "x": 93,
+    "y": 10081,
+    "w": 174,
+    "h": 14
+   },
+   {
+    "x": 56,
+    "y": 10212,
+    "w": 54,
+    "h": 11
+   },
+   {
+    "x": 56,
+    "y": 10226,
+    "w": 116,
+    "h": 11
+   },
+   {
+    "x": 16,
+    "y": 10259,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10281,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10334,
+    "w": 92,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10379,
+    "w": 75,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10426,
+    "w": 76,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10472,
+    "w": 72,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10518,
+    "w": 81,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10565,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10629,
+    "w": 171,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10675,
+    "w": 132,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10721,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10767,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10814,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10860,
+    "w": 148,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 10925,
+    "w": 49,
+    "h": 14
+   },
+   {
+    "x": 16,
+    "y": 10970,
+    "w": 31,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11016,
+    "w": 87,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11063,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11109,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11155,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11271,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 16,
+    "y": 11309,
+    "w": 181,
+    "h": 18
+   }
+  ]
+ }
+}

@@ -1,0 +1,590 @@
+{
+ "source": "file:///workspace/c30aaaf6/stardust/prototypes/gear-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero-section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Gear"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Gear"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "What goes in the pack matters. No affiliate links, no brand deals. Just what we actually use."
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Buy once. Pack light. Leave nothing."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Three rules. Every guide, every review, every gear list on this site follows them without exception."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Sub-10 lb: What to Cut, What to Keep"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Taylor spent three years cutting weight from a 22 lb base down to 9.4. The answer wasn't expensive gear — it was hard questions. What do you actually need? What are you carrying out of habit? This guide is the honest breakdown of every decision."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Read the Guide",
+     "href": "blog/ultralight-backpacking.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Gear by Activity"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Climbing"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Water"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Cycling"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Hiking"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Winter"
+    },
+    {
+     "role": "heading",
+     "order": 6,
+     "text": "Why Cold Routes Demand Warm Minds"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Winter mountaineering primer"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Expedition"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "W Circuit, Patagonia"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "9 days, 115 km in Torres del Paine"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Climbing"
+    },
+    {
+     "role": "heading",
+     "order": 12,
+     "text": "First Light on the Valley"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Yosemite beginner guide"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Water"
+    },
+    {
+     "role": "heading",
+     "order": 15,
+     "text": "Reading a River"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Wild swimming guide"
+    },
+    {
+     "role": "body",
+     "order": 17,
+     "text": "Surf"
+    },
+    {
+     "role": "heading",
+     "order": 18,
+     "text": "Lofoten Islands"
+    },
+    {
+     "role": "body",
+     "order": 19,
+     "text": "Arctic surf expedition, Norway"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "Surf"
+    },
+    {
+     "role": "heading",
+     "order": 21,
+     "text": "Pavones & Playa Negra"
+    },
+    {
+     "role": "body",
+     "order": 22,
+     "text": "Costa Rica break guide"
+    },
+    {
+     "role": "body",
+     "order": 23,
+     "text": "Cycling"
+    },
+    {
+     "role": "heading",
+     "order": 24,
+     "text": "Galibier, Izoard, Telegraphe"
+    },
+    {
+     "role": "body",
+     "order": 25,
+     "text": "Six days through the High Alps by bike"
+    },
+    {
+     "role": "body",
+     "order": 26,
+     "text": "Essay"
+    },
+    {
+     "role": "heading",
+     "order": 27,
+     "text": "The Camera on Your Back"
+    },
+    {
+     "role": "body",
+     "order": 28,
+     "text": "Mountain photography guide"
+    },
+    {
+     "role": "body",
+     "order": 29,
+     "text": "Gear"
+    },
+    {
+     "role": "heading",
+     "order": 30,
+     "text": "Sub-10 lb: What to Cut"
+    },
+    {
+     "role": "body",
+     "order": 31,
+     "text": "Ultralight backpacking guide"
+    },
+    {
+     "role": "body",
+     "order": 32,
+     "text": "Expedition"
+    },
+    {
+     "role": "heading",
+     "order": 33,
+     "text": "W Circuit, Patagonia"
+    },
+    {
+     "role": "body",
+     "order": 34,
+     "text": "9 days, 115 km"
+    },
+    {
+     "role": "body",
+     "order": 35,
+     "text": "Gear"
+    },
+    {
+     "role": "heading",
+     "order": 36,
+     "text": "Sub-10 lb: What to Cut"
+    },
+    {
+     "role": "body",
+     "order": 37,
+     "text": "Ultralight backpacking guide"
+    },
+    {
+     "role": "body",
+     "order": 38,
+     "text": "Desert"
+    },
+    {
+     "role": "heading",
+     "order": 39,
+     "text": "48 Hours in the Sonoran"
+    },
+    {
+     "role": "body",
+     "order": 40,
+     "text": "A field guide to desert survival"
+    }
+   ],
+   "imgCount": 12,
+   "editableTexts": 25,
+   "repeats": [
+    {
+     "unitSelector": "DIV.tab-pane",
+     "count": 4,
+     "unit": {
+      "headings": 3,
+      "ctas": 0,
+      "imgs": 3,
+      "textRuns": 9
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Gear Features"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Everything reviewed in this section has been used on an actual route, in actual conditions, by an actual person who made actual decisions about whether to trust it. We do not test gear in controlled environments or against manufacturer specifications. We carry it, beat it against rock, leave it in the rain, and report what happened. The minimum time before a piece of gear is eligible for review is 30 days of use — not 30 days of ownership."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Manufacturer samples are accepted only with full disclosure in the article. When a brand sends us kit, we say so, in the piece, in the first paragraph. Readers can then apply their own judgment. What we do not do is accept samples under conditions of editorial influence, embargo, or pre-approval. If a brand won't send kit without those conditions, we buy it ourselves or we don't review it."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "We don't use star ratings. The reason is simple: a four-star boot in the Scottish Highlands in winter is a two-star boot in the Patagonian summer, and any rating system that doesn't communicate that is worse than useless. Instead, WKND gear reviews describe the specific terrain the piece was tested on, the conditions it encountered, and the type of user the contributor is — body type, experience level, activity intensity. That gives you enough information to extrapolate honestly to your own situation."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "We do not carry affiliate links. When you click a product name in our reviews, it goes to the manufacturer's site or a neutral source, not a tracked link that earns us a commission. This is a deliberate editorial decision — it is not a moral position on the retail model, but a practical one: we believe you should be able to read a gear recommendation without wondering whether the recommendation is shaped by what it earns. The moment that ambiguity enters, the review is worth less."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 5,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "The Full Breakdown"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "01"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Footwear for Technical Terrain"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Boot selection is the most consequential single gear decision in alpine and mountain travel. For technical terrain — routes graded D or above, mixed ground, or approaches requiring crampon use — you need a boot with a full-length rand, a stiff sole rated for B2 or B3 crampons, and a heel and toe welt. The fit principle that most people get wrong: leave 10–12 mm of toe room on flat ground and the boot will be correct on a steep descent. If it feels comfortable in the shop, it is probably too large for technical downclimbing."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "02"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Layering Systems Explained"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "The three-layer system — base, mid, shell — is the correct framework for most mountain conditions, but the specific choices within that framework depend on activity intensity and weather. Base layers for high-output activities should be merino or a merino blend: it manages odour over multiple days and doesn't compress insulation the way synthetic fabrics do at rest. Mid-layer selection is where most people over-invest: a 100-weight fleece is sufficient for aerobic activity above a base layer; heavier insulation belongs in the belay jacket, not the hiking mid. Shell choice is straightforward — hardshell for sustained precipitation, softshell for dry cold and high output. The error is trying to find one shell that does both."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "03"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Navigation: Map, Compass, GPS"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "GPS devices have changed navigation in the backcountry, but they have not replaced the capacity to read a 1:25,000 map and set a bearing. The failure mode of GPS navigation — battery death, screen condensation, terrain that looks different at ground level than it does as a track line — happens at exactly the moment you need navigation most. WKND contributors use a mix of Garmin inReach, Suunto Ambit, and offline mapping on phones as primary or secondary tools, but every contributor carries a map and compass as absolute backup. For battery strategy on multi-day routes: a 10,000 mAh power bank adds 230g and extends GPS device use by 4–6 days depending on tracking frequency."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.editorial-index-item",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "What Goes In"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "3-Day Alpine Route"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Sleeping bag rated to −5°C synthetic fill — synthetic dries faster than down at altitude where condensation is constant"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "30L alpine pack with hip-transfer capacity — every litre you leave empty is weight you're carrying"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "B2-compatible double boots — overnight temperatures at 3,000m regularly drop below −8°C even in July"
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "70cm ice axe, T-rated — classic length works for self-arrest"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Hardshell jacket and trousers, Gore-Tex Pro equivalent — sustained precipitation requires the best breathability"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Merino base layer, 200-weight — two tops; one on, one drying in your pack"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Helmet, UIAA-certified — borrow one that fits correctly rather than buying a bad fit"
+    },
+    {
+     "role": "heading",
+     "order": 9,
+     "text": "5-Day Desert Trek"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Sleeping bag rated to +8°C, lightweight — desert nights drop sharply; +8°C is the correct temperature floor for Saharan margins"
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Freestanding single-skin tent, 1.2 kg — sandstorms require four solid walls and a working zip"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "40L pack with side-compression straps — water weight fluctuates; side straps let you rebalance as you drink"
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "4L water capacity minimum — two 2L soft flasks that compress as they empty"
+    },
+    {
+     "role": "body",
+     "order": 14,
+     "text": "Sun hoody, 50+ UPF, long sleeve — desert sun through a thin layer burns in under 20 minutes"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Trail runners with rock plate, not hiking boots — rock plates prevent bruising without the weight of a boot"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "Headtorch rated to 200 lumens with a red mode — red mode preserves night vision and extends battery"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "UL.blog-gear-list",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 7
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Three rules we live by"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Buy once"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Good gear outlasts trends. Choose carefully, use forever."
+    },
+    {
+     "role": "heading",
+     "order": 3,
+     "text": "Pack light"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Every gram is a decision you'll revisit on mile 20."
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Leave nothing"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "The trace you leave is part of your kit. Pack it out."
+    },
+    {
+     "role": "cta",
+     "order": 7,
+     "text": "Our wild ethics",
+     "href": "sustainability.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "DIV.card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Gear is only half the story."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Read the adventures where it gets used."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Browse Adventures",
+     "href": "adventures.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

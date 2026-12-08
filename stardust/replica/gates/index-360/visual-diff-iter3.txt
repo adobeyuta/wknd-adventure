@@ -1,0 +1,812 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/index-360/vdiff-iter3/
+
+build red flags (advisory): none
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 7629,
+  "textLen": 3908,
+  "images": [
+   {
+    "src": "adobestock-140634652.jpeg",
+    "natural": "1293x862",
+    "rendered": "360x650",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "328x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ice-climbing.jpg",
+    "natural": "1620x1080",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sport-climbing.jpg",
+    "natural": "1920x1080",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beach-walking.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "surfer-wave-02.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-278302117.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-261097343.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277768563.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-185324648.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277761435.jpeg",
+    "natural": "1688x1125",
+    "rendered": "328x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "freeride.jpg",
+    "natural": "720x1080",
+    "rendered": "328x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plane.jpg",
+    "natural": "1280x853",
+    "rendered": "328x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-166388792.jpeg",
+    "natural": "955x716",
+    "rendered": "328x360",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Bold Stories. Real Life. Wild Pl",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sub-10 lb: What to Cut, What to ",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Browse by Activity",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Why Cold Routes Demand Warm Mind",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit, Patagonia",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "First Light on the Valley",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reading a River",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lofoten Islands",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Pavones & Playa Negra",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Galibier, Izoard, Telegraphe",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Camera on Your Back",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sub-10 lb: What to Cut",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit, Patagonia",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sub-10 lb: What to Cut",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "48 Hours in the Sonoran",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Not sure where to start?",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Quick Answers",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How We Work",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "We go first",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "We document everything",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "We update our work",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "In the Field",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to plan your next adventur",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-content-inner",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "featured-article",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 7629,
+  "textLen": 3908,
+  "images": [
+   {
+    "src": "adobestock-140634652.jpeg",
+    "natural": "1293x862",
+    "rendered": "360x650",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "328x185",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "ice-climbing.jpg",
+    "natural": "1620x1080",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "sport-climbing.jpg",
+    "natural": "1920x1080",
+    "rendered": "326x204",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "beach-walking.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "surfer-wave-02.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-278302117.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-261097343.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277768563.jpeg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-231698835.jpg",
+    "natural": "1600x886",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-257541512.jpeg",
+    "natural": "1379x776",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-185324648.jpg",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-277761435.jpeg",
+    "natural": "1688x1125",
+    "rendered": "328x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "freeride.jpg",
+    "natural": "720x1080",
+    "rendered": "328x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "plane.jpg",
+    "natural": "1280x853",
+    "rendered": "328x280",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "adobestock-166388792.jpeg",
+    "natural": "955x716",
+    "rendered": "328x360",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Bold Stories. Real Life. Wild Pl",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "32px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Sub-10 lb: What to Cut, What to ",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Browse by Activity",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Why Cold Routes Demand Warm Mind",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit, Patagonia",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "First Light on the Valley",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Reading a River",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Lofoten Islands",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Pavones & Playa Negra",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Galibier, Izoard, Telegraphe",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "The Camera on Your Back",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sub-10 lb: What to Cut",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "W Circuit, Patagonia",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Sub-10 lb: What to Cut",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "48 Hours in the Sonoran",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "14px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Not sure where to start?",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Quick Answers",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "How We Work",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "We go first",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "We document everything",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "We update our work",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "24px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "In the Field",
+    "color": "rgb(255, 255, 255)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Ready to plan your next adventur",
+    "color": "rgb(15, 26, 20)",
+    "fontSize": "28px",
+    "family": "Syncopate",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "hero-content-inner",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "featured-article",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "article-card-body",
+    "width": 326,
+    "left": 17
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "editorial-index-item",
+    "width": 328,
+    "left": 16
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   },
+   {
+    "sel": "container",
+    "width": 360,
+    "left": 0
+   }
+  ]
+ }
+}

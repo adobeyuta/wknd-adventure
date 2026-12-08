@@ -1,0 +1,204 @@
+{
+ "source": "file:///workspace/c30aaaf6/stardust/prototypes/field-notes-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero-section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "WKND Adventures"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Field Notes"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Essays, photographs, and dispatches from the wild. Slower stories for people who go further."
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Written close to the event."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Not summaries. Not guidebooks. Honest dispatches written while the body still remembers the weight of the pack."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Photography"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "The Camera on Your Back: A Practical and Philosophical Guide"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Carrying a camera in the mountains changes everything: the pace you move, the way you read light, the moments you stop to notice. Alex R. has been shooting in alpine terrain for a decade, and in this essay — part gear guide, part meditation — he works through the question that haunts every outdoor photographer: is the camera making you see more clearly, or getting in the way?"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Read the Essay",
+     "href": "blog/mountain-photography.html"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "What Is a Field Note?"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "A field note is not a route report. It does not need to be useful in the conventional sense — it does not need to tell you what time the first bus leaves or which campsite has the most reliable water source. What it needs to be is true: written close to the event, in the present tense or the recent past, from a point of view that belongs to the person who was there. A field note carries subjectivity as a feature, not a flaw. The author's discomfort, uncertainty, or private satisfaction is part of what gets reported."
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "The distinction matters because the adventure writing most people encounter is either purely instrumental — the guidebook — or purely retrospective and polished, which is to say, edited for drama and resolution. Field notes sit in a third category. They are written while the body still remembers the weight of the pack, while the decisions made on the mountain are still live enough to interrogate honestly. The best field notes have the quality of field research: observational, disciplined, alert to the specific rather than the general. They know what the weather was at 0600. They can tell you exactly which side of the valley held snow the longest."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "When the editors at WKND commission or review a field note submission, we are looking for three things above everything else: a moment of genuine difficulty or uncertainty (this does not mean physical danger — it can be as quiet as a wrong turn that changed the day's plan); a specific detail that could only have come from someone who was present (not \"the mountains were beautiful\" but \"the north face above the Aiguille du Midi was holding blue ice at eight in the morning, which the guidebook had said was unlikely in summer\"); and a willingness to write about what was hard or unknown or poorly executed without immediately resolving it with a lesson."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Some field notes end in ambiguity. That is not a failure. That is often the most accurate account of what it felt like to be there."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 5,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Essential Reading"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Essay"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "Mountain Photography"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "The camera as creative tool and physical burden. Alex R.'s landmark essay on shooting in the high mountains."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Gear Guide"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Ultralight Backpacking"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "What to cut, what to keep, and what the ultralight obsession reveals about how we think about wilderness."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Desert"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Desert Survival Guide"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "From Taylor B., after three weeks in the Sonoran: the real lessons from moving through extreme heat."
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "A.article-card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Adventures start here."
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Field Notes gives you the thinking behind the trips. The Adventures section gives you the routes, the gear, and the on-the-ground detail. Browse everything we've published and find your next wild place."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Browse All Adventures",
+     "href": "adventures.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  }
+ ]
+}

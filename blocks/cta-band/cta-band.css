@@ -1,0 +1,66 @@
+/* CTA band — canon centred band: h2-heading, paragraph-lg, button-group--centered */
+.cta-band {
+  text-align: center;
+}
+
+.cta-band.left {
+  text-align: left;
+}
+
+.cta-band .cta-band-copy p {
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+}
+
+.cta-band .button-group p {
+  margin: 0;
+  width: 100%;
+}
+
+@media (width >= 769px) {
+  .cta-band .button-group p {
+    width: auto;
+  }
+}
+
+/* variant muted — canon paragraph-lg.utility-text-secondary copy */
+.cta-band.muted .cta-band-copy p {
+  color: var(--color-gray-500);
+}
+
+.inverse-section .cta-band.muted .cta-band-copy p {
+  color: hsl(0deg 0% 100% / 55%);
+}
+
+/* checklist copy = canon ul.blog-gear-list */
+.cta-band .cta-band-copy ul {
+  padding-left: var(--space-lg);
+}
+
+.cta-band .cta-band-copy li {
+  list-style: disc;
+  margin-bottom: var(--space-xs);
+}
+
+/* optional tag = canon p.tag before the heading (home "Start Here" band); main .section
+   outranks the narrow section style's paragraph size */
+main .section .cta-band-wrapper .cta-band .cta-band-tag p {
+  align-items: center;
+  background-color: var(--color-amber);
+  border-radius: var(--radius-full);
+  color: var(--color-white);
+  display: inline-flex;
+  font-family: var(--font-heading);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  line-height: inherit;
+  padding: var(--space-xxs) var(--space-xs);
+  padding-bottom: calc(var(--space-xxs) - 1px);
+  padding-top: calc(var(--space-xxs) + 1px);
+  text-shadow: none;
+}
+
+.cta-band .cta-band-tag + .cta-band-title :is(h1, h2, h3, h4) {
+  margin-top: var(--space-md);
+}

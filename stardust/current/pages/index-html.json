@@ -1,0 +1,756 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-11-18T04:40:35.515Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "index-html",
+  "url": "https://wknd-adventures.com/index.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-11-18T04:40:35.515Z",
+  "finalUrl": "https://wknd-adventures.com/index.html",
+  "title": "WKND Adventures — Bold Stories. Real Life. Wild Places.",
+  "description": "Bold Stories. Real Life. Wild Places. WKND Adventures documents the people, routes, and moments that make the outdoors worth protecting.",
+  "og": {
+    "title": null,
+    "description": null,
+    "image": null,
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h1",
+      "text": "Bold Stories. Real Life. Wild Places."
+    },
+    {
+      "tag": "h2",
+      "text": "Sub-10 lb: What to Cut, What to Keep"
+    },
+    {
+      "tag": "h2",
+      "text": "Browse by Activity"
+    },
+    {
+      "tag": "h3",
+      "text": "Why Cold Routes Demand Warm Minds"
+    },
+    {
+      "tag": "h3",
+      "text": "W Circuit, Patagonia"
+    },
+    {
+      "tag": "h3",
+      "text": "First Light on the Valley"
+    },
+    {
+      "tag": "h2",
+      "text": "Not sure where to start?"
+    },
+    {
+      "tag": "h2",
+      "text": "Quick Answers"
+    },
+    {
+      "tag": "h2",
+      "text": "How We Work"
+    },
+    {
+      "tag": "h3",
+      "text": "We go first"
+    },
+    {
+      "tag": "h3",
+      "text": "We document everything"
+    },
+    {
+      "tag": "h3",
+      "text": "We update our work"
+    },
+    {
+      "tag": "h2",
+      "text": "In the Field"
+    },
+    {
+      "tag": "h2",
+      "text": "Ready to plan your next adventure?"
+    },
+    {
+      "tag": "h4",
+      "text": "Explore"
+    },
+    {
+      "tag": "h4",
+      "text": "Recent Stories"
+    },
+    {
+      "tag": "h4",
+      "text": "Info"
+    }
+  ],
+  "body": [
+    "WKND Adventures",
+    "We document the people, routes, and moments that make the outdoors worth protecting.",
+    "Gear Guide · Hiking",
+    "An honest guide to ultralight backpacking — where the weight actually lives, what to cut, what to keep, and when to ignore all of it.",
+    "Winter mountaineering primer",
+    "9 days, 115 km in Torres del Paine",
+    "Yosemite beginner guide",
+    "Start Here",
+    "WKND Adventures is built for people who are serious about the outdoors — but it's not a gatekeeping exercise. If you're planning your first multi-day route, you belong here. If you're a seasoned alpinist looking for detailed beta on a route you haven't done, you belong here too. The depth of the archive is the point. If you know roughly what you want to do but haven't committed to a specific route yet, the Destinations section is the fastest way in. It's organised by region, and every destination page links to every relevant route, gear guide, and field note we've published for that area. Start broad, then go deep.",
+    "Every route published on WKND Adventures has been completed by a WKND contributor before a word is written for public consumption. No desk research. No secondhand accounts aggregated from trip reports on other platforms. If the trail doesn't go, or the permit system has changed, or the hut is closed for the winter — we find out in the field, not in the edit. It costs more time. It produces better information.",
+    "A WKND trip report is not a summary. It's a working document: full gear lists with weights and model numbers, weather windows with specific dates and conditions, permit processes with links and lead times, camp notes with coordinates, water sources, and honest assessments of ground quality. The kind of detail that actually changes how you plan. We write for the reader who is three weeks out and needs to know exactly what they're getting into.",
+    "Routes change. Bridges wash out. Access agreements expire. Fire closures redraw the map. Trail conditions that were accurate in September can be dangerous in April. Every report on WKND carries a last-verified date — and when conditions shift materially, we go back, revisit the route, and update the record. We consider outdated advice on active terrain a form of negligence. We take that seriously.",
+    "Gear up, read the briefing, then go. Every route you need is here."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Skip to main content",
+      "href": "#main-content"
+    },
+    {
+      "label": "WKNDAdventures",
+      "href": "index.html"
+    },
+    {
+      "label": "Explore",
+      "href": null
+    },
+    {
+      "label": "Stories",
+      "href": null
+    },
+    {
+      "label": "Info",
+      "href": null
+    },
+    {
+      "label": "Subscribe",
+      "href": "community.html"
+    },
+    {
+      "label": "Explore Adventures",
+      "href": "adventures.html"
+    },
+    {
+      "label": "Read Field Notes",
+      "href": "field-notes.html"
+    },
+    {
+      "label": "Read the Story",
+      "href": "blog/ultralight-backpacking.html"
+    },
+    {
+      "label": "Climbing",
+      "href": null
+    },
+    {
+      "label": "Water",
+      "href": null
+    },
+    {
+      "label": "Cycling",
+      "href": null
+    },
+    {
+      "label": "Hiking",
+      "href": null
+    },
+    {
+      "label": "Winter Why Cold Routes Demand Warm Minds Winter mountaineering primer",
+      "href": "/blog/winter-mountaineering.html"
+    },
+    {
+      "label": "Expedition W Circuit, Patagonia 9 days, 115 km in Torres del Paine",
+      "href": "/blog/patagonia-trek.html"
+    },
+    {
+      "label": "Climbing First Light on the Valley Yosemite beginner guide",
+      "href": "/blog/yosemite-rock-climbing.html"
+    },
+    {
+      "label": "Browse Adventures",
+      "href": "adventures.html"
+    },
+    {
+      "label": "Find a Destination",
+      "href": "destinations.html"
+    },
+    {
+      "label": "Who is WKND Adventures for?",
+      "href": null
+    },
+    {
+      "label": "Are route conditions kept up to date?",
+      "href": null
+    },
+    {
+      "label": "Can I contribute a story?",
+      "href": null
+    },
+    {
+      "label": "Field Notes",
+      "href": "field-notes.html"
+    },
+    {
+      "label": "Find a Destination",
+      "href": "destinations.html"
+    },
+    {
+      "label": "Browse Gear Guides",
+      "href": "gear.html"
+    },
+    {
+      "label": "Adventures",
+      "href": "adventures.html"
+    },
+    {
+      "label": "Expeditions",
+      "href": "expeditions.html"
+    },
+    {
+      "label": "Field Notes",
+      "href": "field-notes.html"
+    },
+    {
+      "label": "Destinations",
+      "href": "destinations.html"
+    },
+    {
+      "label": "Basecamp",
+      "href": "basecamp.html"
+    },
+    {
+      "label": "W Circuit, Patagonia",
+      "href": "blog/patagonia-trek.html"
+    },
+    {
+      "label": "Lofoten Islands",
+      "href": "blog/kayaking-norway.html"
+    },
+    {
+      "label": "High Alps by Bike",
+      "href": "blog/alpine-cycling.html"
+    },
+    {
+      "label": "Yosemite Climbing",
+      "href": "blog/yosemite-rock-climbing.html"
+    },
+    {
+      "label": "Mountain Photography",
+      "href": "blog/mountain-photography.html"
+    },
+    {
+      "label": "Gear",
+      "href": "gear.html"
+    },
+    {
+      "label": "Sustainability",
+      "href": "sustainability.html"
+    },
+    {
+      "label": "About",
+      "href": "about.html"
+    },
+    {
+      "label": "Community",
+      "href": "community.html"
+    },
+    {
+      "label": "FAQ",
+      "href": "faq.html"
+    }
+  ],
+  "links": [
+    "https://wknd-adventures.com/index.html#main-content",
+    "https://wknd-adventures.com/index.html",
+    "https://wknd-adventures.com/adventures.html",
+    "https://wknd-adventures.com/expeditions.html",
+    "https://wknd-adventures.com/destinations.html",
+    "https://wknd-adventures.com/basecamp.html",
+    "https://wknd-adventures.com/field-notes.html",
+    "https://wknd-adventures.com/community.html",
+    "https://wknd-adventures.com/blog/patagonia-trek.html",
+    "https://wknd-adventures.com/blog/kayaking-norway.html",
+    "https://wknd-adventures.com/blog/alpine-cycling.html",
+    "https://wknd-adventures.com/blog/mountain-photography.html",
+    "https://wknd-adventures.com/gear.html",
+    "https://wknd-adventures.com/sustainability.html",
+    "https://wknd-adventures.com/about.html",
+    "https://wknd-adventures.com/faq.html",
+    "https://wknd-adventures.com/blog/ultralight-backpacking.html",
+    "https://wknd-adventures.com/blog/winter-mountaineering.html",
+    "https://wknd-adventures.com/blog/yosemite-rock-climbing.html",
+    "https://wknd-adventures.com/blog/wild-swimming-guide.html",
+    "https://wknd-adventures.com/blog/surfing-costa-rica.html",
+    "https://wknd-adventures.com/blog/desert-survival-guide.html"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-140634652.jpeg",
+        "alt": "Wild mountain landscape at dawn",
+        "w": 1293,
+        "h": 862
+      },
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-257541512.jpeg",
+        "alt": "Dawn sky from inside a tent pitched on Frenchman's Cap, Tasmania — the reward for getting your shelter right and your weight exactly where it needs to be",
+        "w": 1379,
+        "h": 776
+      },
+      {
+        "src": "https://wknd-adventures.com/images/activities/ice-climbing.jpg",
+        "alt": "Winter mountaineering on steep snow slope",
+        "w": 1620,
+        "h": 1080
+      },
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-231698835.jpg",
+        "alt": "W Circuit Patagonia",
+        "w": 1600,
+        "h": 886
+      },
+      {
+        "src": "https://wknd-adventures.com/images/activities/sport-climbing.jpg",
+        "alt": "Yosemite rock climbing",
+        "w": 1920,
+        "h": 1080
+      },
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-257541512.jpeg",
+        "alt": "Ultralight backpacking gear",
+        "w": 1379,
+        "h": 776
+      },
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-231698835.jpg",
+        "alt": "Patagonia W Circuit",
+        "w": 1600,
+        "h": 886
+      },
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-257541512.jpeg",
+        "alt": "Ultralight backpacking gear laid out",
+        "w": 1379,
+        "h": 776
+      },
+      {
+        "src": "https://wknd-adventures.com/images/adventures/adobestock-277761435.jpeg",
+        "alt": "Canadian mountain scenery with turquoise glacial lake in Garibaldi Provincial Park, BC",
+        "w": 1688,
+        "h": 1125
+      },
+      {
+        "src": "https://wknd-adventures.com/images/activities/freeride.jpg",
+        "alt": "Skier in deep powder, extreme mountain freeride",
+        "w": 720,
+        "h": 1080
+      },
+      {
+        "src": "https://wknd-adventures.com/images/magazine/plane.jpg",
+        "alt": "Small float or ski plane on a gravel airstrip deep in the Alaskan wilderness",
+        "w": 1280,
+        "h": 853
+      },
+      {
+        "src": "https://wknd-adventures.com/images/magazine/adobestock-166388792.jpeg",
+        "alt": "Aerial drone view of a famous surfing bay in Nicaragua at sunset",
+        "w": 955,
+        "h": 716
+      }
+    ],
+    "allImgCount": 18,
+    "cssBackgrounds": [],
+    "modals": [],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--color-white": "#fff",
+    "--color-black": "#0f1a14",
+    "--color-amber": "#e8651a",
+    "--color-cream": "#f5f0e8",
+    "--color-gray-100": "#f0ece4",
+    "--color-gray-200": "#ddd8cf",
+    "--color-gray-300": "#c8c2b8",
+    "--color-gray-500": "#7a8a80",
+    "--color-gray-700": "#3d4f45",
+    "--font-heading": "\"Syncopate\",sans-serif",
+    "--font-body": "\"Instrument Sans\",sans-serif",
+    "--text-xs": "0.75rem",
+    "--text-sm": "0.875rem",
+    "--text-base": "1rem",
+    "--text-lg": "1.125rem",
+    "--text-xl": "1.25rem",
+    "--text-2xl": "1.5rem",
+    "--text-3xl": "2rem",
+    "--text-4xl": "2.5rem",
+    "--text-5xl": "3.5rem",
+    "--leading-tight": "1.1",
+    "--leading-snug": "1.3",
+    "--leading-normal": "1.6",
+    "--space-xxs": "0.25rem",
+    "--space-xs": "0.5rem",
+    "--space-sm": "0.75rem",
+    "--space-md": "1rem",
+    "--space-lg": "1.5rem",
+    "--space-xl": "2rem",
+    "--space-2xl": "3rem",
+    "--space-3xl": "4rem",
+    "--space-4xl": "5rem",
+    "--section-gap": "3rem",
+    "--container-max": "1200px",
+    "--container-narrow": "48rem",
+    "--container-padding": "1.5rem",
+    "--radius-md": "0.5rem",
+    "--radius-lg": "1rem",
+    "--radius-card": "1.25rem",
+    "--radius-full": "9999px",
+    "--shadow-button": "4px 4px 0 0 #0f1a14",
+    "--transition-fast": "0.15s ease",
+    "--focus-ring-color": "#0f1a14",
+    "--focus-ring-width": "2px",
+    "--focus-ring-offset": "2px"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 17,
+    "mainTextLen": 4347,
+    "realImageCount": 12,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 5579
+    },
+    "duplicateOf": "index"
+  },
+  "dynamic": {
+    "endpoints": [],
+    "thirdPartyScriptHosts": [],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [],
+    "frameworkHints": [],
+    "forms": [],
+    "ariaLiveRegions": 0,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      },
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 0,
+      "thirdPartyEndpoints": 0,
+      "thirdPartyScriptHosts": 0,
+      "inlineDataBlobs": 0,
+      "forms": 0,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/index-html.png",
+  "renderedHtml": "pages/index-html.html",
+  "slots": {
+    "pageType": "landing",
+    "_source": "pages/index-html.html (rendered DOM); selectors are relative to the rendered document",
+    "hero": {
+      "selector": "#main-content > section:nth-of-type(1)",
+      "tag": "WKND Adventures",
+      "headline": "Bold Stories. Real Life. Wild Places.",
+      "lead": "We document the people, routes, and moments that make the outdoors worth protecting.",
+      "image": {
+        "src": "images/adventures/adobestock-140634652.jpeg",
+        "alt": "Wild mountain landscape at dawn",
+        "selector": "#main-content > section:nth-of-type(1) .hero-bg img"
+      },
+      "ctas": [
+        {
+          "label": "Explore Adventures",
+          "href": "adventures.html"
+        },
+        {
+          "label": "Read Field Notes",
+          "href": "field-notes.html"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "selector": "#main-content > section:nth-of-type(2)",
+        "kind": "featured-article",
+        "heading": "Sub-10 lb: What to Cut, What to Keep",
+        "feature": {
+          "image": {
+            "src": "images/adventures/adobestock-257541512.jpeg",
+            "alt": "Dawn sky from inside a tent pitched on Frenchman's Cap, Tasmania — the reward for getting your shelter right and your weight exactly where it needs to be"
+          },
+          "tag": "Gear Guide · Hiking",
+          "title": "Sub-10 lb: What to Cut, What to Keep",
+          "summary": "An honest guide to ultralight backpacking — where the weight actually lives, what to cut, what to keep, and when to ignore all of it.",
+          "cta": {
+            "label": "Read the Story",
+            "href": "blog/ultralight-backpacking.html"
+          }
+        }
+      },
+      {
+        "selector": "#main-content > section:nth-of-type(3)",
+        "kind": "activity-tabs",
+        "heading": "Browse by Activity",
+        "cards": [
+          {
+            "image": {
+              "src": "/images/activities/ice-climbing.jpg",
+              "alt": "Winter mountaineering on steep snow slope"
+            },
+            "tag": "Winter",
+            "title": "Why Cold Routes Demand Warm Minds",
+            "summary": "Winter mountaineering primer",
+            "meta": "Winter",
+            "href": "/blog/winter-mountaineering.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-231698835.jpg",
+              "alt": "W Circuit Patagonia"
+            },
+            "tag": "Expedition",
+            "title": "W Circuit, Patagonia",
+            "summary": "9 days, 115 km in Torres del Paine",
+            "meta": "Expedition",
+            "href": "/blog/patagonia-trek.html"
+          },
+          {
+            "image": {
+              "src": "/images/activities/sport-climbing.jpg",
+              "alt": "Yosemite rock climbing"
+            },
+            "tag": "Climbing",
+            "title": "First Light on the Valley",
+            "summary": "Yosemite beginner guide",
+            "meta": "Climbing",
+            "href": "/blog/yosemite-rock-climbing.html"
+          },
+          {
+            "image": {
+              "src": "/images/magazine/beach-walking.jpg",
+              "alt": "Wild swimming in a mountain pool"
+            },
+            "tag": "Water",
+            "title": "Reading a River",
+            "summary": "Wild swimming guide",
+            "meta": "Water",
+            "href": "/blog/wild-swimming-guide.html"
+          },
+          {
+            "image": {
+              "src": "/images/magazine/surfer-wave-02.jpg",
+              "alt": "Cold Atlantic swell, Lofoten Islands, Norway"
+            },
+            "tag": "Surf",
+            "title": "Lofoten Islands",
+            "summary": "Arctic surf expedition, Norway",
+            "meta": "Surf",
+            "href": "/blog/kayaking-norway.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-278302117.jpeg",
+              "alt": "Surfing Costa Rica"
+            },
+            "tag": "Surf",
+            "title": "Pavones & Playa Negra",
+            "summary": "Costa Rica break guide",
+            "meta": "Surf",
+            "href": "/blog/surfing-costa-rica.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-261097343.jpeg",
+              "alt": "Road cyclists riding hard through the high passes"
+            },
+            "tag": "Cycling",
+            "title": "Galibier, Izoard, Telegraphe",
+            "summary": "Six days through the High Alps by bike",
+            "meta": "Cycling",
+            "href": "/blog/alpine-cycling.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-277768563.jpeg",
+              "alt": "Mountain photography at alpenglow"
+            },
+            "tag": "Essay",
+            "title": "The Camera on Your Back",
+            "summary": "Mountain photography guide",
+            "meta": "Essay",
+            "href": "/blog/mountain-photography.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-257541512.jpeg",
+              "alt": "Ultralight backpacking gear"
+            },
+            "tag": "Gear",
+            "title": "Sub-10 lb: What to Cut",
+            "summary": "Ultralight backpacking guide",
+            "meta": "Gear",
+            "href": "/blog/ultralight-backpacking.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-231698835.jpg",
+              "alt": "Patagonia W Circuit"
+            },
+            "tag": "Expedition",
+            "title": "W Circuit, Patagonia",
+            "summary": "9 days, 115 km",
+            "meta": "Expedition",
+            "href": "/blog/patagonia-trek.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-257541512.jpeg",
+              "alt": "Ultralight backpacking gear laid out"
+            },
+            "tag": "Gear",
+            "title": "Sub-10 lb: What to Cut",
+            "summary": "Ultralight backpacking guide",
+            "meta": "Gear",
+            "href": "/blog/ultralight-backpacking.html"
+          },
+          {
+            "image": {
+              "src": "/images/adventures/adobestock-185324648.jpg",
+              "alt": "Desert landscape at golden hour"
+            },
+            "tag": "Desert",
+            "title": "48 Hours in the Sonoran",
+            "summary": "A field guide to desert survival",
+            "meta": "Desert",
+            "href": "/blog/desert-survival-guide.html"
+          }
+        ],
+        "tabs": [
+          "Climbing",
+          "Water",
+          "Cycling",
+          "Hiking"
+        ]
+      },
+      {
+        "selector": "#main-content > div.ticker-strip",
+        "kind": "ticker-strip",
+        "heading": null,
+        "items": [
+          "Climbing",
+          "Kayaking",
+          "Cycling",
+          "Desert",
+          "Photography",
+          "Hiking",
+          "Winter",
+          "Surfing",
+          "Expedition",
+          "Wild Swimming"
+        ]
+      },
+      {
+        "selector": "#main-content > section:nth-of-type(4)",
+        "kind": "text-band",
+        "heading": "Not sure where to start?"
+      },
+      {
+        "selector": "#main-content > section:nth-of-type(5)",
+        "kind": "faq-accordion",
+        "heading": "Quick Answers",
+        "items": [
+          {
+            "question": "Who is WKND Adventures for?",
+            "answer": "WKND Adventures is built for anyone serious about the outdoors — whether you're planning your first multi-day route or you're a seasoned alpinist looking for detailed beta on routes you haven't done. The depth of the archive is the point."
+          },
+          {
+            "question": "Are route conditions kept up to date?",
+            "answer": "Yes. Every report carries a last-verified date. When conditions shift materially — trail closures, permit changes, access agreements — we go back, revisit the route, and update the record. We consider outdated advice on active terrain a form of negligence."
+          },
+          {
+            "question": "Can I contribute a story?",
+            "answer": "Yes. We accept reader submissions — routes completed, dispatches from the field, gear reflections. Email stories@wknd-adventures.com with your draft and a one-line bio. We review submissions monthly and respond to everything, yes or no."
+          }
+        ]
+      },
+      {
+        "selector": "#main-content > section:nth-of-type(6)",
+        "kind": "editorial-index",
+        "heading": "How We Work",
+        "items": [
+          {
+            "number": "01",
+            "title": "We go first"
+          },
+          {
+            "number": "02",
+            "title": "We document everything"
+          },
+          {
+            "number": "03",
+            "title": "We update our work"
+          }
+        ]
+      },
+      {
+        "selector": "#main-content > section:nth-of-type(7)",
+        "kind": "field-gallery",
+        "heading": "In the Field",
+        "images": [
+          {
+            "src": "images/adventures/adobestock-277761435.jpeg",
+            "alt": "Canadian mountain scenery with turquoise glacial lake in Garibaldi Provincial Park, BC"
+          },
+          {
+            "src": "images/activities/freeride.jpg",
+            "alt": "Skier in deep powder, extreme mountain freeride"
+          },
+          {
+            "src": "images/magazine/plane.jpg",
+            "alt": "Small float or ski plane on a gravel airstrip deep in the Alaskan wilderness"
+          },
+          {
+            "src": "images/magazine/adobestock-166388792.jpeg",
+            "alt": "Aerial drone view of a famous surfing bay in Nicaragua at sunset"
+          }
+        ]
+      },
+      {
+        "selector": "#main-content > section:nth-of-type(8)",
+        "kind": "cta-band",
+        "heading": "Ready to plan your next adventure?",
+        "ctas": [
+          {
+            "label": "Find a Destination",
+            "href": "destinations.html"
+          },
+          {
+            "label": "Browse Gear Guides",
+            "href": "gear.html"
+          }
+        ]
+      }
+    ]
+  }
+}

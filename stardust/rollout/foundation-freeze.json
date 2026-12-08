@@ -1,0 +1,30 @@
+{
+  "frozenAt": "2026-11-18T09:58:13.137Z",
+  "root": ".",
+  "paths": [
+    "styles/",
+    "fonts/",
+    "blocks/header/",
+    "blocks/footer/",
+    "head.html",
+    "scripts/"
+  ],
+  "files": {
+    "blocks/footer/footer.css": "8c214b72676aebf510d5429d8dd4591f295716d6ef29ea9ceb0aa9cd2bffdc9e",
+    "blocks/footer/footer.js": "aaf2d1599d64e28d39a2d82b5e41102f4c6b6c5aca6f5fd5d55c1a4b4c72dd6a",
+    "blocks/header/header.css": "a40a94f4ae9d61ab8cc2dae4dea5a5e30c5696021cf75ac5bc0b3c19d53ea5b7",
+    "blocks/header/header.js": "0826d72fbbe0fc456a73ae0b4d7efa2178c116f5315587246299c3702318f743",
+    "fonts/instrument-sans-latin.woff2": "6219bc4bfdfc5d9b2201dcdf046218b122a758f932e25ed5f168f929b7ca2311",
+    "fonts/syncopate-400-latin.woff2": "1fddf428333ba0ba73810a20cdf4614d90528aff3a8df9e33dec32e897751a26",
+    "fonts/syncopate-700-latin.woff2": "371cfc398e762b5e5467764c6a524f2ef97e5f1f1c314f47849141ca7584b6d7",
+    "head.html": "0d82659b0131bfba224348233f48f5a9dc3562e9bdfd229d5ec7039e2b4b93f5",
+    "scripts/aem.js": "786e8019b14b4c0bee9df38a3162f129c04310d9d00e7a6dd326c7e5830c84ae",
+    "scripts/consent-check.js": "5774ca341acde710323fd5246169287236b45f04049b3c97a759bf3e3d6b0a8c",
+    "scripts/consented.js": "8a6e80585bf898985ae3fa0012dc370a19f4e366ca6922d92b80b319bcf281aa",
+    "scripts/martech.js": "6945f6b38941250f719f669334f57a729debbe69244d2b3b8c6024a86b87db0c",
+    "scripts/scripts.js": "ef3c564eae66673eb7df3e75764b48011838b1904b0774ebfcf1047590a78c13",
+    "styles/fonts.css": "30b7a5765eff76d49a52b47bfa8f903a6b8c724af4d877bc8baabf0551870b44",
+    "styles/lazy-styles.css": "391d6721991eb169fa04d7c71d9b597361d76c24ab8a3d5f1dcb47457d8ca2d6",
+    "styles/styles.css": "a73f61cdc7b6554107d11af2c880a5ad25f9e1ffe6ecc721f15067e25fa4c0e0"
+  }
+}

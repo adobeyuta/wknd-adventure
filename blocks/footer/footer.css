@@ -1,20 +1,94 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* WKND footer — canon .footer.inverse-footer (stardust/prototypes/canon.css). */
+
+footer .footer {
+  padding-block: var(--space-3xl);
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+footer .inverse-footer {
+  --color-gray-500: #999;
+
+  background-color: var(--color-black);
+  border-top: 4px solid var(--color-amber);
+  color: var(--color-white);
 }
 
-footer .footer p {
-  margin: 0;
+footer .footer-top {
+  margin-bottom: var(--space-2xl);
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+footer .footer-logo {
+  align-items: center;
+  display: flex;
+  gap: var(--space-xs);
+  margin-bottom: var(--space-md);
+}
+
+footer .footer-logo p {
+  display: contents;
+}
+
+footer .footer-logo-icon {
+  color: var(--color-white);
+  height: 2rem;
+  width: 2rem;
+}
+
+footer .footer-logo-icon .icon,
+footer .footer-logo-icon img {
+  display: block;
+  height: 100%;
+  width: 100%;
+}
+
+footer .logo-text {
+  font-family: var(--font-heading);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  line-height: 1.2;
+}
+
+/* canon p.paragraph-sm.footer-tagline */
+footer .footer-tagline p,
+footer .footer-bottom p {
+  color: var(--color-gray-500);
+  font-size: var(--text-sm);
+  line-height: var(--leading-normal);
+}
+
+/* canon h4.h6-heading.footer-col-heading */
+footer .footer-col :is(h1, h2, h3, h4, h5, h6) {
+  color: var(--color-white);
+  font-size: var(--text-sm);
+  letter-spacing: 0.05em;
+  margin-bottom: var(--space-md);
+}
+
+/* canon a.footer-link */
+footer .footer-col a {
+  color: var(--color-gray-500);
+  display: block;
+  font-size: var(--text-sm);
+  padding-block: var(--space-sm);
+  transition: color var(--transition-fast);
+}
+
+footer .footer-col a:hover {
+  color: var(--color-white);
+}
+
+footer .footer-bottom {
+  align-items: center;
+  border-top: 1px solid var(--color-gray-700);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-md);
+  justify-content: space-between;
+  padding-top: var(--space-xl);
+}
+
+@media (width >= 769px) {
+  footer .footer-col a {
+    padding-block: var(--space-xs);
   }
 }

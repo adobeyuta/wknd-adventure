@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://wknd-adventures.com/blog/winter-mountaineering.html",
+  "width": 1440,
+  "vh": 900,
+  "height": 9521,
+  "chunks": 11,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-18T07:31:49.489Z"
+}

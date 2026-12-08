@@ -1,0 +1,13 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://wknd-adventures.com/adventures.html (live side from cache stardust/replica/gates/adventures-html-360/chrome-live.json, probed 2026-11-18T05:25:10.840Z — delete the file to re-probe)
+  build: https://main--c30aaaf6--aemcoder.aem.page/adventures
+
+■ header: 1 delta(s) — 2 paired of 2/2 texts, 2/2 icons
+  (live has no <header>: auto-detected div.navbar — pass --region header=<liveSel>|<buildSel> to override)
+  PAIR         "Subscribe"  tag <span> → <a>; backgroundColor rgba(0, 0, 0, 0) → rgb(15, 26, 20); paddingTop 0px → 12px; paddingRight 0px → 32px; paddingBottom 0px → 12px; paddingLeft 0px → 32px; borderRadius 0px → 9999px; Δx -34px (230→196); Δy -14px (30→16); Δw +68px (115→183); Δh +28px (14→42)
+
+■ footer: 1 delta(s) — 22 paired of 22/22 texts, 1/1 icons
+  OFFSET       the region and its 22 paired text(s) sit Δy +4px from live as one block — content identical; the page above is a different height (fix that, or a live feed rendered another length)
+  ICON         icon #0: signature "viewBox=0 0 33 33 paths=1" → "wknd-mark-light.svg"
+
+✗ 2 delta(s) — fix these before any pixel iteration on chrome; re-run until quiet, then crop-compare confirms.

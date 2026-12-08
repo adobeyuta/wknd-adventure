@@ -1,0 +1,16 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek",
+  "width": 360,
+  "vh": 900,
+  "height": 13420,
+  "chunks": 15,
+  "denialCheck": "ok",
+  "fontsFailed": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 1,
+    "late": 0
+  },
+  "at": "2026-11-18T09:42:33.488Z"
+}

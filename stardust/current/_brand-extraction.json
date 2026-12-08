@@ -1,0 +1,1328 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-11-18T04:55:42Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/_crawl-log.json",
+      "stardust/current/source/css/styles.css",
+      "stardust/current/source/js/site.js",
+      "stardust/current/pages/about-html.json",
+      "stardust/current/pages/adventures-html.json",
+      "stardust/current/pages/basecamp-html.json",
+      "stardust/current/pages/blog-alpine-cycling-html.json",
+      "stardust/current/pages/blog-desert-survival-guide-html.json",
+      "stardust/current/pages/blog-kayaking-norway-html.json",
+      "stardust/current/pages/blog-mountain-photography-html.json",
+      "stardust/current/pages/blog-patagonia-trek-html.json",
+      "stardust/current/pages/blog-surfing-costa-rica-html.json",
+      "stardust/current/pages/blog-ultralight-backpacking-html.json",
+      "stardust/current/pages/blog-wild-swimming-guide-html.json",
+      "stardust/current/pages/blog-winter-mountaineering-html.json",
+      "stardust/current/pages/blog-yosemite-rock-climbing-html.json",
+      "stardust/current/pages/community-html.json",
+      "stardust/current/pages/destinations-html.json",
+      "stardust/current/pages/expeditions-html.json",
+      "stardust/current/pages/faq-html.json",
+      "stardust/current/pages/field-notes-html.json",
+      "stardust/current/pages/gear-html.json",
+      "stardust/current/pages/index.json",
+      "stardust/current/pages/index-html.json",
+      "stardust/current/pages/sustainability-html.json",
+      "stardust/current/pages/about-html.html",
+      "stardust/current/pages/adventures-html.html",
+      "stardust/current/pages/basecamp-html.html",
+      "stardust/current/pages/blog-alpine-cycling-html.html",
+      "stardust/current/pages/blog-desert-survival-guide-html.html",
+      "stardust/current/pages/blog-kayaking-norway-html.html",
+      "stardust/current/pages/blog-mountain-photography-html.html",
+      "stardust/current/pages/blog-patagonia-trek-html.html",
+      "stardust/current/pages/blog-surfing-costa-rica-html.html",
+      "stardust/current/pages/blog-ultralight-backpacking-html.html",
+      "stardust/current/pages/blog-wild-swimming-guide-html.html",
+      "stardust/current/pages/blog-winter-mountaineering-html.html",
+      "stardust/current/pages/blog-yosemite-rock-climbing-html.html",
+      "stardust/current/pages/community-html.html",
+      "stardust/current/pages/destinations-html.html",
+      "stardust/current/pages/expeditions-html.html",
+      "stardust/current/pages/faq-html.html",
+      "stardust/current/pages/field-notes-html.html",
+      "stardust/current/pages/gear-html.html",
+      "stardust/current/pages/index.html",
+      "stardust/current/pages/index-html.html",
+      "stardust/current/pages/sustainability-html.html",
+      "stardust/current/assets/logo.svg",
+      "stardust/current/assets/favicon.svg"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.39.4",
+    "notes": [
+      "Palette capped at 8 entries; #0f1a14 holds two roles (text-primary and primary) because it is both the dominant text color and the dominant button background. Dropped by the cap (census weights): #999999 (792, text-only; footer copy via .inverse-footer's --color-gray-500:#999 override), #3d4f45 (62, footer divider border/text, --color-gray-700), rgba(255,255,255,.85) (62, hero lead text), #c8c2b8 (42, inactive tab text, --color-gray-300), rgba(255,255,255,.55) (30), rgba(255,255,255,.06) (24, inverse card fill), rgba(255,255,255,.12) (24, inverse card border), rgba(255,255,255,.7) (20, article byline meta). #999999 outranks the accent entry by weight; it was dropped to keep the six canonical roles (background, surface, text, primary, secondary, accent) represented.",
+      "--color-cream (#f5f0e8) is declared in :root and used only as the a.card/a.article-card :hover background; it never appears in the at-rest census.",
+      "Radius: census mode (non-pill) is 20px (--radius-card, 294 elements, largest area); pill 9999px has the highest raw count (380: buttons and .tag pills) and is recorded as pill. Home-only and cross-page agree.",
+      "Shadows: every at-rest shadow in the census is a hard offset (3px 3px 0 0, no blur). Soft shadows exist only on states: a.card/a.article-card:hover (0 4px 20px rgba(0,0,0,.08)) and the open .nav-megamenu (0 8px 32px rgba(0,0,0,.08)) — from styles.css, not the census.",
+      "Token drift: --shadow-button (4px 4px 0 0 var(--color-black)) is declared but referenced 0 times; buttons use literal 3px 3px 0 0 offsets.",
+      "Logo: the census logo locator returned source \"none\"; the logo is an inline SVG mark inside a.logo (.nav-logo-icon) next to a live-text wordmark span.logo-text \"WKND<br>Adventures\" set in Syncopate 700 .75rem. The SVG was saved as assets/logo.svg; the wordmark is text, not an asset.",
+      "heroImage: per-image rects were not captured in pages/index.json#media; the hero was resolved structurally (the <img> inside .hero-bg of the first <section>, .hero-section--full, min-height 65vh) — area/aspect filters could not be applied numerically. Natural size 1293x862 from media.imgs[0].",
+      "Type sizes: the census sizes list mixes 1440 and 360 widths (32/28/22px heading sizes are the max-width:768px overrides of --text-5xl/4xl/3xl). headingFamily.sizes lists the desktop token scale; the scale audit runs on it.",
+      "System components: the site header is not a <header> landmark — it is div.navbar (sticky) containing nav#nav-menu[aria-label=\"Main navigation\"]. cta-band and the article \"More Stories\" strip are matched by structure/class, not by identical copy.",
+      "crossPromo: the mechanical detector anchors on the footer column headings (Explore / Recent Stories / Info, 22/22 pages) — the cluster is the site footer, already listed under systemComponents.",
+      "index and index-html are the same page served at / and /index.html; both are counted in cross-page frequencies."
+    ]
+  },
+  "site": {
+    "name": "WKND Adventures",
+    "tagline": "Bold Stories. Real Life. Wild Places. WKND Adventures documents the people, routes, and moments that make the outdoors worth protecting.",
+    "originUrl": "https://wknd-adventures.com/",
+    "taglineSource": "pages/index.json#description (meta description; og:description absent)",
+    "footerTagline": "Bold Stories. Real Life. Wild Places. Published weekly from somewhere with no Wi-Fi."
+  },
+  "origins": [
+    {
+      "origin": "https://wknd-adventures.com",
+      "role": "primary",
+      "pagesCaptured": 22,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "inline-svg",
+    "sourceSelector": "body > div.navbar a.logo > div.nav-logo-icon > svg",
+    "localPath": "stardust/current/assets/logo.svg",
+    "format": "svg",
+    "intrinsicWidth": 33,
+    "intrinsicHeight": 33,
+    "intrinsicBasis": "viewBox 0 0 33 33; rendered at 2rem x 2rem (.nav-logo-icon)",
+    "fill": "currentColor",
+    "synthesized": false,
+    "synthesizedBasis": null,
+    "wordmark": {
+      "text": "WKND Adventures",
+      "markup": "<span class=\"logo-text\">WKND<br>Adventures</span>",
+      "fontFamily": "Syncopate",
+      "fontWeight": 700,
+      "fontSize": "0.75rem",
+      "letterSpacing": ".05em",
+      "sourceSelector": ".logo-text (styles.css)"
+    },
+    "variants": {
+      "captured": [
+        "header mark (inline SVG, currentColor)"
+      ],
+      "alsoInMarkup": [
+        "footer mark .footer-logo-icon (same SVG path, color #fff via .footer-logo-icon)"
+      ],
+      "notCaptured": [
+        "raster logo",
+        "dedicated monochrome/inverted files"
+      ]
+    }
+  },
+  "favicon": {
+    "url": "https://wknd-adventures.com/favicon.svg",
+    "localPath": "stardust/current/assets/favicon.svg",
+    "format": "svg",
+    "width": 32,
+    "height": 32,
+    "source": "_crawl-log.json#favicon",
+    "note": "same rounded-square star mark as the logo, fill #000"
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 1492,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "body > a"
+      ],
+      "sources": [
+        "destinations-html",
+        "index",
+        "adventures-html"
+      ],
+      "citation": {
+        "file": "stardust/current/_computed-styles.json",
+        "path": "aggregate.colors[hex=#ffffff]",
+        "censusRoles": [
+          "background"
+        ],
+        "by": {
+          "text": 688,
+          "background": 278,
+          "button-text": 136,
+          "border": 36,
+          "button-background": 36,
+          "button-border": 36,
+          "heading": 258,
+          "link": 24
+        }
+      },
+      "cssToken": "--color-white"
+    },
+    {
+      "role": "text-primary",
+      "value": "#0f1a14",
+      "occurrences": 2970,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "body > div > div > div > a > span"
+      ],
+      "sources": [
+        "blog-winter-mountaineering-html",
+        "blog-yosemite-rock-climbing-html",
+        "blog-desert-survival-guide-html"
+      ],
+      "citation": {
+        "file": "stardust/current/_computed-styles.json",
+        "path": "aggregate.colors[hex=#0f1a14]",
+        "censusRoles": [
+          "surface",
+          "text",
+          "primary",
+          "heading"
+        ],
+        "by": {
+          "text": 1664,
+          "background": 226,
+          "link": 150,
+          "border": 106,
+          "button-background": 124,
+          "button-border": 92,
+          "button-text": 58,
+          "heading": 550
+        }
+      },
+      "cssToken": "--color-black"
+    },
+    {
+      "role": "primary",
+      "value": "#0f1a14",
+      "occurrences": 2970,
+      "usedAs": [
+        "text",
+        "background",
+        "border"
+      ],
+      "sourceSelectors": [
+        "body > div > div > div > a > span"
+      ],
+      "sources": [
+        "blog-winter-mountaineering-html",
+        "blog-yosemite-rock-climbing-html",
+        "blog-desert-survival-guide-html"
+      ],
+      "citation": {
+        "file": "stardust/current/_computed-styles.json",
+        "path": "aggregate.colors[hex=#0f1a14]",
+        "censusRoles": [
+          "surface",
+          "text",
+          "primary",
+          "heading"
+        ],
+        "by": {
+          "text": 1664,
+          "background": 226,
+          "link": 150,
+          "border": 106,
+          "button-background": 124,
+          "button-border": 92,
+          "button-text": 58,
+          "heading": 550
+        }
+      },
+      "cssToken": "--color-black",
+      "basis": "most-frequent button background (124 button-background vs 10 for #e8651a); census role \"primary\""
+    },
+    {
+      "role": "secondary",
+      "value": "#e8651a",
+      "occurrences": 494,
+      "usedAs": [
+        "background",
+        "border",
+        "text"
+      ],
+      "sourceSelectors": [
+        "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > p:nth-of-type(1)",
+        "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > div > a:nth-of-type(1)"
+      ],
+      "sources": [
+        "adventures-html",
+        "expeditions-html",
+        "destinations-html"
+      ],
+      "citation": {
+        "file": "stardust/current/_computed-styles.json",
+        "path": "aggregate.colors[hex=#e8651a]",
+        "censusRoles": [
+          "secondary"
+        ],
+        "by": {
+          "background": 250,
+          "border": 156,
+          "text": 68,
+          "button-background": 10,
+          "button-border": 10
+        }
+      },
+      "cssToken": "--color-amber",
+      "basis": "census role \"secondary\"; the only saturated hue — accent-section ground, .tag pill, hard-offset button shadow, ticker rules, footer top rule"
+    },
+    {
+      "role": "surface",
+      "value": "#f0ece4",
+      "occurrences": 66,
+      "usedAs": [
+        "background"
+      ],
+      "sourceSelectors": [
+        "#main-content > section:nth-of-type(3)",
+        "#main-content > section:nth-of-type(4)",
+        "#stories"
+      ],
+      "sources": [
+        "adventures-html",
+        "expeditions-html",
+        "destinations-html"
+      ],
+      "citation": {
+        "file": "stardust/current/_computed-styles.json",
+        "path": "aggregate.colors[hex=#f0ece4]",
+        "censusRoles": [],
+        "by": {
+          "background": 66
+        }
+      },
+      "cssToken": "--color-gray-100",
+      "basis": "largest non-white background area (.secondary-section)"
+    },
+    {
+      "role": "border",
+      "value": "#ddd8cf",
+      "occurrences": 318,
+      "usedAs": [
+        "border"
+      ],
+      "sourceSelectors": [
+        "body > div"
+      ],
+      "sources": [
+        "faq-html",
+        "community-html",
+        "adventures-html"
+      ],
+      "citation": {
+        "file": "stardust/current/_computed-styles.json",
+        "path": "aggregate.colors[hex=#ddd8cf]",
+        "censusRoles": [
+          "border"
+        ],
+        "by": {
+          "border": 318
+        }
+      },
+      "cssToken": "--color-gray-200"
+    },
+    {
+      "role": "text-secondary",
+      "value": "#7a8a80",
+      "occurrences": 280,
+      "usedAs": [
+        "text"
+      ],
+      "sourceSelectors": [
+        "#main-content > section:nth-of-type(3) > div > div:nth-of-type(2) > a:nth-of-type(1) > div:nth-of-type(2) > p",
+        "#main-content > section:nth-of-type(3) > div > div > div:nth-of-type(2) > p",
+        "#main-content > section:nth-of-type(3) > div > div > div > p"
+      ],
+      "sources": [
+        "expeditions-html",
+        "gear-html",
+        "about-html"
+      ],
+      "citation": {
+        "file": "stardust/current/_computed-styles.json",
+        "path": "aggregate.colors[hex=#7a8a80]",
+        "censusRoles": [],
+        "by": {
+          "text": 278,
+          "link": 2
+        }
+      },
+      "cssToken": "--color-gray-500",
+      "basis": ".utility-text-secondary"
+    },
+    {
+      "role": "accent",
+      "value": "#ffffff80",
+      "occurrences": 24,
+      "usedAs": [
+        "border"
+      ],
+      "sourceSelectors": [
+        "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > div > a:nth-of-type(2)"
+      ],
+      "sources": [
+        "index",
+        "index-html",
+        "basecamp-html"
+      ],
+      "citation": {
+        "file": "stardust/current/_computed-styles.json",
+        "path": "aggregate.colors[hex=#ffffff80]",
+        "censusRoles": [
+          "accent"
+        ],
+        "by": {
+          "border": 12,
+          "button-border": 12
+        }
+      },
+      "basis": "census role \"accent\" — border of the hero ghost button (rgba(255,255,255,.5))"
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "Syncopate",
+      "stack": "\"Syncopate\", sans-serif",
+      "cssToken": "--font-heading",
+      "weights": [
+        700
+      ],
+      "sizes": [
+        "3.5rem",
+        "2.5rem",
+        "2rem",
+        "1.5rem",
+        "1.25rem",
+        "0.875rem"
+      ],
+      "sizesPx": [
+        56,
+        40,
+        32,
+        24,
+        20,
+        14
+      ],
+      "mobileOverrides": {
+        "--text-5xl": "2rem",
+        "--text-4xl": "1.75rem",
+        "--text-3xl": "1.375rem",
+        "source": "styles.css :root @media (max-width:768px)"
+      },
+      "levels": {
+        "h1": {
+          "fontSize": 56,
+          "fontWeight": "700",
+          "count": 22,
+          "score": 459.66
+        },
+        "h2": {
+          "fontSize": 40,
+          "fontWeight": "700",
+          "count": 183,
+          "score": 946.94
+        },
+        "h3": {
+          "fontSize": 20,
+          "fontWeight": "700",
+          "count": 114,
+          "score": 373.7
+        },
+        "h4": {
+          "fontSize": 14,
+          "fontWeight": "700",
+          "count": 132,
+          "score": 281.48
+        }
+      },
+      "lineHeights": [
+        1.1
+      ],
+      "letterSpacing": [
+        "-0.02em (h1)",
+        "normal (h2-h5)",
+        "0.05em (h6)",
+        "-0.02em (.ticker-track)"
+      ],
+      "sourceSelectors": [
+        ".h1-heading,…,h6 (styles.css)",
+        ".h1-heading,h1",
+        ".h2-heading,h2"
+      ],
+      "census": {
+        "family": {
+          "family": "Syncopate",
+          "count": 958,
+          "headings": 808,
+          "text": 0,
+          "buttons": 150
+        }
+      }
+    },
+    "bodyFamily": {
+      "name": "Instrument Sans",
+      "stack": "\"Instrument Sans\", sans-serif",
+      "cssToken": "--font-body",
+      "weights": [
+        400,
+        500,
+        600
+      ],
+      "sizes": [
+        "1rem",
+        "1.125rem",
+        "1.25rem",
+        "0.875rem"
+      ],
+      "lineHeights": [
+        1.6
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "body",
+        ".paragraph-lg",
+        ".paragraph-xl",
+        ".paragraph-sm"
+      ],
+      "census": {
+        "family": {
+          "family": "Instrument Sans",
+          "count": 532,
+          "headings": 0,
+          "text": 488,
+          "buttons": 44
+        }
+      }
+    },
+    "uiFamilyNote": "Buttons, .tag pills, .tab-menu-link, .text-button and the logo wordmark use the heading family (Syncopate); census counts 150 Syncopate buttons vs 44 Instrument Sans.",
+    "monoFamily": null,
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.4,
+        1.25,
+        1.333,
+        1.2,
+        1.429
+      ],
+      "matchedScale": null,
+      "basis": "desktop heading tokens 56→40→32→24→20→14 px (--text-5xl…--text-sm)"
+    },
+    "loadStrategy": "swap",
+    "files": [
+      {
+        "url": "https://wknd-adventures.com/fonts/instrument-sans-latin.woff2",
+        "family": "Instrument Sans",
+        "weight": "400 700",
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/instrument-sans-latin.woff2",
+        "sourceCssRule": "@font-face{font-display:swap;font-family:\"Instrument Sans\";font-stretch:100%;font-style:normal;font-weight:400 700;src:url(../fonts/instrument-sans-latin.woff2) format(\"woff2\")}",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://wknd-adventures.com/fonts/syncopate-400-latin.woff2",
+        "family": "Syncopate",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/syncopate-400-latin.woff2",
+        "sourceCssRule": "@font-face{font-display:swap;font-family:\"Syncopate\";font-style:normal;font-weight:400;src:url(../fonts/syncopate-400-latin.woff2) format(\"woff2\")}",
+        "licensingFlag": "open"
+      },
+      {
+        "url": "https://wknd-adventures.com/fonts/syncopate-700-latin.woff2",
+        "family": "Syncopate",
+        "weight": 700,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/syncopate-700-latin.woff2",
+        "sourceCssRule": "@font-face{font-display:swap;font-family:\"Syncopate\";font-style:normal;font-weight:700;src:url(../fonts/syncopate-700-latin.woff2) format(\"woff2\")}",
+        "licensingFlag": "open"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64,
+      80
+    ],
+    "scaleSource": "--space-xxs … --space-4xl (styles.css :root)",
+    "sectionPadding": "64px",
+    "sectionPaddingMobile": "32px",
+    "sectionPaddingSource": ".section {padding-block: var(--space-3xl)}; @media (max-width:768px) var(--space-xl)",
+    "containerMaxWidth": "1200px",
+    "containerMaxWidthSource": "--container-max (CSS-declared; cap-probe not run in this pass)",
+    "containerNarrow": "48rem",
+    "containerPadding": "1.5rem (1rem ≤768px)",
+    "gridGap": "32px",
+    "gridGapSource": ".grid-layout {gap: var(--space-xl)}"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "20px",
+      "secondary": "16px",
+      "pill": "9999px",
+      "primarySources": [
+        "index",
+        "about-html"
+      ],
+      "occurrences": {
+        "9999px": 380,
+        "20px": 294,
+        "16px": 82,
+        "8px": 66,
+        "0px 0px 8px 8px": 44,
+        "50%": 2
+      },
+      "tokens": {
+        "--radius-card": "1.25rem",
+        "--radius-lg": "1rem",
+        "--radius-md": "0.5rem",
+        "--radius-full": "9999px"
+      },
+      "citation": "_computed-styles.json aggregate.motifs.radius"
+    },
+    "shadows": [
+      {
+        "value": "rgb(232, 101, 26) 3px 3px 0px 0px",
+        "count": 108,
+        "uses": "default on .button / .button--ghost (amber offset), incl. the header Subscribe button",
+        "sources": [
+          {
+            "url": "https://wknd-adventures.com/",
+            "selector": "body > div > div > div > div > a"
+          },
+          {
+            "url": "https://wknd-adventures.com/",
+            "selector": "#main-content > section:nth-of-type(2) > div > div > div:nth-of-type(2) > div > a"
+          },
+          {
+            "url": "https://wknd-adventures.com/",
+            "selector": "#main-content > section:nth-of-type(4) > div > div > a:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "value": "rgb(255, 255, 255) 3px 3px 0px 0px",
+        "count": 24,
+        "uses": "buttons on inverse/amber grounds (white offset)",
+        "sources": [
+          {
+            "url": "https://wknd-adventures.com/",
+            "selector": "#main-content > section:nth-of-type(8) > div > div > a:nth-of-type(1)"
+          },
+          {
+            "url": "https://wknd-adventures.com/",
+            "selector": "#main-content > section:nth-of-type(8) > div > div > a:nth-of-type(2)"
+          },
+          {
+            "url": "https://wknd-adventures.com/about.html",
+            "selector": "#main-content > section:nth-of-type(9) > div > div > a:nth-of-type(1)"
+          }
+        ]
+      },
+      {
+        "value": "rgb(15, 26, 20) 3px 3px 0px 0px",
+        "count": 18,
+        "uses": ".accent-button (ink offset)",
+        "sources": [
+          {
+            "url": "https://wknd-adventures.com/",
+            "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > div > a:nth-of-type(1)"
+          },
+          {
+            "url": "https://wknd-adventures.com/",
+            "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > div > a:nth-of-type(2)"
+          },
+          {
+            "url": "https://wknd-adventures.com/basecamp.html",
+            "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(2) > div > div > a:nth-of-type(1)"
+          }
+        ]
+      }
+    ],
+    "stateShadows": [
+      {
+        "value": "rgb(232, 101, 26) 5px 5px 0px 0px",
+        "uses": "button :hover (offset grows 3→5px with translate(-2px,-2px))",
+        "citation": "_computed-styles.json aggregate.hover[0]; .button:hover"
+      },
+      {
+        "value": "0 4px 20px rgba(0,0,0,.08)",
+        "uses": "a.card:hover / a.article-card:hover",
+        "citation": "styles.css a.article-card:hover,a.card:hover"
+      },
+      {
+        "value": "0 8px 32px rgba(0,0,0,.08)",
+        "uses": ".nav-megamenu panel",
+        "citation": "styles.css .nav-megamenu"
+      }
+    ],
+    "gradients": [
+      {
+        "value": "linear-gradient(0deg, rgba(0, 0, 0, 0.75) 0px, rgba(0, 0, 0, 0.45) 40%, rgba(0, 0, 0, 0.25))",
+        "count": 44,
+        "uses": "hero photo scrim (.hero-bg > .overlay)",
+        "sources": [
+          {
+            "url": "https://wknd-adventures.com/",
+            "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(1) > div"
+          },
+          {
+            "url": "https://wknd-adventures.com/about.html",
+            "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(1) > div"
+          },
+          {
+            "url": "https://wknd-adventures.com/adventures.html",
+            "selector": "#main-content > section:nth-of-type(1) > div:nth-of-type(1) > div"
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "name": "hero-with-image",
+        "evidence": "full-bleed photo hero with bottom-up black scrim on all 22 pages (12 .hero-section--full at 65vh, 10 article heroes at 55vh)"
+      },
+      {
+        "name": "hard-offset-shadow-buttons",
+        "evidence": "pill buttons with 3px 3px 0 0 offset shadow (108 amber / 24 white / 18 ink in census) that grows to 5px on hover"
+      },
+      {
+        "name": "amber-pill-tag",
+        "evidence": ".tag eyebrow — amber pill, white Syncopate .65rem — above hero and card titles on every page"
+      },
+      {
+        "name": "section-ground-rhythm",
+        "evidence": "sections alternate white / .secondary-section #f0ece4 / .inverse-section #0f1a14 / .accent-section #e8651a"
+      },
+      {
+        "name": "card-grid",
+        "evidence": ".article-card grids (20px radius, 16/10 image) on 18 pages"
+      },
+      {
+        "name": "feature-split",
+        "evidence": ".featured-article 1fr 1fr image+copy on 8 pages"
+      },
+      {
+        "name": "tabbed-card-browser",
+        "evidence": "\"Browse by Activity\" .tab-container with amber-underlined Syncopate tabs on 6 pages"
+      },
+      {
+        "name": "editorial-index",
+        "evidence": "numbered items with 3.5rem amber Syncopate numerals (.editorial-index-number) on 7 pages"
+      },
+      {
+        "name": "faq-accordion",
+        "evidence": ".faq-list on 5 pages"
+      },
+      {
+        "name": "cta-band",
+        "evidence": "centered heading + lead + button group on amber or ink ground, last section on 10 pages"
+      },
+      {
+        "name": "ticker-marquee",
+        "evidence": ".ticker-strip — 40s linear infinite scroll of activity names in 2rem Syncopate between amber rules (index, index-html, basecamp); paused under prefers-reduced-motion"
+      },
+      {
+        "name": "nav-mega",
+        "evidence": "three megamenu triggers (Explore / Stories / Info) with titled link + description tiles"
+      },
+      {
+        "name": "footer-mega",
+        "evidence": "4-column ink footer with 4px amber top rule"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "selector": ".button",
+        "background": "#0f1a14",
+        "color": "#ffffff",
+        "border": "2px solid #0f1a14",
+        "borderRadius": "9999px",
+        "padding": "12px 32px",
+        "fontFamily": "Syncopate",
+        "fontSize": "0.875rem",
+        "fontWeight": 700,
+        "letterSpacing": ".07em",
+        "shadow": "3px 3px 0 0 #e8651a",
+        "hoverDelta": "shadow 3px→5px offset + translate(-2px,-2px)",
+        "onDarkVariant": ".hero-section .button, .inverse-section .button: background #fff, color #0f1a14, shadow amber"
+      },
+      "accent": {
+        "selector": ".accent-button",
+        "background": "#e8651a",
+        "color": "#0f1a14",
+        "border": "2px solid #e8651a",
+        "borderRadius": "9999px",
+        "padding": "12px 32px",
+        "fontWeight": 700,
+        "shadow": "3px 3px 0 0 #0f1a14",
+        "hoverDelta": "shadow 3px→5px offset + translate(-2px,-2px)"
+      },
+      "ghost": {
+        "selector": ".button--ghost",
+        "background": "transparent",
+        "color": "#0f1a14",
+        "border": "2px solid #0f1a14",
+        "borderRadius": "9999px",
+        "padding": "12px 32px",
+        "fontWeight": 700,
+        "shadow": "3px 3px 0 0 #e8651a",
+        "hoverDelta": "fills #0f1a14, text #fff, shadow 5px",
+        "inHero": "transparent, white text, border rgba(255,255,255,.5), ink shadow; hover fills amber with ink text (census hover[2])"
+      },
+      "text": {
+        "selector": ".text-button",
+        "color": "inherit",
+        "fontFamily": "Syncopate",
+        "fontSize": "0.875rem",
+        "fontWeight": 700,
+        "decoration": "underline 1.5px, offset 3px",
+        "hoverDelta": "opacity .65"
+      }
+    },
+    "dualCTAPattern": "accent-then-ghost",
+    "dualCTAEvidence": "home hero: .accent-button \"Explore Adventures\" + .button--ghost \"Read Field Notes\"",
+    "cards": {
+      "selector": ".card, .article-card",
+      "background": "#ffffff",
+      "borderRadius": "20px",
+      "padding": "24px (.card-body) / 24px 16px (.article-card-body)",
+      "shadow": null,
+      "border": "1px solid #ddd8cf",
+      "hover": "background #f5f0e8, border #c8c2b8, shadow 0 4px 20px rgba(0,0,0,.08)",
+      "image": "aspect-ratio 16/10"
+    },
+    "tag": {
+      "selector": ".tag",
+      "background": "#e8651a",
+      "color": "#ffffff",
+      "borderRadius": "9999px",
+      "fontFamily": "Syncopate",
+      "fontSize": "0.65rem",
+      "fontWeight": 600,
+      "letterSpacing": ".05em",
+      "padding": "4px 8px"
+    },
+    "inputs": null,
+    "inputsNote": "No form fields captured on any page (pages/*.json#dynamic.forms empty); site.js binds form[data-subscribe] but no such form was rendered.",
+    "focus": {
+      "outline": "2px solid #0f1a14",
+      "offset": "2px",
+      "onDark": "#ffffff",
+      "source": ":focus-visible; .inverse-section :focus-visible"
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 22,
+      "headingSequence": [],
+      "navItems": [
+        "Explore",
+        "Stories",
+        "Info"
+      ],
+      "ctaLabels": [
+        "Subscribe"
+      ],
+      "megamenus": {
+        "Explore": [
+          "Adventures",
+          "Expeditions",
+          "Destinations",
+          "Basecamp"
+        ],
+        "Stories": {
+          "pages": [
+            "Field Notes",
+            "Community"
+          ],
+          "label": "Recent from the Field",
+          "articles": [
+            "W Circuit: 9 Days, 115 km",
+            "Lofoten Islands: Arctic Surfing",
+            "Six Days Through the High Alps by Bike",
+            "The Camera on Your Back"
+          ]
+        },
+        "Info": [
+          "Gear",
+          "Sustainability",
+          "About",
+          "FAQ"
+        ]
+      },
+      "behaviour": "sticky white bar, 1px #ddd8cf bottom rule; megamenus open on hover/focus ≥1025px (site.js mouseenter/leave + :focus-within); ≤1024px full-screen menu via #nav-toggle",
+      "exampleSlug": "index",
+      "exampleSelector": "body > div.navbar",
+      "examplePages": [
+        "index",
+        "about-html",
+        "blog-patagonia-trek-html"
+      ],
+      "domFingerprintHash": null
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 22,
+      "headingSequence": [
+        "Explore",
+        "Recent Stories",
+        "Info"
+      ],
+      "ctaLabels": [],
+      "links": {
+        "Explore": [
+          "Adventures",
+          "Expeditions",
+          "Field Notes",
+          "Destinations",
+          "Basecamp"
+        ],
+        "Recent Stories": [
+          "W Circuit, Patagonia",
+          "Lofoten Islands",
+          "High Alps by Bike",
+          "Yosemite Climbing",
+          "Mountain Photography"
+        ],
+        "Info": [
+          "Gear",
+          "Sustainability",
+          "About",
+          "Community",
+          "FAQ"
+        ]
+      },
+      "bottom": [
+        "© 2026 WKND Adventures. All rights reserved.",
+        "Made for the people who go."
+      ],
+      "exampleSlug": "index",
+      "exampleSelector": "body > footer.footer.inverse-footer",
+      "examplePages": [
+        "index",
+        "about-html",
+        "blog-patagonia-trek-html"
+      ],
+      "domFingerprintHash": null
+    },
+    {
+      "name": "skip-link",
+      "kind": "other",
+      "occurrences": 22,
+      "headingSequence": [],
+      "ctaLabels": [
+        "Skip to main content"
+      ],
+      "exampleSlug": "index",
+      "exampleSelector": "body > a.skip-link",
+      "examplePages": [
+        "index",
+        "about-html",
+        "faq-html"
+      ]
+    },
+    {
+      "name": "activity-ticker",
+      "kind": "other",
+      "occurrences": 3,
+      "headingSequence": [],
+      "ctaLabels": [],
+      "items": [
+        "Climbing",
+        "Kayaking",
+        "Cycling",
+        "Desert",
+        "Photography",
+        "Hiking",
+        "Winter",
+        "Surfing",
+        "Expedition",
+        "Wild Swimming"
+      ],
+      "exampleSlug": "index",
+      "exampleSelector": "#main-content > div.ticker-strip",
+      "examplePages": [
+        "index",
+        "index-html",
+        "basecamp-html"
+      ]
+    },
+    {
+      "name": "cta-band",
+      "kind": "cta-band",
+      "occurrences": 10,
+      "headingSequence": [
+        "(varies per page) e.g. \"Ready to plan your next adventure?\"",
+        "\"Still stuck?\"",
+        "\"Gear is only half the story.\""
+      ],
+      "ctaLabels": [
+        "(varies) e.g. Browse Adventures, Find a Destination"
+      ],
+      "matchBasis": "class .button-group--centered in an .accent-section/.inverse-section near the end of <main>",
+      "exampleSlug": "index",
+      "exampleSelector": "#main-content > section:nth-of-type(8)",
+      "examplePages": [
+        "index",
+        "about-html",
+        "faq-html"
+      ]
+    },
+    {
+      "name": "more-stories",
+      "kind": "cross-promo",
+      "occurrences": 10,
+      "headingSequence": [
+        "More Stories"
+      ],
+      "ctaLabels": [],
+      "matchBasis": "3 .article-card links at the end of every article page; not on home",
+      "exampleSlug": "blog-patagonia-trek-html",
+      "exampleSelector": "#main-content > section:nth-of-type(5)",
+      "examplePages": [
+        "blog-alpine-cycling-html",
+        "blog-desert-survival-guide-html",
+        "blog-kayaking-norway-html"
+      ]
+    },
+    {
+      "name": "in-the-field-gallery",
+      "kind": "other",
+      "occurrences": 12,
+      "headingSequence": [
+        "In the Field"
+      ],
+      "ctaLabels": [],
+      "exampleSlug": "index",
+      "exampleSelector": "#main-content > section:nth-of-type(7)",
+      "examplePages": [
+        "index",
+        "index-html",
+        "blog-patagonia-trek-html"
+      ]
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "Bold Stories. Real Life. Wild Places.",
+    "heroSubcopy": "We document the people, routes, and moments that make the outdoors worth protecting.",
+    "heroImage": {
+      "url": "https://wknd-adventures.com/images/adventures/adobestock-140634652.jpeg",
+      "alt": "Wild mountain landscape at dawn",
+      "source": "img",
+      "domPath": "main#main-content > section.hero-section.hero-section--full > div.hero-bg > img",
+      "localPath": null,
+      "naturalSize": {
+        "width": 1293,
+        "height": 862
+      }
+    },
+    "heroMedium": null,
+    "primaryCTALabel": "Explore Adventures",
+    "ctaSamples": [
+      "Explore Adventures",
+      "Read Field Notes",
+      "Read the Story",
+      "Browse Adventures",
+      "Find a Destination",
+      "Subscribe"
+    ],
+    "navItems": [
+      "Explore",
+      "Stories",
+      "Info",
+      "Subscribe"
+    ],
+    "footerHeadings": [
+      "Explore",
+      "Recent Stories",
+      "Info"
+    ],
+    "firstParagraph": "WKND Adventures is built for people who are serious about the outdoors — but it's not a gatekeeping exercise. If you're planning your first multi-day route, you belong here. If you're a seasoned alpinist looking for detailed beta on a route you haven't done, you belong here too. The depth of the archive is the point. If you know roughly what you want to do but haven't committed to a specific route yet, the Destinations section is the fastest way in. It's organised by region, and every destination page links to every relevant route, gear guide, and field note we've published for that area. Start broad, then go deep.",
+    "firstParagraphSource": "pages/index.json#body[8] (first long-form paragraph; body[1] is the hero lead)",
+    "tone": {
+      "guess": "bold-direct",
+      "evidence": "clipped declaratives and fragments (\"Bold Stories. Real Life. Wild Places.\", \"No brand deals. No desk research. No shortcuts.\", \"This is not optional.\"), first-person-plural team voice (\"We go first\", \"We document everything\"), second-person invitations (\"Your adventure belongs here too.\")"
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "Subscribe",
+        "total": 23,
+        "pageCount": 22,
+        "pages": [
+          "about-html",
+          "adventures-html",
+          "basecamp-html",
+          "blog-alpine-cycling-html",
+          "blog-desert-survival-guide-html",
+          "blog-kayaking-norway-html",
+          "blog-mountain-photography-html",
+          "blog-patagonia-trek-html",
+          "blog-surfing-costa-rica-html",
+          "blog-ultralight-backpacking-html",
+          "blog-wild-swimming-guide-html",
+          "blog-winter-mountaineering-html",
+          "blog-yosemite-rock-climbing-html",
+          "community-html",
+          "destinations-html",
+          "expeditions-html",
+          "faq-html",
+          "field-notes-html",
+          "gear-html",
+          "index",
+          "index-html",
+          "sustainability-html"
+        ]
+      },
+      {
+        "label": "Explore",
+        "total": 22,
+        "pageCount": 22,
+        "pages": [
+          "about-html",
+          "adventures-html",
+          "basecamp-html",
+          "blog-alpine-cycling-html",
+          "blog-desert-survival-guide-html",
+          "blog-kayaking-norway-html",
+          "blog-mountain-photography-html",
+          "blog-patagonia-trek-html",
+          "blog-surfing-costa-rica-html",
+          "blog-ultralight-backpacking-html",
+          "blog-wild-swimming-guide-html",
+          "blog-winter-mountaineering-html",
+          "blog-yosemite-rock-climbing-html",
+          "community-html",
+          "destinations-html",
+          "expeditions-html",
+          "faq-html",
+          "field-notes-html",
+          "gear-html",
+          "index",
+          "index-html",
+          "sustainability-html"
+        ]
+      },
+      {
+        "label": "Get in touch",
+        "total": 1,
+        "pageCount": 1,
+        "pages": [
+          "faq-html"
+        ]
+      },
+      {
+        "label": "Read more",
+        "total": 1,
+        "pageCount": 1,
+        "pages": [
+          "sustainability-html"
+        ]
+      }
+    ],
+    "headingFrequency": [
+      {
+        "text": "Explore",
+        "total": 22,
+        "pageCount": 22,
+        "level": 4
+      },
+      {
+        "text": "Recent Stories",
+        "total": 22,
+        "pageCount": 22,
+        "level": 4
+      },
+      {
+        "text": "Info",
+        "total": 22,
+        "pageCount": 22,
+        "level": 4
+      },
+      {
+        "text": "In the Field",
+        "total": 12,
+        "pageCount": 12,
+        "level": 2
+      },
+      {
+        "text": "W Circuit: 9 Days, 115 km",
+        "total": 11,
+        "pageCount": 11,
+        "level": 3
+      },
+      {
+        "text": "Lofoten Islands: Arctic Surfing and Swell",
+        "total": 11,
+        "pageCount": 11,
+        "level": 3
+      },
+      {
+        "text": "Six Days Through the High Alps by Bike",
+        "total": 11,
+        "pageCount": 11,
+        "level": 3
+      },
+      {
+        "text": "What We Carried",
+        "total": 10,
+        "pageCount": 10,
+        "level": 2
+      },
+      {
+        "text": "More Stories",
+        "total": 10,
+        "pageCount": 10,
+        "level": 2
+      },
+      {
+        "text": "What We Carried",
+        "total": 9,
+        "pageCount": 9,
+        "level": 3
+      },
+      {
+        "text": "Mountain Photography",
+        "total": 8,
+        "pageCount": 8,
+        "level": 3
+      },
+      {
+        "text": "Ultralight Backpacking",
+        "total": 8,
+        "pageCount": 8,
+        "level": 3
+      },
+      {
+        "text": "Desert Survival Guide",
+        "total": 8,
+        "pageCount": 8,
+        "level": 3
+      },
+      {
+        "text": "Why Cold Routes Demand Warm Minds",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3
+      },
+      {
+        "text": "W Circuit, Patagonia",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3
+      },
+      {
+        "text": "First Light on the Valley",
+        "total": 6,
+        "pageCount": 6,
+        "level": 3
+      },
+      {
+        "text": "Browse by Activity",
+        "total": 4,
+        "pageCount": 4,
+        "level": 2
+      },
+      {
+        "text": "Sub-10 lb: What to Cut, What to Keep",
+        "total": 3,
+        "pageCount": 3,
+        "level": 2
+      }
+    ],
+    "toneMetrics": {
+      "headingsTotal": 404,
+      "headingsUppercasePercent": 0,
+      "distinctHeadings": 216,
+      "distinctCtaLabels": 110
+    },
+    "notes": "\"Explore\" in ctaFrequency is the header megamenu trigger button, not a link CTA."
+  },
+  "crossPromo": {
+    "detected": true,
+    "anchorHeading": "Explore",
+    "cluster": [
+      {
+        "text": "Explore",
+        "total": 22,
+        "pageCount": 22,
+        "overlap": 22
+      },
+      {
+        "text": "Recent Stories",
+        "total": 22,
+        "pageCount": 22,
+        "overlap": 22
+      },
+      {
+        "text": "Info",
+        "total": 22,
+        "pageCount": 22,
+        "overlap": 22
+      }
+    ],
+    "pages": [
+      "about-html",
+      "adventures-html",
+      "basecamp-html",
+      "blog-alpine-cycling-html",
+      "blog-desert-survival-guide-html",
+      "blog-kayaking-norway-html",
+      "blog-mountain-photography-html",
+      "blog-patagonia-trek-html",
+      "blog-surfing-costa-rica-html",
+      "blog-ultralight-backpacking-html",
+      "blog-wild-swimming-guide-html",
+      "blog-winter-mountaineering-html",
+      "blog-yosemite-rock-climbing-html",
+      "community-html",
+      "destinations-html",
+      "expeditions-html",
+      "faq-html",
+      "field-notes-html",
+      "gear-html",
+      "index",
+      "index-html",
+      "sustainability-html"
+    ],
+    "pageCount": 22,
+    "totalPages": 22,
+    "note": "cluster = site footer column headings"
+  },
+  "embedDominated": [],
+  "register": "brand"
+}

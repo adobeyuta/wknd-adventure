@@ -1,0 +1,15 @@
+{
+  "variantName": "team-tabs",
+  "baseBlock": "tabs",
+  "canonicalModel": "collection",
+  "visualCharacteristics": {
+    "purpose": "Section heading with a tab row of first names; each tab shows a team member profile"
+  },
+  "contentPattern": {
+    "structure": "optional heading row, then one row per person: tab label | photo | name (+ role) | bio paragraphs"
+  },
+  "options": [],
+  "memberVariantIds": [],
+  "usage": "Section heading with a tab row of first names; each tab shows a team member profile.",
+  "reuseGuidance": "Reuse team-tabs for source sections that match: section heading with a tab row of first names; each tab shows a team member profile."
+}

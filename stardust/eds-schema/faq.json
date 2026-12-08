@@ -1,0 +1,559 @@
+{
+ "source": "http://localhost:3006/stardust/prototypes/faq-html-proposed.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "hero-section",
+   "items": [
+    {
+     "role": "body",
+     "order": 0,
+     "text": "Questions"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Questions"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Everything you want to know before heading out — or before hitting send on a story."
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Planning a Trip",
+     "href": "#planning"
+    },
+    {
+     "role": "cta",
+     "order": 4,
+     "text": "Contributing a Story",
+     "href": "#stories"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 3,
+   "repeats": [
+    {
+     "unitSelector": "A.button",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Planning & Adventures"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Route conditions, fitness levels, solo travel, logistics. Submissions, rights, review timeline, what we look for."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Planning & Adventures"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "What fitness level do your adventures assume? (Be honest — I skip leg day.)"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "It varies wildly, and we refuse to pretend \"moderate\" means the same thing on a Patagonian haul as on a Sunday stroll with a latte. Each author says what the route actually felt like in their body — lungs, knees, ego, the whole package. Read the intro; if they mention \"we bonked at hour four,\" that's a feature, not a typo."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Can I do these routes alone, or will my mum worry?"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Your mum will worry regardless — that's her job. Ours is to flag when solo is a genuinely bad idea (crevasses, tide races, things that go \"whoosh\" in the night). Many pieces are solo-friendly; others basically say \"bring a friend who knows what they're doing.\" We spell it out so you can text your mum something reassuring and still be honest with yourself."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "How fresh is this intel? Snow melts, opinions don't."
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Trip dates sit loud and proud in the byline. Nature, meanwhile, enjoys changing its mind without updating the website. For snow, surf, and anything involving the word \"alpine,\" double-check the official source before you pack the wrong jacket and blame us in a one-star review. We refresh pieces when readers send credible \"actually, the bridge is gone\" notes."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Where's the gear? I need an excuse to buy something orange."
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "The Gear section is sorted by activity so you can justify that orange thing honestly. No affiliate links — we make zero cents when you click, which is either noble or foolish depending on your accountant. Articles usually tuck a kit list into the route notes for people who read the fine print."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Do you run guided trips? I'll bring snacks."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "We love snacks; we still won't guide you. WKND is a magazine, not a tour company — no matching fleeces, no walkie-talkie choreography. Use Expeditions for big-trip inspiration, then plan it yourself like the beautifully chaotic adult you are."
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "How do I find something close to my couch?"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "The Destinations page is your map of \"farther than the couch, but you choose how much.\" We've got depth in Patagonia, Scandinavia, the Alps, California, and Southeast Asia — and oddballs everywhere else. Don't see your backyard? Tell us. Worst case we daydream; best case we commission someone to go suffer for art."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq-item",
+     "count": 6,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Contributing Stories"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "How do I submit a reader story without summoning a PDF demon?"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Email stories@wknd-adventures.com with the subject Reader Submission: [route name]. Attach Word, Google Doc link, or plain text — we're not precious. Add at least one photo (blurry summit selfies welcome if the story slaps) and a one-line bio so we know you're human. That's the whole ritual."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "What makes a story publishable vs. \"cool trip, bro\"?"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "We want the version you tell after the third coffee when your friend says \"wait, then what happened?\" A specific screw-up, a real decision, a detail that couldn't be invented in an office. Polished prose is optional; verifiable chaos is not. If you climbed Everest in perfect weather with zero feelings, we'll nap politely."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Do you pay contributors? (Asking for my landlord.)"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Not yet — we're small, indie, and funded like a very committed hobby. You get credit, a bio, and us yelling about your piece on the internet. No free boots in exchange for your soul, either. When we can pay properly, we'll shout it from a mountain; until then, blame capitalism, not your editor."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Can I send only photos and vibes?"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Vibes don't rasterize well. Send the images plus 300–400 words on what we're looking at and why it mattered. If the frames are absurdly good, we'll help you shape the words — we're editors, not monsters. Photo essays need ~6 bangers and one clear idea, not sixty near-duplicates of the same ridge."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "How long until I hear back? I've refreshed my inbox 400 times."
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "We batch-read once a month; aim for an answer within six weeks — yes, no, or \"not quite, here's why.\" We don't ghost; we're just slow in a charming, artisanal way. Past eight weeks? Nudge us. We probably buried your email under a pile of \"RE: RE: tent warranty.\""
+    },
+    {
+     "role": "body",
+     "order": 11,
+     "text": "Can I repost my piece on my blog that three people read?"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "After six months, yes — anywhere you like, with a line that it ran here first. We keep it on our site because the internet is forever and we're sentimental. You still own your words; we just asked for a respectful head start, like letting someone finish their sandwich before you steal a fry."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq-item",
+     "count": 6,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Planning Your Trip"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Is this route \"within my ability\" or main-character syndrome?"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Ignore the average daydream — find the spiciest bit of the route (one scary pitch, one whiteout nav leg, one \"why is this wet\") and ask if you've done that flavour of spicy before, for real, not on YouTube. Grades assume you already speak the language: Scottish winter III assumes crampons aren't a fashion statement. Read recent trip reports; trust the grumpy ones slightly more than the Instagram captions."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Solo overnight: what do I actually need besides optimism?"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Shelter and sleep stuff rated for weather one notch worse than the forecast (forecasts lie; you knew that). Map, compass, offline map on something charged, water treatment, food plus an extra meal for when you miss the trail so hard you invent new swear words, basic first aid + foil blanket, and a PLB or satellite messenger — because \"I'll have signal\" is not a plan, it's a punchline. Optimism packs lighter than a tent; bring the tent anyway."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Hot-ticket permits: do I need five alarms and a spreadsheet?"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Yes. Famous routes open bookings like concert tickets — set a calendar alert, caffeinate responsibly, and click at go-time. Lotteries: use every legal entry you're allowed. Missed the window? Shoulder season is often prettier, cheaper, and less crowded, and rangers sometimes have walk-up fairy dust. Your spreadsheet can be named \"Dreams.xlsx\" if it helps emotionally."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "The weather turned. Do I push through like a movie montage?"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "Montages skip the boring part where someone gets hypothermia. Before you leave, pick concrete turn-around triggers — wind over X, snowfall rate Y, \"if we're not at the col by Z o'clock.\" Decisions made in a warm kitchen beat decisions made while hangry above the treeline. The mountain will still be there; your knees prefer you sensible."
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Why hire a local guide when I watched a 12-minute tutorial?"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Because the tutorial doesn't know today's serac mood, which bush the trail hides behind after the storm, or how to not be a jerk on someone else's land. Hiring locally isn't admitting defeat — it's buying decades of \"we don't talk about that gully\" knowledge. Look up IFMGA / AMGA / NZMGA (or your country's equivalent) and pick a human, not an algorithm."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq-item",
+     "count": 5,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "About WKND Content"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "How do you pick difficulty — dartboard, vibes, or science?"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "We use real systems — UIAA, French grades, Scottish adjectives, ski-touring codes — because inventing \"WKND Level 7 spicy\" helps nobody. When guidebooks disagree (they love that), we say so and add what the grade feels like in human verbs: \"lots of front-pointing,\" \"runouts that encourage philosophy.\" A number without context is just typography."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "How often do you update routes — every full moon?"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "We patch things when someone credible emails \"the bridge is now a concept\" or similar. Article headers show original date plus last refresh. Seasonal routes get a nudge toward official condition pages because we're writers, not wizards. If a piece is old enough to drive in some countries, verify the beta yourself before you blame us for your soggy socks."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "Are these gear links secretly funding your espresso habit?"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Nope — zero affiliate links, zero \"buy this and we get three cents.\" Espresso is funded the old-fashioned way: denial and hope. If we ever flipped that policy, we'd announce it loudly so you could throw popcorn. Recommendations come from use in the field, not from a brand deck."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "What does \"contributor-verified\" mean — they pinky-swore?"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "It means a named human stood on the route within ~18 months and checked the boring stuff — huts, permits, \"is that trail still there\" — against reality, not a photocopied guide from 1997. It is not a guarantee the glacier didn't move overnight; it is a promise someone put their reputation on the line for that date stamp."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq-item",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Contributing & Community"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "I write like a text message — is that disqualifying?"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "Most of us are route nerds first, comma negotiators second. If you were there and you're honest about the mud, we can help with the semicolons. We can't invent your experience from thin air; we can absolutely sand the rough edges off how you tell it. Send the messy draft — perfection is overrated and suspicious."
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Paycheck or exposure bucks?"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Right now: real bylines, real audience, imaginary dollars. No sneaky \"we'll pay you in headlamps\" deals either. When we can pay real money, we'll make noise about it — think less \"quiet policy update,\" more \"we bought cake.\" Until then, thanks for feeding the culture anyway."
+    },
+    {
+     "role": "body",
+     "order": 5,
+     "text": "My trip was a beautiful disaster — still a story?"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "That's the good stuff. Wrong valley, thunderstorm tantrum, summit that stayed hypothetical — readers learn more from your bad day than from another hero shot. Give us the moment you knew, what you knew (and didn't), and what you'd pack differently besides regret. Comedy optional; humility appreciated."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Pictures-only pitch — like a silent film but with JPEGs?"
+    },
+    {
+     "role": "body",
+     "order": 8,
+     "text": "For Field Notes photo essays we want eight+ frames that sequence like a story, plus 200–300 words so we're not guessing your plot. Send five samples and a teaser; if it's magic, we'll nag you gently for the rest. Random pretty clouds: lovely, not a narrative."
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 1,
+   "repeats": [
+    {
+     "unitSelector": "DIV.faq-item",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 2
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Most popular starting points"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Americas"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "W Circuit: 9 Days, 115 km"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "A full account of the W Circuit in Torres del Paine — permit strategy, daily stage breakdowns, refugio conditions, and the one weather window that made it worth every hour of planning."
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Europe"
+    },
+    {
+     "role": "heading",
+     "order": 5,
+     "text": "Lofoten Islands: Arctic Surfing and Swell"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Seven days surfing between the Lofoten peaks — swell windows, cold-water preparation, and why Unstad produces some of the best Arctic waves in Europe."
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "Europe"
+    },
+    {
+     "role": "heading",
+     "order": 8,
+     "text": "Six Days Through the High Alps by Bike"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Stelvio, Gavia, Mortirolo, Gavia again — a self-supported traverse of the highest road passes in the Alps with notes on resupply, surface conditions, and which climbs to ride at dawn."
+    }
+   ],
+   "imgCount": 3,
+   "editableTexts": 7,
+   "repeats": [
+    {
+     "unitSelector": "A.article-card",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 0,
+      "imgs": 1,
+      "textRuns": 3
+     },
+     "uniform": true
+    }
+   ]
+  },
+  {
+   "section": "section",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Still stuck?"
+    },
+    {
+     "role": "body",
+     "order": 1,
+     "text": "Write to us. We read every message."
+    },
+    {
+     "role": "cta",
+     "order": 2,
+     "text": "Get in touch",
+     "href": "mailto:hello@wknd-adventures.com"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Browse Adventures",
+     "href": "adventures.html"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "A.button",
+     "count": 2,
+     "unit": {
+      "headings": 0,
+      "ctas": 0,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": true
+    }
+   ]
+  }
+ ]
+}

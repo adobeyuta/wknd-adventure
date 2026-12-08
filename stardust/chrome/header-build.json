@@ -1,0 +1,715 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--c30aaaf6--aemcoder.aem.page/",
+ "at": "2026-11-18T06:12:46.482Z",
+ "shots": "stardust/.work/chrome/header-build",
+ "widths": {
+  "390": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "WKND Adventures",
+     "key": "wknd adventures",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>div>div:nth-of-type(1)>p>a",
+     "href": "https://main--c30aaaf6--aemcoder.aem.page/",
+     "expanded": null,
+     "rect": [
+      16,
+      21,
+      156,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Subscribe",
+     "key": "subscribe",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>div>div:nth-of-type(2)>p>a",
+     "href": "https://main--c30aaaf6--aemcoder.aem.page/community",
+     "expanded": null,
+     "rect": [
+      196,
+      16,
+      183,
+      42
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 75,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": 0,
+     "height": 75,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": 0,
+     "height": 75,
+     "position": "sticky",
+     "inView": true
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 75,
+     "position": "sticky",
+     "inView": true
+    }
+   ],
+   "states": 0,
+   "truncated": null,
+   "loads": 1,
+   "requests": 19,
+   "maxRequests": 0,
+   "inputsSkipped": 0
+  },
+  "1440": {
+   "root": "body>header",
+   "controls": [
+    {
+     "name": "WKND Adventures",
+     "key": "wknd adventures",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>div>div:nth-of-type(1)>p>a",
+     "href": "https://main--c30aaaf6--aemcoder.aem.page/",
+     "expanded": null,
+     "rect": [
+      144,
+      21,
+      156,
+      32
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Explore",
+     "key": "explore",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#nav-menu>ul>li:nth-of-type(1)>div:nth-of-type(1)",
+     "expanded": "false",
+     "rect": [
+      324,
+      20,
+      84,
+      34
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Adventures Hiking, climbing, surfing, cycling. Browse all activities and find your next route.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/adventures"
+         },
+         {
+          "text": "Expeditions Multi-day journeys documented in full — day-by-day accounts from Patagonia to the Lofoten Islands.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/expeditions"
+         },
+         {
+          "text": "Destinations Wild places worth going to. Permit details, conditions, and what to expect on the ground.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/destinations"
+         },
+         {
+          "text": "Basecamp New here? Pick an activity, find a route, and get moving — your starting point for everything.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/basecamp"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         178
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-001-Explore-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Adventures Hiking, climbing, surfing, cycling. Browse all activities and find your next route.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/adventures"
+         },
+         {
+          "text": "Expeditions Multi-day journeys documented in full — day-by-day accounts from Patagonia to the Lofoten Islands.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/expeditions"
+         },
+         {
+          "text": "Destinations Wild places worth going to. Permit details, conditions, and what to expect on the ground.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/destinations"
+         },
+         {
+          "text": "Basecamp New here? Pick an activity, find a route, and get moving — your starting point for everything.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/basecamp"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         178
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-002-Explore-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Adventures Hiking, climbing, surfing, cycling. Browse all activities and find your next route.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/adventures"
+         },
+         {
+          "text": "Expeditions Multi-day journeys documented in full — day-by-day accounts from Patagonia to the Lofoten Islands.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/expeditions"
+         },
+         {
+          "text": "Destinations Wild places worth going to. Permit details, conditions, and what to expect on the ground.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/destinations"
+         },
+         {
+          "text": "Basecamp New here? Pick an activity, find a route, and get moving — your starting point for everything.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/basecamp"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         178
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-003-Explore-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": []
+    },
+    {
+     "name": "Stories",
+     "key": "stories",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#nav-menu>ul>li:nth-of-type(2)>div:nth-of-type(1)",
+     "expanded": "false",
+     "rect": [
+      416,
+      20,
+      80,
+      34
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Field Notes Essays, photographs, and dispatches from the wild. Slower stories for people who go further.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/field-notes"
+         },
+         {
+          "text": "Community Reader submissions, contributor dispatches, and the people behind the routes.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/community"
+         },
+         {
+          "text": "W Circuit: 9 Days, 115 km A full account of Torres del Paine — permits, camps, and the weather that shaped every decisio",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek"
+         },
+         {
+          "text": "Lofoten Islands: Arctic Surfing Seven days on the water between Lofoten peaks — tidal planning and the surf break at Uns",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway"
+         },
+         {
+          "text": "Six Days Through the High Alps by Bike Galibier, Izoard, Mortirolo — a self-supported traverse of the highest Alpine pas",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling"
+         },
+         {
+          "text": "The Camera on Your Back Practical and philosophical. How to shoot in the mountains without compromising your movement.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         288
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-004-Stories-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Field Notes Essays, photographs, and dispatches from the wild. Slower stories for people who go further.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/field-notes"
+         },
+         {
+          "text": "Community Reader submissions, contributor dispatches, and the people behind the routes.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/community"
+         },
+         {
+          "text": "W Circuit: 9 Days, 115 km A full account of Torres del Paine — permits, camps, and the weather that shaped every decisio",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek"
+         },
+         {
+          "text": "Lofoten Islands: Arctic Surfing Seven days on the water between Lofoten peaks — tidal planning and the surf break at Uns",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway"
+         },
+         {
+          "text": "Six Days Through the High Alps by Bike Galibier, Izoard, Mortirolo — a self-supported traverse of the highest Alpine pas",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling"
+         },
+         {
+          "text": "The Camera on Your Back Practical and philosophical. How to shoot in the mountains without compromising your movement.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         288
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-005-Stories-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Field Notes Essays, photographs, and dispatches from the wild. Slower stories for people who go further.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/field-notes"
+         },
+         {
+          "text": "Community Reader submissions, contributor dispatches, and the people behind the routes.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/community"
+         },
+         {
+          "text": "W Circuit: 9 Days, 115 km A full account of Torres del Paine — permits, camps, and the weather that shaped every decisio",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek"
+         },
+         {
+          "text": "Lofoten Islands: Arctic Surfing Seven days on the water between Lofoten peaks — tidal planning and the surf break at Uns",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway"
+         },
+         {
+          "text": "Six Days Through the High Alps by Bike Galibier, Izoard, Mortirolo — a self-supported traverse of the highest Alpine pas",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling"
+         },
+         {
+          "text": "The Camera on Your Back Practical and philosophical. How to shoot in the mountains without compromising your movement.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         288
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-006-Stories-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": []
+    },
+    {
+     "name": "Info",
+     "key": "info",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#nav-menu>ul>li:nth-of-type(3)>div:nth-of-type(1)",
+     "expanded": "false",
+     "rect": [
+      504,
+      20,
+      59,
+      34
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Gear What to carry and why. Equipment reviews from the people who actually use it in the field.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/gear"
+         },
+         {
+          "text": "Sustainability Our wild ethics. How we think about adventure, access, and the land it happens on.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/sustainability"
+         },
+         {
+          "text": "About Who we are, how we work, and what we believe about adventure writing.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/about"
+         },
+         {
+          "text": "FAQ Permits, access, conditions, and common practical questions, answered in full.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/faq"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         178
+        ]
+       },
+       "expanded": "true",
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-007-Info-hover.png"
+      },
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Gear What to carry and why. Equipment reviews from the people who actually use it in the field.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/gear"
+         },
+         {
+          "text": "Sustainability Our wild ethics. How we think about adventure, access, and the land it happens on.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/sustainability"
+         },
+         {
+          "text": "About Who we are, how we work, and what we believe about adventure writing.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/about"
+         },
+         {
+          "text": "FAQ Permits, access, conditions, and common practical questions, answered in full.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/faq"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         178
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "background-color",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "div.nav-link"
+        },
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-008-Info-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Gear What to carry and why. Equipment reviews from the people who actually use it in the field.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/gear"
+         },
+         {
+          "text": "Sustainability Our wild ethics. How we think about adventure, access, and the land it happens on.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/sustainability"
+         },
+         {
+          "text": "About Who we are, how we work, and what we believe about adventure writing.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/about"
+         },
+         {
+          "text": "FAQ Permits, access, conditions, and common practical questions, answered in full.",
+          "href": "https://main--c30aaaf6--aemcoder.aem.page/faq"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         74,
+         1440,
+         178
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "transform",
+         "ms": 150,
+         "delay": 0,
+         "easing": "ease",
+         "target": "span.nav-caret"
+        }
+       ],
+       "shot": "1440-009-Info-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "toggle": false
+     },
+     "children": []
+    },
+    {
+     "name": "Subscribe",
+     "key": "subscribe",
+     "role": "link",
+     "kind": "link",
+     "sel": "body>header>div>div>div>div>div:nth-of-type(2)>p>a",
+     "href": "https://main--c30aaaf6--aemcoder.aem.page/community",
+     "expanded": null,
+     "rect": [
+      1113,
+      16,
+      183,
+      42
+     ],
+     "actions": {}
+    }
+   ],
+   "scroll": [],
+   "states": 9,
+   "truncated": null,
+   "loads": 1,
+   "requests": 19,
+   "maxRequests": 0,
+   "inputsSkipped": 0
+  }
+ },
+ "probe": null
+}

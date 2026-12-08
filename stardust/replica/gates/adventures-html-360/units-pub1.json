@@ -1,0 +1,1904 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-11-18T07:13:01.391Z",
+  "tol": 4,
+  "n": 3,
+  "width": 360,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://wknd-adventures.com/adventures.html",
+  "at": "2026-11-18T05:25:43.770Z",
+  "docH": 11182
+ },
+ "eds": {
+  "url": "https://main--c30aaaf6--aemcoder.aem.page/adventures",
+  "at": "2026-11-18T07:13:01.256Z",
+  "docH": 11186
+ },
+ "results": [
+  {
+   "sel": ".tab-pane.is-active .article-card=.tab-pane.is-active .article-card",
+   "family": "article-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div#activity-tabs-1-0-pane > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:winter mountaineering on steep snow slop",
+       "role": "image",
+       "text": "winter mountaineering on steep snow slope",
+       "edsText": "winter mountaineering on steep snow slope",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:winter",
+       "role": "text",
+       "text": "winter",
+       "edsText": "winter",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 73,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 73,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:why cold routes demand warm minds",
+       "role": "heading",
+       "text": "why cold routes demand warm minds",
+       "edsText": "why cold routes demand warm minds",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 273,
+        "w": 294,
+        "h": 31
+       },
+       "eds": {
+        "x": 17,
+        "y": 273,
+        "w": 294,
+        "h": 31,
+        "sel": "h3#why-cold-routes-demand-warm-minds",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/15/700",
+        "eds": "14/15/700"
+       }
+      },
+      {
+       "key": "text:winter mountaineering primer",
+       "role": "text",
+       "text": "winter mountaineering primer",
+       "edsText": "winter mountaineering primer",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 328,
+        "w": 294,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 328,
+        "w": 294,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 2111,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 2110,
+       "w": 328,
+       "h": 371
+      },
+      "eds": {
+       "x": 16,
+       "y": 2110,
+       "w": 328,
+       "h": 371
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div#activity-tabs-1-0-pane > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:w circuit patagonia",
+       "role": "image",
+       "text": "w circuit patagonia",
+       "edsText": "w circuit patagonia",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:expedition",
+       "role": "text",
+       "text": "expedition",
+       "edsText": "expedition",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 107,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 107,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:w circuit, patagonia",
+       "role": "heading",
+       "text": "w circuit, patagonia",
+       "edsText": "w circuit, patagonia",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 273,
+        "w": 294,
+        "h": 15
+       },
+       "eds": {
+        "x": 17,
+        "y": 273,
+        "w": 294,
+        "h": 15,
+        "sel": "h3#w-circuit-patagonia",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/15/700",
+        "eds": "14/15/700"
+       }
+      },
+      {
+       "key": "text:9 days, 115 km in torres del paine",
+       "role": "text",
+       "text": "9 days, 115 km in torres del paine",
+       "edsText": "9 days, 115 km in torres del paine",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 313,
+        "w": 294,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 313,
+        "w": 294,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 2498,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 2497,
+       "w": 328,
+       "h": 356
+      },
+      "eds": {
+       "x": 16,
+       "y": 2497,
+       "w": 328,
+       "h": 356
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div#tab-climbing > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div#activity-tabs-1-0-pane > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:yosemite rock climbing",
+       "role": "image",
+       "text": "yosemite rock climbing",
+       "edsText": "yosemite rock climbing",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:climbing",
+       "role": "text",
+       "text": "climbing",
+       "edsText": "climbing",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 91,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 91,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:first light on the valley",
+       "role": "heading",
+       "text": "first light on the valley",
+       "edsText": "first light on the valley",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 273,
+        "w": 294,
+        "h": 15
+       },
+       "eds": {
+        "x": 17,
+        "y": 273,
+        "w": 294,
+        "h": 15,
+        "sel": "h3#first-light-on-the-valley",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/15/700",
+        "eds": "14/15/700"
+       }
+      },
+      {
+       "key": "text:yosemite beginner guide",
+       "role": "text",
+       "text": "yosemite beginner guide",
+       "edsText": "yosemite beginner guide",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 313,
+        "w": 294,
+        "h": 18
+       },
+       "eds": {
+        "x": 17,
+        "y": 313,
+        "w": 294,
+        "h": 18,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 2870,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 2869,
+       "w": 328,
+       "h": 356
+      },
+      "eds": {
+       "x": 16,
+       "y": 2869,
+       "w": 328,
+       "h": 356
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".editorial-index-item=.editorial-index-item",
+   "family": "editorial-index-item",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.container--narrow > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.editorial-index.block > div.editorial-index-list > div.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:01",
+       "role": "text",
+       "text": "01",
+       "edsText": "01",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/40/700",
+        "eds": "40/40/700"
+       }
+      },
+      {
+       "key": "heading:first ventures",
+       "role": "heading",
+       "text": "first ventures",
+       "edsText": "first ventures",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53
+       },
+       "eds": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53,
+        "sel": "h3#first-ventures",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:day hikes on waymarked trails, beginner ",
+       "role": "text",
+       "text": "day hikes on waymarked trails, beginner cragging at bolted s",
+       "edsText": "day hikes on waymarked trails, beginner cragging at bolted s",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 346
+       },
+       "eds": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 346,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 7193,
+       "w": 328,
+       "h": 491
+      },
+      "eds": {
+       "x": 16,
+       "y": 7193,
+       "w": 328,
+       "h": 491
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.container--narrow > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.editorial-index.block > div.editorial-index-list > div.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:02",
+       "role": "text",
+       "text": "02",
+       "edsText": "02",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/40/700",
+        "eds": "40/40/700"
+       }
+      },
+      {
+       "key": "heading:building confidence",
+       "role": "heading",
+       "text": "building confidence",
+       "edsText": "building confidence",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53
+       },
+       "eds": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53,
+        "sel": "h3#building-confidence",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:multi-day routes with hut or wild campin",
+       "role": "text",
+       "text": "multi-day routes with hut or wild camping, sport climbing at",
+       "edsText": "multi-day routes with hut or wild camping, sport climbing at",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 374
+       },
+       "eds": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 374,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 7684,
+       "w": 328,
+       "h": 520
+      },
+      "eds": {
+       "x": 16,
+       "y": 7684,
+       "w": 328,
+       "h": 520
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container.container--narrow > div.editorial-index > div.editorial-index-item"
+     },
+     "eds": {
+      "path": "div.editorial-index.block > div.editorial-index-list > div.editorial-index-item"
+     },
+     "rows": [
+      {
+       "key": "text:03",
+       "role": "text",
+       "text": "03",
+       "edsText": "03",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40
+       },
+       "eds": {
+        "x": 0,
+        "y": 33,
+        "w": 48,
+        "h": 40,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "40/40/700",
+        "eds": "40/40/700"
+       }
+      },
+      {
+       "key": "heading:technical terrain",
+       "role": "heading",
+       "text": "technical terrain",
+       "edsText": "technical terrain",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53
+       },
+       "eds": {
+        "x": 72,
+        "y": 33,
+        "w": 256,
+        "h": 53,
+        "sel": "h3#technical-terrain",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "24/26/700",
+        "eds": "24/26/700"
+       }
+      },
+      {
+       "key": "text:alpine ridge routes with mixed scramblin",
+       "role": "text",
+       "text": "alpine ridge routes with mixed scrambling and glacier travel",
+       "edsText": "alpine ridge routes with mixed scrambling and glacier travel",
+       "byPosition": false,
+       "origin": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 374
+       },
+       "eds": {
+        "x": 72,
+        "y": 98,
+        "w": 256,
+        "h": 374,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 8204,
+       "w": 328,
+       "h": 521
+      },
+      "eds": {
+       "x": 16,
+       "y": 8204,
+       "w": 328,
+       "h": 521
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 3,
+      "within": 3,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grid-layout.grid-gap-lg > .article-card=.grid-layout.grid-gap-lg > .article-card",
+   "family": "recent-report-card",
+   "required": true,
+   "originMatches": 3,
+   "edsMatches": 3,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:torres del paine massif under dramatic p",
+       "role": "image",
+       "text": "torres del paine massif under dramatic patagonian sky",
+       "edsText": "torres del paine massif under dramatic patagonian sky",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:americas",
+       "role": "text",
+       "text": "americas",
+       "edsText": "americas",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 94,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 94,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:w circuit: 9 days, 115 km",
+       "role": "heading",
+       "text": "w circuit: 9 days, 115 km",
+       "edsText": "w circuit: 9 days, 115 km",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 44,
+        "sel": "h3#w-circuit-9-days-115-km",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:a full account of the w circuit in torre",
+       "role": "text",
+       "text": "a full account of the w circuit in torres del paine — permit",
+       "edsText": "a full account of the w circuit in torres del paine — permit",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 91
+       },
+       "eds": {
+        "x": 17,
+        "y": 353,
+        "w": 294,
+        "h": 91,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 5572,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 5572,
+       "w": 328,
+       "h": 469
+      },
+      "eds": {
+       "x": 16,
+       "y": 5571,
+       "w": 328,
+       "h": 469
+      },
+      "dx": 0,
+      "dy": -1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:cold atlantic swell, lofoten islands, no",
+       "role": "image",
+       "text": "cold atlantic swell, lofoten islands, norway",
+       "edsText": "cold atlantic swell, lofoten islands, norway",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:europe",
+       "role": "text",
+       "text": "europe",
+       "edsText": "europe",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:lofoten islands: arctic surfing and swel",
+       "role": "heading",
+       "text": "lofoten islands: arctic surfing and swell",
+       "edsText": "lofoten islands: arctic surfing and swell",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66,
+        "sel": "h3#lofoten-islands-arctic-surfing-and-swell",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:seven days surfing between the lofoten p",
+       "role": "text",
+       "text": "seven days surfing between the lofoten peaks — swell windows",
+       "edsText": "seven days surfing between the lofoten peaks — swell windows",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73
+       },
+       "eds": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 6066,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 6065,
+       "w": 328,
+       "h": 473
+      },
+      "eds": {
+       "x": 16,
+       "y": 6065,
+       "w": 328,
+       "h": 473
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 2,
+     "origin": {
+      "path": "div.container > div.grid-layout.desktop-3-column > a.article-card"
+     },
+     "eds": {
+      "path": "div.article-cards.block > div.grid-layout.grid-gap-lg > a.article-card"
+     },
+     "rows": [
+      {
+       "key": "image:alpine cycling through the high passes",
+       "role": "image",
+       "text": "alpine cycling through the high passes",
+       "edsText": "alpine cycling through the high passes",
+       "byPosition": false,
+       "origin": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204
+       },
+       "eds": {
+        "x": 1,
+        "y": 1,
+        "w": 326,
+        "h": 204,
+        "sel": "img",
+        "role": "image"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/26/400",
+        "eds": "16/26/400"
+       }
+      },
+      {
+       "key": "text:europe",
+       "role": "text",
+       "text": "europe",
+       "edsText": "europe",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25
+       },
+       "eds": {
+        "x": 17,
+        "y": 237,
+        "w": 77,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:six days through the high alps by bike",
+       "role": "heading",
+       "text": "six days through the high alps by bike",
+       "edsText": "six days through the high alps by bike",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66
+       },
+       "eds": {
+        "x": 17,
+        "y": 285,
+        "w": 294,
+        "h": 66,
+        "sel": "h3#six-days-through-the-high-alps-by-bike",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "20/22/700",
+        "eds": "20/22/700"
+       }
+      },
+      {
+       "key": "text:stelvio, gavia, mortirolo, gavia again —",
+       "role": "text",
+       "text": "stelvio, gavia, mortirolo, gavia again — a self-supported tr",
+       "edsText": "stelvio, gavia, mortirolo, gavia again — a self-supported tr",
+       "byPosition": false,
+       "origin": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73
+       },
+       "eds": {
+        "x": 17,
+        "y": 375,
+        "w": 294,
+        "h": 73,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/18/400",
+        "eds": "14/18/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [
+      {
+       "role": "image",
+       "tag": "picture",
+       "sel": "picture",
+       "text": "",
+       "boxed": false,
+       "x": 1,
+       "y": 1,
+       "w": 326,
+       "h": 204,
+       "absY": 6563,
+       "hidden": false,
+       "fs": 16,
+       "lh": 26,
+       "fw": "400",
+       "color": "rgb(15, 26, 20)",
+       "bg": null,
+       "position": "static",
+       "key": "image:picture#1"
+      }
+     ],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 6562,
+       "w": 328,
+       "h": 473
+      },
+      "eds": {
+       "x": 16,
+       "y": 6562,
+       "w": 328,
+       "h": 473
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 1,
+      "unitOff": false
+     }
+    }
+   ]
+  },
+  {
+   "sel": ".grid-layout--2col > .card=.grid-layout--2col > .card",
+   "family": "hub-card",
+   "required": true,
+   "originMatches": 2,
+   "edsMatches": 2,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div.container.container--narrow > div.grid-layout.grid-layout--2col > div.card.card-body"
+     },
+     "eds": {
+      "path": "div.value-cards.two > div.grid-layout.grid-layout-2col > div.card.card-body"
+     },
+     "rows": [
+      {
+       "key": "text:going further?",
+       "role": "text",
+       "text": "going further?",
+       "edsText": "going further?",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 144,
+        "h": 25
+       },
+       "eds": {
+        "x": 25,
+        "y": 27,
+        "w": 144,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:expeditions",
+       "role": "heading",
+       "text": "expeditions",
+       "edsText": "expeditions",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 78,
+        "w": 278,
+        "h": 24
+       },
+       "eds": {
+        "x": 25,
+        "y": 80,
+        "w": 278,
+        "h": 24,
+        "sel": "h3#expeditions",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/700",
+        "eds": "22/24/700"
+       }
+      },
+      {
+       "key": "text:our signature multi-day journeys. patago",
+       "role": "text",
+       "text": "our signature multi-day journeys. patagonia, the lofoten isl",
+       "edsText": "our signature multi-day journeys. patagonia, the lofoten isl",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 126,
+        "w": 278,
+        "h": 115
+       },
+       "eds": {
+        "x": 25,
+        "y": 128,
+        "w": 278,
+        "h": 115,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      },
+      {
+       "key": "link:explore expeditions",
+       "role": "link",
+       "text": "explore expeditions",
+       "edsText": "explore expeditions",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 269,
+        "w": 278,
+        "h": 42
+       },
+       "eds": {
+        "x": 25,
+        "y": 271,
+        "w": 278,
+        "h": 42,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/700",
+        "eds": "14/14/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 8853,
+       "w": 328,
+       "h": 336
+      },
+      "eds": {
+       "x": 16,
+       "y": 8853,
+       "w": 328,
+       "h": 338
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 2
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div.container.container--narrow > div.grid-layout.grid-layout--2col > div.card.card-body"
+     },
+     "eds": {
+      "path": "div.value-cards.two > div.grid-layout.grid-layout-2col > div.card.card-body"
+     },
+     "rows": [
+      {
+       "key": "text:essays from the field",
+       "role": "text",
+       "text": "essays from the field",
+       "edsText": "essays from the field",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 25,
+        "w": 207,
+        "h": 25
+       },
+       "eds": {
+        "x": 25,
+        "y": 27,
+        "w": 207,
+        "h": 25,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "10/17/600",
+        "eds": "10/17/600"
+       }
+      },
+      {
+       "key": "heading:field notes",
+       "role": "heading",
+       "text": "field notes",
+       "edsText": "field notes",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 78,
+        "w": 278,
+        "h": 24
+       },
+       "eds": {
+        "x": 25,
+        "y": 80,
+        "w": 278,
+        "h": 24,
+        "sel": "h3#field-notes",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "22/24/700",
+        "eds": "22/24/700"
+       }
+      },
+      {
+       "key": "text:slower stories. photography, essays, and",
+       "role": "text",
+       "text": "slower stories. photography, essays, and dispatches from peo",
+       "edsText": "slower stories. photography, essays, and dispatches from peo",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 126,
+        "w": 278,
+        "h": 115
+       },
+       "eds": {
+        "x": 25,
+        "y": 128,
+        "w": 278,
+        "h": 115,
+        "sel": "p",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "18/29/400",
+        "eds": "18/29/400"
+       }
+      },
+      {
+       "key": "link:read field notes",
+       "role": "link",
+       "text": "read field notes",
+       "edsText": "read field notes",
+       "byPosition": false,
+       "origin": {
+        "x": 25,
+        "y": 269,
+        "w": 278,
+        "h": 42
+       },
+       "eds": {
+        "x": 25,
+        "y": 271,
+        "w": 278,
+        "h": 42,
+        "sel": "a.button.secondary",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 2,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "14/14/700",
+        "eds": "14/14/700"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 16,
+       "y": 9213,
+       "w": 328,
+       "h": 336
+      },
+      "eds": {
+       "x": 16,
+       "y": 9215,
+       "w": 328,
+       "h": 338
+      },
+      "dx": 0,
+      "dy": 2,
+      "dw": 0,
+      "dh": 2
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 11,
+  "within": 41,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

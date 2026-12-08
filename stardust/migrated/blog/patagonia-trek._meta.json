@@ -1,0 +1,179 @@
+{
+  "slug": "blog-patagonia-trek-html",
+  "type": "article",
+  "renderBranch": "A",
+  "template": null,
+  "modules": [
+    "article-hero",
+    "article-body",
+    "article-aside",
+    "gallery-grid",
+    "article-cards",
+    "header",
+    "footer"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "hero-section",
+    "section",
+    "section",
+    "section",
+    "section"
+  ],
+  "canonShas": {
+    "header": null,
+    "footer": "6733585066ec",
+    "css": "d1dc78b3dd45"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "W Circuit: 9 Days, 115 km — WKND Adventures",
+    "description": "A day-by-day journal of the W Circuit in Torres del Paine — 9 days, 115 km, and everything the guidebook doesn",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "W Circuit: 9 Days, 115 km — WKND Adventures",
+    "description": "A day-by-day journal of the W Circuit in Torres del Paine — 9 days, 115 km, and everything the guidebook doesn",
+    "mainEntityOfPage": "https://wknd-adventures.com/blog/patagonia-trek.html"
+  },
+  "migratedAt": "2026-11-18T05:54:27Z",
+  "designMdSha": "93385d49f594",
+  "designJsonSha": "3bfd9ecd7ba1",
+  "sourceCurrentSha": "0b32056cfef1",
+  "sourceProposedSha": "939d0fcdf4ed",
+  "fidelityTier": "archetype",
+  "archetypeSource": null,
+  "archetypeSha": null,
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [],
+  "assetsBundled": 15,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "../index.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../sustainability.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../faq.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/ultralight-backpacking.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "/blog/desert-survival-guide.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../expeditions.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../field-notes.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../destinations.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../basecamp.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../blog/kayaking-norway.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../blog/alpine-cycling.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../blog/yosemite-rock-climbing.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../blog/mountain-photography.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../gear.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../sustainability.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../community.html",
+      "reason": "in-inventory-not-migrated"
+    },
+    {
+      "href": "../faq.html",
+      "reason": "in-inventory-not-migrated"
+    }
+  ],
+  "outputPath": "blog/patagonia-trek.html",
+  "outputPathDefault": null,
+  "sidecar": "blog/patagonia-trek._meta.json",
+  "driverVersion": "1"
+}

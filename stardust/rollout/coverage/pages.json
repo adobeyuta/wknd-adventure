@@ -1,0 +1,926 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-11-18T05:56:10.568Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-11-18T09:59:17.107Z",
+  "pages": [
+    {
+      "slug": "about-html",
+      "path": "/about",
+      "title": "About — WKND Adventures",
+      "templateId": "about-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/about.html",
+        "metaJson": "stardust/migrated/about._meta.json",
+        "sourceHash": "sha256:a9494bbf362d6cac2423c3923cfcba9af88a3d735b12d70b04e854ae9a0108b9",
+        "sourceUrl": "https://wknd-adventures.com/about.html"
+      },
+      "blocks": [
+        "hero",
+        "text-band",
+        "story-split",
+        "value-cards",
+        "team-tabs",
+        "article-cards",
+        "cta-band",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/about",
+        "deployedAt": "2026-11-18T06:47:58.383Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.35,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 4,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "adventures-html",
+      "path": "/adventures",
+      "title": "Adventures — WKND Adventures",
+      "templateId": "adventures-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/adventures.html",
+        "metaJson": "stardust/migrated/adventures._meta.json",
+        "sourceHash": "sha256:53381b73a3fb0621dd3634765bb6e280cda7150a8cb7bb08f274e70c28216afe",
+        "sourceUrl": "https://wknd-adventures.com/adventures.html"
+      },
+      "blocks": [
+        "hero",
+        "text-band",
+        "featured-article",
+        "activity-tabs",
+        "article-cards",
+        "editorial-index",
+        "cta-band",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/adventures",
+        "deployedAt": "2026-11-18T07:17:42.538Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.64,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "basecamp-html",
+      "path": "/basecamp",
+      "title": "Basecamp — WKND Adventures",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b93ef5f9f99d23c168f194a36bd28ad5169ec2b59d65ea98aa810ce755a72721",
+        "currentStatePath": "stardust/current/pages/basecamp-html.json",
+        "sourceUrl": "https://wknd-adventures.com/basecamp.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/basecamp",
+        "deployedAt": "2026-11-18T08:01:35.714Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.77,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-alpine-cycling-html",
+      "path": "/blog/alpine-cycling",
+      "title": "Six Days Through the High Alps — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ac0e7a9771ecd1d7eb0a5a44b7ad2860583154fdba95fe34a80ece39a3f43ac0",
+        "currentStatePath": "stardust/current/pages/blog-alpine-cycling-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/alpine-cycling.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/alpine-cycling",
+        "deployedAt": "2026-11-18T07:45:54.447Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.88,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-desert-survival-guide-html",
+      "path": "/blog/desert-survival-guide",
+      "title": "48 Hours in the Sonoran: A Field Guide — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f9d4683222f085d58ee0115d7a14d991cb46e46da1698050f8075fed379d6cad",
+        "currentStatePath": "stardust/current/pages/blog-desert-survival-guide-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/desert-survival-guide.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/desert-survival-guide",
+        "deployedAt": "2026-11-18T07:45:54.901Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.85,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-kayaking-norway-html",
+      "path": "/blog/kayaking-norway",
+      "title": "Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:83e568432489d158f067103b7bc41fd9215fec0b91e4ff27c9441627b9d07fe2",
+        "currentStatePath": "stardust/current/pages/blog-kayaking-norway-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/kayaking-norway.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/kayaking-norway",
+        "deployedAt": "2026-11-18T07:45:54.389Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.47,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-mountain-photography-html",
+      "path": "/blog/mountain-photography",
+      "title": "The Camera on Your Back — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7c73471fe8038f5140646dd95efcd67fb21bacc2005f5b9af2f5f4b08c43a23c",
+        "currentStatePath": "stardust/current/pages/blog-mountain-photography-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/mountain-photography.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/mountain-photography",
+        "deployedAt": "2026-11-18T07:45:54.513Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.22,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-patagonia-trek-html",
+      "path": "/blog/patagonia-trek",
+      "title": "W Circuit: 9 Days, 115 km — WKND Adventures",
+      "templateId": "blog-patagonia-trek-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/blog/patagonia-trek.html",
+        "metaJson": "stardust/migrated/blog/patagonia-trek._meta.json",
+        "sourceHash": "sha256:6183eaa0b940a51c1c212df38068e10bbaaf21d2b6449e6d9d8f9e6d7d4f8143",
+        "sourceUrl": "https://wknd-adventures.com/blog/patagonia-trek.html"
+      },
+      "blocks": [
+        "article-hero",
+        "article-body",
+        "article-aside",
+        "gallery-grid",
+        "article-cards",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/patagonia-trek",
+        "deployedAt": "2026-11-18T07:14:17.308Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.73,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-surfing-costa-rica-html",
+      "path": "/blog/surfing-costa-rica",
+      "title": "Pavones and Playa Negra: Costa Rica Surf Guide — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f74da1075c425656e9a8287d5eed086d59bff654050151086f52cbfe4612537b",
+        "currentStatePath": "stardust/current/pages/blog-surfing-costa-rica-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/surfing-costa-rica.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/surfing-costa-rica",
+        "deployedAt": "2026-11-18T07:45:54.844Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.82,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-ultralight-backpacking-html",
+      "path": "/blog/ultralight-backpacking",
+      "title": "Sub-10 lb: What to Cut, What to Keep — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f3ce2ec263a2307b8d4abda8f7052d65a4c1c2f57091145d52ed439eaa9a01bc",
+        "currentStatePath": "stardust/current/pages/blog-ultralight-backpacking-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/ultralight-backpacking.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/ultralight-backpacking",
+        "deployedAt": "2026-11-18T07:45:54.577Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 4.05,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-wild-swimming-guide-html",
+      "path": "/blog/wild-swimming-guide",
+      "title": "Reading a River: The Wild Swimming Guide — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4fcaf198ed0fa10efcdbf748b30ef02b93111b071bf57569c63970f3258844e5",
+        "currentStatePath": "stardust/current/pages/blog-wild-swimming-guide-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/wild-swimming-guide.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/wild-swimming-guide",
+        "deployedAt": "2026-11-18T07:45:54.776Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.61,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-winter-mountaineering-html",
+      "path": "/blog/winter-mountaineering",
+      "title": "Why Cold Routes Demand Warm Minds — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c7697ca64029d1fb55e3b66b249a2393bbb37435775039339f720dc0aa6fb4dd",
+        "currentStatePath": "stardust/current/pages/blog-winter-mountaineering-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/winter-mountaineering.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/winter-mountaineering",
+        "deployedAt": "2026-11-18T07:45:54.645Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.49,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "blog-yosemite-rock-climbing-html",
+      "path": "/blog/yosemite-rock-climbing",
+      "title": "First Light on the Valley — WKND Adventures",
+      "templateId": "article",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5033ad36dee85e499e0304c31d1256b1beb9d05dd80341a33ccccb3bdb912dd6",
+        "currentStatePath": "stardust/current/pages/blog-yosemite-rock-climbing-html.json",
+        "sourceUrl": "https://wknd-adventures.com/blog/yosemite-rock-climbing.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.page/blog/yosemite-rock-climbing",
+        "deployedAt": "2026-11-18T07:45:54.708Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.5,
+          "heightDelta": -3,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "community-html",
+      "path": "/community",
+      "title": "Community — WKND Adventures",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:37c0d0e4db11e54e85e52766a31243ac636fa24b97bf4a0e5cfac1f207c51aee",
+        "currentStatePath": "stardust/current/pages/community-html.json",
+        "sourceUrl": "https://wknd-adventures.com/community.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/community",
+        "deployedAt": "2026-11-18T08:01:35.834Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.3,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "destinations-html",
+      "path": "/destinations",
+      "title": "Destinations — WKND Adventures",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:38b57fa4b13d6700edc57cfe10ec905e013d11ee8e47214d645809d74833396d",
+        "currentStatePath": "stardust/current/pages/destinations-html.json",
+        "sourceUrl": "https://wknd-adventures.com/destinations.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/destinations",
+        "deployedAt": "2026-11-18T08:01:35.647Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.69,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "expeditions-html",
+      "path": "/expeditions",
+      "title": "Expeditions — WKND Adventures",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2d5e00402e2a3bbe37ff094b6e74402580974544070329df536fa6758fe34083",
+        "currentStatePath": "stardust/current/pages/expeditions-html.json",
+        "sourceUrl": "https://wknd-adventures.com/expeditions.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/expeditions",
+        "deployedAt": "2026-11-18T08:01:35.581Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.17,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "faq-html",
+      "path": "/faq",
+      "title": "FAQ — WKND Adventures",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0856881d5af51db48a99254fab520666c31ac34bd00700ea219dfa1664a5e072",
+        "currentStatePath": "stardust/current/pages/faq-html.json",
+        "sourceUrl": "https://wknd-adventures.com/faq.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/faq",
+        "deployedAt": "2026-11-18T07:38:23.916Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.29,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "field-notes-html",
+      "path": "/field-notes",
+      "title": "Field Notes — WKND Adventures",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:160f9e5b483f635b84113c957a5919659f10d603487240014fb9411627cb5dee",
+        "currentStatePath": "stardust/current/pages/field-notes-html.json",
+        "sourceUrl": "https://wknd-adventures.com/field-notes.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/field-notes",
+        "deployedAt": "2026-11-18T08:01:35.772Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.69,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "gear-html",
+      "path": "/gear",
+      "title": "Gear — WKND Adventures",
+      "templateId": "listing",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1173fc3aaa96bb0ba9cf34f9187436929bc2d1622fea0cf1dce7c65065f4fda3",
+        "currentStatePath": "stardust/current/pages/gear-html.json",
+        "sourceUrl": "https://wknd-adventures.com/gear.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/gear",
+        "deployedAt": "2026-11-18T08:01:35.898Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.75,
+          "heightDelta": -24,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "index",
+      "path": "/",
+      "title": "WKND Adventures — Bold Stories. Real Life. Wild Places.",
+      "templateId": "index",
+      "source": {
+        "migratedHtml": "stardust/migrated/index.html",
+        "metaJson": "stardust/migrated/_meta.json",
+        "sourceHash": "sha256:1973854ffd1410139b2bcd624284af5ab7f4970bd7be02f89fde0cec7bd88014",
+        "sourceUrl": "https://wknd-adventures.com/"
+      },
+      "blocks": [
+        "hero",
+        "featured-article",
+        "activity-tabs",
+        "cta-band",
+        "faq",
+        "editorial-index",
+        "gallery-grid",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/",
+        "deployedAt": "2026-11-18T08:02:36.980Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 3.18,
+          "heightDelta": -4,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 3,
+            "hiddenButtons": 0,
+            "findings": 3,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    },
+    {
+      "slug": "sustainability-html",
+      "path": "/sustainability",
+      "title": "Sustainability — WKND Adventures",
+      "templateId": "static",
+      "representative": null,
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cc2325bb8d8eae11c45323da39cd2363def1479c8fc138ddc2ada077da795ce3",
+        "currentStatePath": "stardust/current/pages/sustainability-html.json",
+        "sourceUrl": "https://wknd-adventures.com/sustainability.html"
+      },
+      "blocks": [],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--c30aaaf6--aemcoder.aem.live/sustainability",
+        "deployedAt": "2026-11-18T08:02:37.046Z",
+        "verifiedAt": "2026-11-18T09:59:11.020Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.19,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 0,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-360/summary.json",
+          "at": "2026-11-18T09:59:17.107Z"
+        }
+      }
+    }
+  ]
+}

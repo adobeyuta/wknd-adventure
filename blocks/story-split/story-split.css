@@ -1,0 +1,21 @@
+/* Story split — canon grid + .paragraph-lg.utility-text-secondary + .gallery-img--wide */
+.story-split .story-split-body p {
+  color: var(--color-gray-500);
+  font-size: var(--text-lg);
+  line-height: var(--leading-normal);
+}
+
+.inverse-section .story-split .story-split-body p {
+  color: hsl(0deg 0% 100% / 55%);
+}
+
+.story-split .story-split-media picture {
+  display: block;
+}
+
+.story-split .story-split-media img {
+  border-radius: var(--radius-card);
+  height: 360px;
+  object-fit: cover;
+  width: 100%;
+}
